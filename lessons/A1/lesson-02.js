@@ -120,5 +120,5 @@ l.tasks[12].accepted=[...new Set([...(l.tasks[12].accepted||[]),...["Ve"]])];
 l.tasks[20].accepted=[...new Set([...(l.tasks[20].accepted||[]),...["Sí, es una tilde", "Sí, es tilde"]])];
 }
 
-window.RIO_LESSONS[2].footnotes={"dialogue": [[13, "Возвратные глаголы", ["Me llamo"]], [7, "Притяжательные слова", ["tu"]]], "examples": [[7, "Притяжательные слова", ["Mi"]], [8, "Спряжение tener", ["tiene"]], [16, "Артикли", ["la"]]]};
+window.RIO_LESSONS[2].footnotes={"dialogue": [[14, "Возвратные глаголы", ["Me llamo"]], [7, "Притяжательные слова", ["tu"]]], "examples": [[7, "Притяжательные слова", ["Mi"]], [8, "Спряжение tener", ["tiene"]], [5, "Артикли", ["la"]]]};
 

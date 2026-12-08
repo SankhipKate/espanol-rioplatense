@@ -416,5 +416,5 @@ l.tasks[11].accepted=[...new Set([...(l.tasks[11].accepted||[]),...["El código 
 l.tasks[13].accepted=[...new Set([...(l.tasks[13].accepted||[]),...["Cuál es la dirección"]])];
 }
 
-window.RIO_LESSONS[4].footnotes={"dialogue": [[7, "Цифры", ["3"]], [22, "Числительные: сотни", ["240"]]], "sections": {"2": [[7, "Цифры", ["3"]], [22, "Числительные: сотни", ["240"]]]}, "examples": [[16, "Артикли", ["el"]]]};
+window.RIO_LESSONS[4].footnotes={"dialogue": [[7, "Цифры", ["3"]], [24, "Числительные: сотни", ["240"]]], "sections": {"2": [[7, "Цифры", ["3"]], [24, "Числительные: сотни", ["240"]]]}, "examples": [[5, "Артикли", ["el"]]]};
 

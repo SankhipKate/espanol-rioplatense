@@ -80,7 +80,7 @@ l.tasks[18].accepted=[...new Set([...(l.tasks[18].accepted||[]),...["Cómo te ll
 l.tasks[19].accepted=[...new Set([...(l.tasks[19].accepted||[]),...["Yo me llamo Leo"]])];
 }
 
-window.RIO_LESSONS[1].footnotes={"vocabulary": [[13, "Возвратные глаголы", ["te llamás", "Me llamo"]], [16, "Артикли", ["el lunes"]]]};
+window.RIO_LESSONS[1].footnotes={"vocabulary": [[14, "Возвратные глаголы", ["te llamás", "Me llamo"]], [5, "Артикли", ["el lunes"]]]};
 
 
 window.RIO_LESSONS[1].history = {

@@ -88,5 +88,5 @@ l.tasks[9].accepted=[...new Set([...(l.tasks[9].accepted||[]),...["De dónde ust
 l.tasks[10].accepted=[...new Set([...(l.tasks[10].accepted||[]),...["Nosotros somos de Argentina", "Nosotras somos de Argentina"]])];
 }
 
-window.RIO_LESSONS[3].footnotes={"sections": {"0": [[18, "Согласование прилагательных", ["argentino / argentina", "ruso / rusa", "argentino", "argentina", "ruso", "rusa"]]], "1": [[16, "Артикли", ["de Rusia", "de Argentina"]], [18, "Согласование прилагательных", ["rusa", "argentino"]]]}};
+window.RIO_LESSONS[3].footnotes={"sections": {"0": [[19, "Согласование прилагательных", ["argentino / argentina", "ruso / rusa", "argentino", "argentina", "ruso", "rusa"]]], "1": [[5, "Артикли", ["de Rusia", "de Argentina"]], [19, "Согласование прилагательных", ["rusa", "argentino"]]]}};
 
