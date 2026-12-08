@@ -1,0 +1,271 @@
+const LESSON_TITLES=["О курсе Español rioplatense", "Глагол Ser; первое знакомство", "Алфавит и произношение; имя по буквам", "Ser de — страны и национальности", "Глаголы на -ir; место жительства", "Род и число существительных — семья", "No и tampoco — отрицание и переспрос", "Притяжательные слова и цифры", "Tener и числительные — возраст", "Глаголы на -ar — работа и учёба", "Глаголы на -er — еда и напитки", "Чередование гласных в корне глагола", "Неправильные формы и орфографические изменения глаголов", "Возвратные глаголы — распорядок дня", "Gusta и gustan — увлечения", "Hay — наличие", "Определённый, неопределённый и нулевой артикль", "Estar и предлоги места — месторасположение", "Согласование прилагательных — описание жилья", "Hay и ver — животные и растения в парке", "Este, ese, aquel — выбор предмета", "Ser, estar и tener — внешность и самочувствие", "Cuesta и cuestan — цены", "Cuánto, mucho, poco, bastante — количество продуктов", "Querer и poder — заказ в кафе", "Lo, la, los, las — замена названия вещи", "Más… que и menos… que — сравнение цен", "Ir и предлоги en, a, de — передвижение по городу", "Tener que — поездка в транспорте", "Время по часам — расписание", "Дни недели, месяцы и даты", "Hace, hay, llueve — погода", "Estar + gerundio — действие сейчас", "Ir a + инфинитив — ближайшие планы", "Saber и короткие ответы — выразить свою позицию", "Сокращения, аббревиатуры и символы — читать объявления и анкеты"];
+const $=id=>document.getElementById(id),card=(t,b,id='')=>'<article'+(id?' id="'+id+'"':'')+'><h2>'+t+'</h2>'+b+'</article>',es=s=>'<button class="es" lang="es-AR">'+s+'</button>';let unit=0,tab=0,step=0,count=1,rec=null,revealed=[],lesson=null,staticActive=0,staticSolved=Array(10).fill(false);
+const AVAILABLE_LESSONS=[0,1,2,3,4,5,6];
+function historyBook(note){
+  if(!note)return '';
+  return '<button type="button" class="history-book" aria-label="Историческая справка" aria-haspopup="dialog" onclick="showHistory(this)"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 6c-3-3-7-3-10-2v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-3-1-7-1-10 2v15"/></svg></button><template>'+note+'</template>';
+}
+function showHistory(button){const d=$('history-dialog');$('history-body').replaceChildren(button.nextElementSibling.content.cloneNode(true));d.showModal();}
+function addHistory(html,notes={}){const seen=new Set();return html.replace(/<button\b[^>]*class="es"[^>]*>[\s\S]*?<\/button>/g,b=>{const key=b.replace(/<[^>]*>/g,'');if(!notes[key]||seen.has(key))return b;seen.add(key);return b+historyBook(notes[key]);});}
+function theory(){
+  const goal=lesson.objective?card('Цель урока','<p>'+lesson.objective+'</p>'):'';
+  const annotate=(html,notes=[])=>{
+    let entries=[];
+    for(const [target,label,words] of notes){
+      const n=entries.length+1;let found=false;
+      const pattern=new RegExp('(?<![\\p{L}\\p{N}])(?:'+words.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}])','gu');
+      html=html.replace(/<button\b[^>]*class="es"[^>]*>[\s\S]*?<\/button>/g,button=>{
+        const plain=button.replace(/<[^>]*>/g,'').replace(/\(\d+\)/g,'');
+        let changed=false;
+        let result=button.split(/(<[^>]+>)/).map(part=>part.startsWith('<')?part:part.replace(pattern,m=>{found=changed=true;return m+'<sup class="future-marker" aria-hidden="true">('+n+')</sup>'})).join('');
+        if(changed&&!/data-say=/.test(result))result=result.replace('<button ','<button data-say="'+plain.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'" ');
+        return result;
+      });
+      if(found)entries.push('<div><span class="future-number">('+n+')</span> '+label+' — '+(typeof target==='number'?'урок <a href="#lesson-'+target+'" onclick="openLessonSection(event,'+target+',&quot;&quot;)">'+target+'</a>':target==='A2'?'уровень A2':'номер урока пока не определён')+'.</div>');
+    }
+    return html+(entries.length?'<div class="future-notes">'+entries.join('')+'</div>':'');
+  };
+  const refs=lesson.footnotes||{};
+  const dialogue=lesson.dialogue?card(lesson.dialogueTitle||'Диалог',annotate('<p class="usage-note">Нажми на испанскую реплику, чтобы услышать произношение.</p><div class="dialogue">'+lesson.dialogue.map(([n,sp,ru])=>'<div class="turn"><div class="speaker">'+n+'</div><div class="utterance">'+es(sp)+'<br><span class="ru">'+ru+'</span></div></div>').join('')+'</div>',refs.dialogue)):'';
+  const sections=(lesson.sections||[]).map((section,index)=>{
+    let body=section.html||'';
+    if(section.pronouns){body+='<h3>Личные местоимения</h3><table class="reference-table"><tr><th>Местоимение</th><th>Перевод</th></tr>'+section.pronouns.map(([person,translation])=>'<tr><td>'+person+historyBook(lesson.history?.pronouns?.[person])+'</td><td><span class="ru">'+translation+'</span></td></tr>').join('')+'</table>';}
+    if(section.conjugation){const hasTranslation=section.conjugation.some(row=>row[2]);const rows=section.conjugation.map(([person,form,translation])=>'<tr><td>'+person+'</td>'+(hasTranslation?'<td><span class="ru">'+(translation||'')+'</span></td>':'')+'<td>'+es(form)+'</td></tr>').join('');body+=(section.conjugationTitle?'<h3>'+section.conjugationTitle+'</h3>':'')+(section.conjugationIntro||'')+'<table class="reference-table"><tr><th>Местоимение</th>'+(hasTranslation?'<th>Перевод</th>':'')+'<th>Форма</th></tr>'+rows+'</table>'+(section.afterConjugation||'');}
+    return card(section.title,annotate(addHistory(body,lesson.history?.sections?.[index]),refs.sections?.[index]));
+  }).join('');
+  const legacyTheory=lesson.sections?'':(lesson.explanation||[]).length?card(lesson.explanationTitle||lesson.theoryTitle||'Грамматика',lesson.explanation.join('')):'';
+  const legacyConjugation=!lesson.sections&&(lesson.conjugation||[]).length?card(lesson.conjugationTitle||'Спряжение','<table class="reference-table"><tr><th>Местоимение</th><th>Форма</th></tr>'+lesson.conjugation.map(([person,form])=>'<tr><td>'+person+'</td><td>'+es(form)+'</td></tr>').join('')+'</table>'):'';
+  const examples=lesson.examples?.length?card('Примеры',annotate('<table class="reference-table examples-table">'+lesson.examples.map(x=>'<tr><td>'+es(x[0])+'</td><td><span class="ru">'+x[1]+'</span></td></tr>').join('')+'</table>'+(lesson.afterExamples||''),refs.examples)):'';
+  const words=lesson.vocabulary||lesson.addressWords||[];
+  const vocab=words.length?card('Словарь',annotate(dictionary(words,!!lesson.vocabularyOrdered,lesson.etymology||{},lesson.history?.vocabulary||{}),refs.vocabulary)):'';
+  const pronouns=lesson.pronounNote?card('Когда нужны местоимения',lesson.pronounNote,'lesson-4-pronouns'):'';
+  return goal+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
+}
+function openLessonSection(event,number,id){event.preventDefault();go(number);requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}))}
+function joke(){
+  const lines=lesson.joke.lines.slice(0,count).map((line,i)=>{const ru=line.length===3?line[1]:line[0],sp=line.length===3?line[2]:line[1];return '<div class="joke-line"><button class="joke-ru" onclick="reveal('+i+')">'+ru+'</button><span class="translation" id="joke-'+i+'" '+(revealed[i]?'':'hidden')+'>'+es(sp)+'</span></div>'}).join('');
+  const dict=dictionary(lesson.jokeDictionary||lesson.dictionary||[],!!lesson.jokeDictionary);
+  const source=lesson.joke.source||'';const sourceLine=/^https?:\/\//.test(source)?'<p class="source"><a target="_blank" rel="noopener" href="'+source+'">Источник</a></p>':source?'<p class="source">'+source+'</p>':'';return card('Анекдот','<div class="joke-layout"><div><p>Сначала переведи фразу вслух, затем нажми на неё, чтобы проверить себя.</p><div class="joke-lines">'+lines+'</div>'+(count===lesson.joke.lines.length?'<button class="small-button" onclick="count=1;revealed=[];render()">Сначала</button>':'')+sourceLine+'</div><aside>'+card('Словарь',dict)+'</aside></div>');
+}
+function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
+function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
+function switchTab(i){savePractice();tab=i;render();scrollTo(0,0)}function go(i){savePractice();unit=i;tab=0;step=0;count=1;revealed=[];render();scrollTo(0,0)}function render(){endSession();lesson=window.RIO_LESSONS?.[unit]||null;const isA1=$('level').value==='A1';const ready=isA1&&!!lesson;$('lesson').innerHTML=LESSON_TITLES.map((t,i)=>'<option value="'+i+'">'+(i===0?'':i+'. ')+t+'</option>').join('');$('lesson').value=unit;$('heading').textContent=ready?[lesson.title,lesson.subtitle].filter(Boolean).join('\n'):'Уровень '+$('level').value;$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else{$('content').innerHTML=card('Материал в разработке','Этот урок появится здесь отдельным файлом в составе курса.')} $('prev').disabled=unit===0;$('next').disabled=unit===LESSON_TITLES.length-1;$('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===1&&$('field0'))restorePractice();if(ready)attachReports();setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
+function editedStatic(i){if(staticSolved[i])staticSolved[i]=false;const note=$('static-note'+i);if(note)note.textContent='';if(i===staticActive&&$('static-action'))$('static-action').textContent='Проверить'}
+function verifyStatic(){if(staticSolved[staticActive]){if(staticActive<9){activateStatic(staticActive+1);$('static-field'+staticActive).focus()}else $('static-note9').textContent='Задание завершено.';return}const field=$('static-field'+staticActive),note=$('static-note'+staticActive),ok=norm(field.value)===norm(lesson.staticAnswers[staticActive]);note.textContent=ok?'Верно':'Попробуй ещё раз';if(ok){staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}}
+function exampleStatic(){const field=$('static-field'+staticActive),note=$('static-note'+staticActive);field.value=lesson.staticAnswers[staticActive];note.textContent='Ответ: '+lesson.staticAnswers[staticActive];staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}
+function speakSpanish(text){if(!window.speechSynthesis){$('audioMsg').textContent='Озвучка недоступна в этом браузере.';return}let voices=speechSynthesis.getVoices(),voice=voices.find(v=>v.voiceURI===$('pick').value)||voices.find(v=>v.lang.toLowerCase()==='es-ar')||voices.find(v=>v.lang.toLowerCase()==='es-419')||voices.find(v=>v.lang.toLowerCase().startsWith('es-'))||voices.find(v=>v.lang.toLowerCase().startsWith('es'));if(!voice){$('audioMsg').textContent='В браузере не найден испанский голос. Выбери испанский голос в настройках озвучки устройства.';return}let u=new SpeechSynthesisUtterance(text);u.lang='es-AR';u.voice=voice;speechSynthesis.cancel();speechSynthesis.speak(u)}document.addEventListener('click',e=>{const b=e.target.closest('.es');if(b)speakSpanish(b.dataset.say||b.textContent)});$('prev').onclick=()=>go(unit-1);$('next').onclick=()=>go(unit+1);$('level').onchange=()=>go(0);$('lesson').onchange=e=>go(+e.target.value);
+
+function scoreVoice(voice) {
+      const name = voice.name.toLowerCase();
+      const lang = voice.lang.toLowerCase().replace("_", "-");
+      if (name.includes("isabel") && lang.startsWith("es")) return 100;
+      if (name.includes("isabel")) return 90;
+      if (lang === "es-ar") return 80;
+      if (lang.startsWith("es-ar")) return 70;
+      if (lang.startsWith("es")) return 50;
+      return 0;
+    }
+
+    function menu() {
+  const voices = [...(window.speechSynthesis?.getVoices() || [])];
+  voices.sort((a,b) => scoreVoice(b)-scoreVoice(a) || a.name.localeCompare(b.name));
+  const pick = $('pick');
+  pick.replaceChildren(...voices.map(v => new Option(v.name+' ('+v.lang+')',v.voiceURI)));
+  if (!voices.length) pick.add(new Option('Голоса пока не загружены',''));
+  try {
+    const saved = localStorage.rioSelectedVoice;
+    if (voices.some(v => v.voiceURI === saved)) pick.value = saved;
+  } catch {}
+}
+menu();
+window.speechSynthesis?.addEventListener('voiceschanged',menu);
+$('pick').onfocus = menu;
+$('pick').onchange = () => {
+  try {localStorage.rioSelectedVoice = $('pick').value} catch {}
+  speakSpanish('¿Dónde vivís?');
+};
+
+let active = 0, recognizer = null, session = false;
+const answers = [];
+const practiceMemory={};
+let practiceKey=null;
+function savePractice(){
+ if(!practiceKey||!$('field0'))return;
+ const data={active,completed:$('current').textContent==='Завершено',tasks:[...document.querySelectorAll('.drill input')].map((f,i)=>({value:f.value,solved:!!answers[i],note:$('note'+i).textContent,colored:f.classList.contains('colored-answer')}))};
+ practiceMemory[practiceKey]=data;try{localStorage.setItem(practiceKey,JSON.stringify(data))}catch{}
+}
+function restorePractice(){
+ practiceKey='rio-practice-v1:A1:'+unit;
+ let data=practiceMemory[practiceKey];try{data=data||JSON.parse(localStorage.getItem(practiceKey))}catch{}
+ if(!data||!Array.isArray(data.tasks)||data.tasks.length!==lesson.tasks.length){activate(0);return;}
+ data.tasks.forEach((t,i)=>{ $('field'+i).value=t.value||'';answers[i]=!!t.solved;$('note'+i).textContent=t.note||'';if(t.colored)colorAnswer(i,lesson.tasks[i],!!t.solved);});
+ $('row0').hidden=true;active=Math.max(0,Math.min(lesson.tasks.length-1,Number(data.active)||0));$('row'+active).hidden=false;activate(active);if(data.completed)completePractice();
+}
+window.addEventListener('pagehide',savePractice);
+
+function dictionary(words,keepOrder=false,etymology=null,history={}){
+  const collator=new Intl.Collator('ru',{sensitivity:'base'});
+  const notes=etymology!==null;
+  return '<table class="reference-table'+(notes?' dictionary-etymology':'')+'">'+(notes?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Происхождение и ассоциации</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(([ru,sp])=>'<tr><td>'+ru+'</td><td>'+es(sp)+historyBook(history[sp])+'</td>'+(notes?'<td class="etymology-note">'+(etymology[sp]||'')+'</td>':'')+'</tr>').join('')+'</table>';
+}
+function practice(){
+  active=0; answers.length=0;
+  let previousTitle='';
+  const rows=lesson.tasks.map((t,i)=>{
+    const input='<span class="answer-wrap"><span class="answer-overlay" aria-hidden="true"></span><input id="field'+i+'" lang="es-AR" aria-label="Ответ '+(i+1)+'" onfocus="activate('+i+')" oninput="edited('+i+')" onkeydown="if(event.key===&quot;Enter&quot;) verify('+i+')" onscroll="syncAnswerScroll('+i+')"></span>';
+    const fill=t.type==='fill';
+    const title=t.title && t.title!==previousTitle?'<h3>'+t.title+'</h3>':'';
+    if(t.title)previousTitle=t.title;
+    const dialogue=t.dialogue?'<div class="task-dialogue">'+(t.context?'<p class="task-context">'+t.context+'</p>':'')+t.dialogue.map(([speaker,line,ru])=>'<p><b>'+speaker+':</b> '+es(line)+(ru?'<span class="task-translation">'+ru+'</span>':'')+'</p>').join('')+'</div><p class="task-hint"><b>Твоя реплика:</b> '+t.instruction+'</p>':'';
+    const prompt=fill?'<div class="fill-prompt">'+es(t.before)+' '+input+' '+es(t.after)+'</div>':dialogue||'<p class="task-prompt">'+(t.promptLang==='es'||(!t.promptLang&&/^[¿¡]/.test(t.prompt))?es(t.prompt):t.prompt)+'</p><p class="task-hint"><b>Задание:</b> '+t.instruction+'</p>';
+    const taskInput=fill?'':input;
+    const translation=fill?'<span class="pair-translation">'+t.translation+'</span>':'';
+    return '<section class="drill" id="row'+i+'" '+(i?'hidden':'')+'><small>Задание '+(i+1)+'</small>'+title+'<div class="exercise-content">'+prompt+taskInput+translation+'</div><div class="feedback" role="status" id="note'+i+'"></div></section>';
+  }).join('');
+  const conjugationRows=lesson.conjugation||lesson.sections?.find(s=>s.conjugation)?.conjugation||[];
+  const translated=conjugationRows.some(row=>row[2]);
+  const conjugation='<table class="reference-table"><tr><th>Местоимение</th>'+(translated?'<th>Перевод</th>':'')+'<th>Форма</th></tr>'+conjugationRows.map(([p,v,ru])=>'<tr><td>'+p+'</td>'+(translated?'<td><span class="ru">'+(ru||'')+'</span></td>':'')+'<td>'+es(v)+'</td></tr>').join('')+'</table>';
+  return '<article><h2>Практика</h2><p class="practice-enter-hint">Enter — проверить ответ / перейти дальше.</p>'+rows+'<div class="dock"><button id="back" type="button" onclick="previousTask()" disabled>Назад</button><button id="next-task" type="button" onclick="nextTask()">Далее</button><span id="current">1 / '+lesson.tasks.length+'</span><button id="action" onclick="verify(active)">Проверить</button><button id="unknown" onclick="example(active)">Я не знаю</button><button id="mic" onclick="toggleSession()">Голосовой ввод</button><button id="help-toggle" aria-controls="help" aria-expanded="false" onclick="toggleHelp()">Подсказка урока</button><span id="voice"></span></div><aside id="help" class="help-panel" aria-label="Подсказка к уроку" hidden><div class="help-head"><button type="button" class="help-close" aria-label="Закрыть подсказку" onclick="toggleHelp(false)">×</button></div><h2>Словарь</h2>'+dictionary(lesson.practiceVocabulary||lesson.addressWords||lesson.vocabulary||[],!!lesson.vocabularyOrdered)+(lesson.practiceHints?'<h2>Фразы практики</h2>'+dictionary(lesson.practiceHints,true):'')+(lesson.reference?'<h2>'+lesson.reference.title+'</h2>'+lesson.reference.html:conjugationRows.length?'<h2>'+(lesson.conjugationTitle||'Спряжение')+'</h2>'+conjugation:'')+'</aside></article><p class="practice-anecdote-link"><button class="primary" onclick="switchTab(2)">Перейти к анекдоту</button></p>';
+}
+function showTask(i){
+  if(i<0||i>=lesson.tasks.length)return;
+  detach();
+  $('row'+active).hidden=true;
+  active=i;
+  $('row'+active).hidden=false;
+  activate(active);
+  $('field'+active).focus();savePractice();
+}
+function previousTask(){if(active>0)showTask(active-1)}
+function nextTask(){if(active+1<lesson.tasks.length)showTask(active+1)}
+function activate(i){
+  if(i!==active)return;
+  $('current').textContent=(i+1)+' / '+lesson.tasks.length;
+  $('back').disabled=i===0;
+  $('next-task').disabled=i===lesson.tasks.length-1;
+  $('action').textContent=answers[i]?'Далее':'Проверить';
+  $('action').disabled=false;
+  $('action').classList.toggle('ready',!!answers[i]||!!$('field'+i).value.trim());
+  if(session && !answers[i])listen();
+}
+function edited(i){
+  if(i!==active)return;
+  answers[i]=false;
+  $('action').textContent='Проверить';
+  $('action').disabled=false;
+  $('action').classList.toggle('ready',!!$('field'+i).value.trim());
+  $('note'+i).textContent=''; clearAnswerColors(i);savePractice();
+}
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\p{P}]/gu,'').trim().replace(/\s+/g,' ')}
+function matchesPlace(value,prefixes){
+  return prefixes.some(p=>{const prefix=norm(p)+" "; if(!value.startsWith(prefix))return false; const place=value.slice(prefix.length); return /\p{L}/u.test(place)&&/^[\p{L}\p{N} -]+$/u.test(place)&&! /^(?:el|la|los|las|un|una|de|en|no|si)$/.test(place)&&! /(?:^| )(?:no|pero|vivo|vives|vivis|vive|vivimos|viven|soy|sos|somos|son)(?: |$)/.test(place);});
+}
+function verify(i){
+  if(i!==active)return;
+  if(answers[i]){
+    if(i+1<lesson.tasks.length){showTask(i+1);}
+    else {completePractice()}
+    return;
+  }
+  const t=lesson.tasks[i], value=norm($('field'+i).value);
+  const ok=t.placePrefixes ? matchesPlace(value,t.placePrefixes) : t.numeric ? /^[0-9]{3,10}$/.test(value) : t.prefix ? value.startsWith(norm(t.prefix)) && value.length>norm(t.prefix).length : t.free ? value.length>0 : [t.answer,...(t.accepted||[])].some(v=>norm(v)===value);
+  $('note'+i).textContent=ok?'Верно':'Попробуй ещё раз'; colorAnswer(i,t,ok);
+  if(ok){detach();answers[i]=true;$('action').classList.add('ready');$('action').textContent='Далее';$('action').disabled=false}savePractice();
+}
+function completePractice(){
+  endSession();
+  document.querySelectorAll('.drill input').forEach(field=>field.disabled=true);
+  $('current').textContent='Завершено';
+  $('back').disabled=true;
+  $('next-task').disabled=true;
+  $('unknown').disabled=true;
+  $('mic').disabled=true;
+  $('note'+active).textContent='Практика завершена.';
+  const action=$('action');
+  action.textContent='Начать заново';
+  action.classList.remove('ready');
+  action.onclick=restartPractice;savePractice();
+}
+function restartPractice(){
+  endSession();
+  answers.length=0;
+  active=0;
+  document.querySelectorAll('.drill').forEach((row,i)=>row.hidden=i!==0);
+  document.querySelectorAll('.drill input').forEach(field=>{field.disabled=false;field.value='';clearAnswerColors(Number(field.id.slice(5)))});
+  document.querySelectorAll('.feedback').forEach(note=>note.textContent='');
+  $('current').textContent='1 / '+lesson.tasks.length;
+  $('back').disabled=true;
+  $('next-task').disabled=false;
+  $('unknown').disabled=false;
+  $('mic').disabled=false;
+  $('voice').textContent='';
+  const action=$('action');
+  action.textContent='Проверить';
+  action.disabled=false;
+  action.classList.remove('ready');
+  action.onclick=()=>verify(active);
+  $('field0').focus();savePractice();
+}
+function example(i){clearAnswerColors(i);$('note'+i).textContent=lesson.tasks[i].answer;$('field'+i).focus();savePractice()}
+function detach(){
+  if(!recognizer)return;
+  recognizer.onresult=recognizer.onend=recognizer.onerror=null;
+  recognizer.abort();recognizer=null;
+}
+function endSession(){
+  session=false;detach();
+  if($('mic')) $('mic').textContent='Голосовой ввод';
+}
+function listen(){
+  detach();
+  const r=recognizer=new (window.SpeechRecognition||window.webkitSpeechRecognition)();
+  const i=active, field=$('field'+i), base=field.value.trim();
+  let startTimer=setTimeout(()=>{if(recognizer===r){endSession();$('voice').textContent='Ожидание доступа к микрофону превысило 15 секунд. Проверь разрешение для сайта в настройках браузера.'}},15000);
+  r.lang='es-AR';r.continuous=true;r.interimResults=true;
+  r.onstart=()=>clearTimeout(startTimer);
+  r.onresult=e=>{
+    if(answers[i] || active!==i || recognizer!==r)return;
+    field.value=[base,...Array.from(e.results,x=>x[0].transcript.trim())].filter(Boolean).join(' ');
+    edited(i);
+  };
+  r.onend=()=>{recognizer=null;if(session)listen()};
+  r.onerror=e=>{
+    clearTimeout(startTimer);
+    if(e.error==='no-speech')return;
+    endSession();
+    $('voice').textContent=e.error==='not-allowed'||e.error==='service-not-allowed'?'Браузер не разрешил доступ к микрофону. Разреши микрофон для этого сайта в настройках браузера, затем включи диктовку снова.':'Диктовка остановлена. Можно продолжить вводить ответы с клавиатуры.';
+  };
+  try{r.start()}catch{endSession();$('voice').textContent='Не удалось включить микрофон.'}
+}
+function toggleSession(){
+  if(session){endSession();return}
+  if(!(window.SpeechRecognition||window.webkitSpeechRecognition)){ $('voice').textContent='Используй диктовку клавиатуры.';return }
+  $('field'+active).focus();session=true;$('voice').textContent='';$('mic').textContent='Остановить диктовку';listen();
+}
+var practiceObserver;
+function setupPracticeHeight(){
+  practiceObserver?.disconnect();
+  const rows=[...document.querySelectorAll('.drill')];if(!rows.length)return;
+  const host=rows[0].parentElement;
+  let lastWidth=-1;
+  function measure(){
+    const width=host.clientWidth;if(width===lastWidth)return;lastWidth=width;
+    host.style.removeProperty('--task-height');
+    let max=0;
+    for(const row of rows){
+      const hidden=row.hidden;row.hidden=false;
+      const note=row.querySelector('.feedback'), old=note.textContent;
+      note.textContent=lesson.tasks[Number(row.id.slice(3))].answer||'';
+      max=Math.max(max,row.getBoundingClientRect().height);
+      note.textContent=old;row.hidden=hidden;
+    }
+    host.style.setProperty('--task-height',Math.ceil(max)+'px');
+  }
+  measure();practiceObserver=new ResizeObserver(measure);practiceObserver.observe(host);
+  document.fonts?.ready.then(()=>{if(host.isConnected){lastWidth=-1;measure()}});
+}
+function syncAnswerScroll(i){const f=$('field'+i);if(f)f.parentElement.querySelector('.answer-overlay').scrollLeft=f.scrollLeft;}
+render();
+
+function clearAnswerColors(i){const f=$('field'+i);if(!f)return;f.classList.remove('colored-answer');f.parentElement.querySelector('.answer-overlay').replaceChildren();}
+function colorAnswer(i,t,ok){const f=$('field'+i);clearAnswerColors(i);const raw=f.value;if(!raw)return;const words=raw.match(/\S+|\s+/g)||[];const actual=words.filter(w=>w.trim()).map(norm);const candidates=[t.answer,...(t.accepted||[])].filter(Boolean).map(x=>norm(x).split(' '));function align(a,b){const m=a.length,n=b.length,D=Array.from({length:m+1},()=>Array(n+1).fill(0));for(let x=0;x<=m;x++)D[x][0]=x;for(let y=0;y<=n;y++)D[0][y]=y;for(let x=1;x<=m;x++)for(let y=1;y<=n;y++)D[x][y]=Math.min(D[x-1][y]+1,D[x][y-1]+1,D[x-1][y-1]+(a[x-1]===b[y-1]?0:1));let x=m,y=n,marks=Array(m).fill(false);while(x||y){if(x&&y&&D[x][y]===D[x-1][y-1]+(a[x-1]===b[y-1]?0:1)){marks[x-1]=a[x-1]===b[y-1];x--;y--;}else if(x&&D[x][y]===D[x-1][y]+1)x--;else y--;}return {cost:D[m][n],marks};}const best=candidates.map(b=>align(actual,b)).sort((a,b)=>a.cost-b.cost)[0];const out=f.parentElement.querySelector('.answer-overlay');let k=0;for(const w of words){const span=document.createElement('span');span.textContent=w;span.className=(!w.trim()||ok||(!t.free&&!t.prefix&&!t.placePrefixes&&!t.numeric&&best?.marks[k]))?'answer-good':'answer-bad';if(w.trim())k++;out.append(span);}f.classList.add('colored-answer');syncAnswerScroll(i);}

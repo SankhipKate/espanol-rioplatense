@@ -1,0 +1,154 @@
+*{box-sizing:border-box}body{margin:0;background:#f7f8fc;color:#212440;font:17px/1.55 system-ui}header{background:#25254c;color:#fff;padding:19px max(5vw,calc((100vw - 1020px)/2));display:flex;align-items:center;gap:24px;flex-wrap:nowrap}header strong{font:italic bold 28px Georgia;white-space:nowrap;margin-right:auto;flex:0 0 auto}select,button,input{font:inherit;border:1px solid #ced0df;border-radius:9px;background:#fff;color:#353467;padding:8px 13px}header select{cursor:pointer}header #level{width:160px;flex:0 1 160px}header #lesson{width:780px;max-width:780px;min-width:0;flex:1 1 780px}button{cursor:pointer}button:hover{background:#efedfc}button:disabled{opacity:.5}main{max-width:1020px;margin:auto;padding:30px 5% 50px}.lesson-header{padding:12px 0 0;margin-bottom:28px}h1{font:500 clamp(32px,5vw,58px)/1.12 Georgia;margin:0 0 12px;letter-spacing:normal}.usage-note{font-size:13px;color:#676981;margin:0 0 18px}nav{display:flex;gap:6px;border-bottom:1px solid #d7d7e3;flex-wrap:wrap}nav button{border:0;background:transparent;border-radius:0;padding:12px 14px}nav .active{box-shadow:inset 0 -3px #594db1;color:#4c3b9e;font-weight:700}article{background:#fff;border:1px solid #dddfea;border-radius:18px;padding:clamp(18px,4vw,35px);margin-bottom:16px}h2{font:500 29px Georgia;margin:0 0 15px}.dialogue{display:grid;gap:14px;max-width:780px}.turn{display:grid;grid-template-columns:125px 1fr;gap:16px;padding:0 0 12px;border-bottom:1px solid #ececf3}.utterance{min-width:0}.turn:nth-child(even){background:transparent}.speaker{font-weight:650;color:#656980}.turn .es{font-size:19px}.es{border:0;padding:0;background:none;color:#443285;text-align:left}.es:hover{text-decoration:underline}.dictionary{display:grid;gap:7px}.dictionary div{display:flex;gap:12px}.dictionary .term{min-width:130px}.vocab-list{display:grid;gap:6px;margin-top:8px}table{border-collapse:collapse;width:520px;max-width:100%}th:first-child,td:first-child{width:300px}th,td{padding:8px;text-align:left;border-bottom:1px solid #ececf3}th{font-size:.85em;color:#606079}.actions,footer{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}footer{justify-content:space-between}.primary{background:#4c418f;color:#fff}.primary:hover{background:#38316f}.small-button{font-size:13px;padding:4px 9px}a{color:#534a80}input{margin:0}#status{font-weight:550;min-height:1.5em}.prompt{font-size:19px}.exercise-line{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:19px}.exercise-line input{width:170px}.task-meta{font-size:13px;color:#676981;margin-bottom:8px}.source{font-size:11px;color:#818499}.source a{color:#818499}.joke-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:24px}.joke-lines{display:flex;flex-direction:column;gap:12px}.joke-line{border:1px solid #e4e4ef;border-radius:12px;padding:12px 15px;background:#fbfbfe}.joke-line .translation{display:block;margin-top:8px;color:#443285}.joke-ru{border:0;padding:0;background:none;color:#443285;text-align:left;font:inherit;cursor:pointer}.joke-ru:hover{text-decoration:underline}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}@media(max-width:1100px){header{gap:12px}header strong{font-size:24px}header #level{width:120px;flex-basis:120px}header #lesson{width:auto;max-width:none;min-width:0}}@media(max-width:700px){header{flex-wrap:wrap}header strong{width:100%}header #lesson{width:100%;max-width:none;min-width:0}main{padding:20px 12px}.joke-layout{grid-template-columns:1fr}.turn{grid-template-columns:95px 1fr;gap:10px}th,td{padding:6px 3px}}
+
+body{background:#f7faf7;color:#171917}header,.primary,.primary:hover{background:#197545}button,select{color:#181918}.es,#answer,.joke-line .translation,a{color:#13804b}.ru,.pair span{color:#656b67}.joke-ru{color:#151715}h1{white-space:pre-line}.speaker{display:none}.dialogue .turn{display:block;position:relative;background:none;border:0;padding:0 0 0 1.5em}.turn:before{content:'—';position:absolute;left:0;color:#13804b}.pair{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1em;align-items:baseline;margin:12px 0}.pair input{width:8ch;padding:4px}nav .active{color:#197545;box-shadow:inset 0 -3px #197545}[hidden]{display:none!important}#status:empty,#voice:empty{display:none}details{margin:12px 0}summary{cursor:pointer}header label{display:grid;font-size:.8em;flex:0 1 220px;min-width:110px}header label select{width:100%;min-width:0}.drill{padding:1.2rem 0;border-top:1px solid #dde5df}.drill h3{margin:.15rem 0;font-weight:550}.drill small{color:#666}.controls{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:.65rem}.controls button:first-child{min-width:7em}.controls span{min-height:1.6em}.drill input{max-width:100%;color:#13804b}.drill .pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.drill .pair span{color:#626966}
+.dictionary div,.vocab-list div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:baseline;text-align:left;gap:.75rem}.dictionary div>*{text-align:left;min-width:0}.dock{position:sticky;bottom:0;background:white;border-top:2px solid #197545;padding:.6rem;display:grid;grid-template-columns:auto auto auto minmax(8em,auto) auto auto auto;align-items:center;gap:.45rem;z-index:1;overflow-x:auto}.dock #action{min-width:8em}.practice-enter-hint{margin:.25rem 0 .75rem;color:#666d68;font-size:.9rem}.drill:focus-within{background:#f3f8f3}.drill input{scroll-margin-block:20vh}#help.help-panel{position:fixed;inset:0 0 0 auto;margin:0;width:min(25rem,88vw);height:100dvh;max-height:100dvh;overflow:auto;border:1px solid #dce5de;border-radius:16px 0 0 16px;padding:1.25rem;background:#fff;box-shadow:0 0 20px #13271922;z-index:5}#help .help-head{position:sticky;top:-1.25rem;z-index:1;display:flex;justify-content:flex-end;margin:-1.25rem -1.25rem 1rem;padding:.5rem 1.25rem;background:#fff;border-bottom:1px solid #e5e9e5}#help .help-close{display:grid;place-items:center;width:2em;height:2em;padding:0;border:0;background:transparent;font-size:1.5rem;line-height:1}
+
+#pcic{font-size:.78rem;color:#6a706c}.reference-table{border-collapse:collapse;width:520px;max-width:100%}.reference-table td{width:50%;text-align:left;padding:8px;border-bottom:1px solid #ececf3}.drill{padding:1.15rem 0;border-top:1px solid #dce5de}.drill small{display:block;margin-bottom:.4rem}.drill h3{margin:.1rem 0 .55rem;font-size:1.12rem;font-weight:600}.exercise-content{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 20px;align-items:center}.task-prompt{margin:0;color:#13804b;font-size:1.12rem}.task-hint,.pair-translation{margin:0;color:#666d68}.exercise-content input{grid-column:1/-1;justify-self:start;width:min(26rem,100%);min-height:2.6rem}.feedback{min-height:1.5rem;margin-top:.35rem;font-weight:600;color:#197545}.feedback:empty{min-height:0}.dock #voice{flex-basis:100%;color:#8a3b26}.reference-table .es{font-size:inherit}.task-prompt .es{font-size:inherit}
+@media(max-width:650px){.exercise-content{grid-template-columns:1fr}.exercise-content input{grid-column:1}.pair-translation{grid-column:1}}
+
+/* Header selectors share one labeled, equal-height control style. */
+header{align-items:end;gap:16px}header strong{margin-right:0;align-self:center}header label.header-choice{display:grid;gap:5px;font-size:.8rem;line-height:1.15;white-space:nowrap;min-width:0}header #level-choice{flex:0 1 150px}header #lesson-choice{flex:1 1 500px}header #voice-choice{flex:0 1 220px}header .header-choice select{height:48px;min-height:48px;width:100%;padding:7px 12px}.fill-prompt{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;min-width:0}.fill-prompt input{width:8ch;min-width:6ch;flex:0 0 auto}.task-prompt{grid-column:1/-1;margin:0 0 .2rem}.task-hint{grid-column:1/-1;color:#171917;margin:0 0 .35rem;line-height:1.45}.exercise-content input{grid-column:1/-1}.pair-translation{grid-column:2;grid-row:1;color:#666d68}.reference-table td:first-child{width:50%;text-align:left}.reference-table td:last-child{text-align:left}
+@media(max-width:700px){header{align-items:stretch}header #level-choice,header #lesson-choice,header #voice-choice{flex:1 1 100%}header .header-choice select{height:48px}}
+
+/* Keep the header controls within their intended columns. */
+header{display:grid;grid-template-columns:max-content 150px minmax(340px,520px) 220px;justify-content:space-between;align-items:end;gap:16px}header strong{flex:none;white-space:nowrap}header #level-choice,header #lesson-choice,header #voice-choice{min-width:0}header #level-choice{width:150px;flex:none}header #lesson-choice{width:auto;flex:none}header #voice-choice{width:220px;flex:none}header #level,header #lesson,header #pick{width:100%;max-width:100%;min-width:0;flex:none;height:48px;min-height:48px}
+.joke-layout{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}.joke-layout>div,.joke-layout>aside{min-width:0}.joke-layout aside article{width:100%;min-width:0}.joke-layout .reference-table{width:100%;table-layout:fixed}.practice-anecdote-link{margin:1.2rem 0}
+@media(max-width:1050px){header{grid-template-columns:minmax(200px,1fr) 130px minmax(260px,1.7fr) 190px;gap:10px}header #level-choice{width:130px}header #voice-choice{width:190px}}
+@media(max-width:760px){header{grid-template-columns:1fr 1fr}header strong{grid-column:1/-1}header #level-choice,header #lesson-choice,header #voice-choice{width:auto}header #voice-choice{grid-column:1/-1}.joke-layout{grid-template-columns:1fr}}
+@media(max-width:900px){header{grid-template-columns:130px minmax(260px,1fr) 190px}header strong{grid-column:1/-1}}
+
+/* Compact header controls without wrapping the logo prematurely. */
+header .header-choice select{height:2em;min-height:0;padding:0 .65em;line-height:1}
+@media(max-width:1000px){
+  header{display:grid;grid-template-columns:max-content minmax(72px,90px) minmax(170px,1fr) minmax(130px,170px);justify-content:space-between;align-items:end;gap:8px;padding-left:2vw;padding-right:2vw}
+  header strong{grid-column:auto;font-size:clamp(19px,3.3vw,26px);white-space:nowrap}
+  header #level-choice,header #lesson-choice,header #voice-choice{width:auto;min-width:0}
+  header #level,header #lesson,header #pick{width:100%;max-width:100%;min-width:0;height:2em;min-height:0;padding:0 .65em;line-height:1}
+}
+@media(max-width:650px){
+  header{grid-template-columns:minmax(90px,.4fr) minmax(190px,1.6fr);gap:10px;padding:12px 4vw}
+  header strong{grid-column:1/-1}
+  header #level-choice,header #lesson-choice{width:auto}
+  header #voice-choice{grid-column:1/-1;width:auto}
+}
+
+/* Final header layout: labels do not affect the vertical centering of controls. */
+header{display:flex;flex-flow:row wrap;justify-content:center;align-items:center;column-gap:clamp(8px,1.2vw,18px);row-gap:24px;padding:30px clamp(12px,2vw,40px) 18px}
+header strong{align-self:center;flex:0 0 auto;margin:0;font-size:clamp(19px,2.7vw,28px);white-space:nowrap}
+header label.header-choice{position:relative;display:block;flex:none;min-width:0;height:2em;padding:0;line-height:1;font-size:16px;white-space:nowrap}
+header label.header-choice>span{position:absolute;bottom:calc(100% + 3px);left:0;line-height:1.15;font-size:13px}
+header #level-choice{width:88px}
+header #lesson-choice{width:clamp(220px,26vw,300px)}
+header #voice-choice{width:clamp(132px,15vw,170px)}
+header .header-choice select{display:block;width:100%;height:2em;min-height:0;max-width:100%;padding:0 .55em;font-size:16px;line-height:1}
+#help form{position:sticky;top:-1.5rem;z-index:5;display:flex;justify-content:flex-end;margin:-1.5rem -1.5rem 1rem;padding:.65rem 1.5rem;background:#fff;border-bottom:1px solid #e5e9e5}
+#help .help-close{display:grid;place-items:center;width:2em;height:2em;padding:0;border:0;background:transparent;font-size:1.5rem;line-height:1}
+#help .reference-table+h2{margin-top:2rem}
+#help .reference-table th:first-child,#help .reference-table td:first-child{width:50%;text-align:left}
+#help .reference-table th:last-child,#help .reference-table td:last-child{text-align:left}
+.practice-anecdote-link{text-align:left;padding:.6rem 0 1.2rem}
+
+@media(min-width:1001px){header #lesson-choice{width:240px}header #voice-choice{width:140px}}
+.examples-table .es{white-space:normal}
+.examples-table td{vertical-align:top}
+
+/* Identical select height at every viewport width. */
+header #level,header #lesson,header #pick{height:32px!important;min-height:32px!important;max-height:32px!important;box-sizing:border-box!important;padding-block:0!important;font-size:16px!important;line-height:16px!important}
+
+/* Keep a visible inset between each native select's arrow and its right edge. */
+header .header-choice select{appearance:none;-webkit-appearance:none;padding-right:2.1em!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23181918' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:12px 8px}
+
+/* Green denotes Spanish text only; feedback and Russian prompts stay gray. */
+.task-prompt,.task-hint,.feedback{color:#666d68}
+.task-prompt .es{color:#13804b}
+.joke-ru,.joke-ru:hover{color:#666d68;text-decoration:none;background:transparent}
+.dock #action.ready{background:#197545;color:#fff;border-color:#197545;font-weight:700}
+.dock #action.ready:hover{background:#12643b}
+
+/* Reserve feedback space before a response appears. */
+.drill .feedback,.drill .feedback:empty{height:1.7rem;min-height:1.7rem;overflow:hidden}
+
+/* Версия релиза рядом с заголовком урока; не влияет на сетку шапки. */
+.site-version{display:block;width:max-content;margin:0 0 12px auto;padding:2px 9px;border-radius:999px;background:#e6f2e9;color:#196b41;font:600 12px/1.5 system-ui,sans-serif;letter-spacing:.02em}
+
+/* Источник и номер релиза в одной нижней строке. */
+.source-row{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-top:1rem}
+.source-row #pcic{margin:0;flex:1;min-width:0}
+.source-row .site-version{display:block;flex:none;margin:0 0 0 auto;padding:0;background:transparent;color:#656b67;font-size:12px}
+.task-dialogue{grid-column:1/-1}.task-dialogue p{margin:.35rem 0;color:#666d68}.task-dialogue .es{font-size:inherit}.task-translation{display:block;color:#666d68;font-size:.9em}.drill .feedback,.drill .feedback:empty{height:auto;min-height:3.4rem;overflow:visible}
+@media(max-width:520px){.source-row{align-items:flex-start}}
+/* Правила чтения: таблица с визуально отделёнными строками вместо тесной сетки. */
+.sound-table{width:100%;border-collapse:separate;border-spacing:0 8px;table-layout:fixed}
+.sound-table th{border:0;padding:0 10px 4px;color:#626966;text-align:left}
+.sound-table td,.sound-table td:first-child,.sound-table td:last-child{width:auto;padding:10px 12px;vertical-align:top;border:0;background:#f2f8f4;text-align:left}
+.sound-table td:first-child{width:24%;border-radius:10px 0 0 10px;font-weight:650;color:#136d42}
+.sound-table td:nth-child(2){width:36%}
+.sound-table td:last-child{width:40%;border-radius:0 10px 10px 0}
+.sound-table .es{color:#13804b}
+@media(max-width:600px){.sound-table{table-layout:auto}.sound-table th,.sound-table td{padding:7px 6px!important;font-size:14px}.sound-table td:first-child{width:25%}.sound-table td:nth-child(2){width:35%}}
+.dock #back{background:#fff;color:#196b41}
+.dock #back:disabled{opacity:.45;cursor:default}
+
+.latin-letter{color:#13804b;font-weight:650;font-family:ui-monospace,SFMono-Regular,monospace}
+.alphabet-table{width:100%}.alphabet-table td:first-child,.alphabet-table th:first-child{width:25%}.alphabet-table td:last-child,.alphabet-table th:last-child{width:75%}
+
+/* В правилах чтения выделены только обозначения букв и звуков. */
+.sound-table .ru-sound{color:#666d68;font-weight:700}
+.sound-table .latin-letter{color:#13804b;font-weight:700}
+
+/* Практическая панель сохраняет порядок и размеры ячеек при смене действий. */
+.dock>*{white-space:nowrap}.dock #current{text-align:center;min-width:3.2em}.dock button:disabled{opacity:.5;cursor:default}
+@media(max-width:760px){.dock{grid-template-columns:repeat(7,max-content);justify-content:start}}
+
+.etymology-hint{display:flex;align-items:flex-start;gap:8px}.etymology-hint svg{flex:none;color:#197545}.etymology-toggle{display:inline-flex;vertical-align:middle;align-items:center;justify-content:center;padding:3px;margin-left:7px;border:0;background:transparent;color:#197545}.etymology-toggle[aria-expanded=true]{background:#e8f3eb}.etymology-detail[hidden]{display:none}.etymology-detail td{padding:5px 0 10px}.etymology-detail td div{background:#f1f6f2;border-radius:8px;padding:10px 13px;font-size:14px;line-height:1.5}
+
+/* Feedback controls shared by all lessons. */
+.report-host{position:relative}.report-trigger{position:absolute;top:8px;right:8px;display:grid;place-items:center;width:30px;height:30px;padding:0;color:#666d68;background:transparent;border:0;border-radius:6px;z-index:1}.report-trigger:hover{background:#eef3ef}.report-trigger:focus-visible{outline:2px solid #197545;outline-offset:2px}.report-host>h2:first-child,.report-host>small:first-child{padding-right:32px}#help .help-head{gap:8px;align-items:center}#help .help-head .report-trigger{position:static;flex:none}
+#report-dialog{width:min(540px,calc(100% - 32px));border:1px solid #dddfea;border-radius:16px;padding:24px;color:inherit;background:white}#report-dialog::backdrop{background:#25254c66}#report-context{font-size:13px;color:#676981}#report-comment{display:block;width:100%;font:inherit;border:1px solid #ced0df;border-radius:8px;padding:10px;resize:vertical;margin-top:8px}#report-status{min-height:1.5em;font-size:14px}.report-actions{display:flex;justify-content:flex-end;gap:8px}
+
+.answer-good{color:#16834c}.answer-bad{color:#888}
+
+/* Lesson 5: paired translations and content-sized tables. */
+.l5-table{width:auto;max-width:100%;border-collapse:collapse;table-layout:auto}.l5-table th,.l5-table td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid #dde5df;width:auto}.l5-table th{font-weight:500;color:inherit}.l5-pairs td,.l5-pairs th,.l5-form td,.l5-form th{width:auto}.l5-table .es{font-size:inherit;white-space:normal;text-align:left}.l5-translation{display:block;font-size:.9em}.l5-status td:last-child{width:auto}.l5-form-value{display:inline-block;min-width:12ch;max-width:100%;border:1px solid #ced0df;border-radius:7px;padding:5px 10px}.l5-table .es b{pointer-events:none}@media(max-width:480px){.l5-table td,.l5-table th{padding:7px 4px;overflow-wrap:anywhere}.l5-articles{font-size:.85em}}
+
+/* Compact reading columns and consistent article-table spacing. */
+.sound-table th:nth-child(1){width:25%}.sound-table th:nth-child(2){width:50%}.sound-table th:nth-child(3){width:25%}.sound-table td:first-child{width:25%}.sound-table td:nth-child(2){width:50%}.sound-table td:last-child{width:25%}
+.l5-articles{table-layout:auto}.l5-articles th,.l5-articles td{padding-inline:16px}.l5-articles th:first-child,.l5-articles td:first-child{width:1%;white-space:nowrap}.l5-articles th:nth-child(2),.l5-articles th:nth-child(3){width:16ch}.l5-articles th:nth-child(2),.l5-articles th:nth-child(3){white-space:nowrap}
+@media(max-width:600px){.sound-table{table-layout:fixed}.l5-articles th,.l5-articles td{padding-inline:6px;white-space:normal!important}.l5-articles th:nth-child(2),.l5-articles th:nth-child(3){width:auto}}
+
+/* Shared practice: fixed task height and in-field answer colouring. */
+.drill{height:var(--task-height,auto)}
+.drill .feedback,.drill .feedback:empty{height:auto;min-height:3.4rem;overflow:visible;overflow-wrap:anywhere}
+.answer-wrap{position:relative;display:block;grid-column:1/-1;justify-self:start;width:min(26rem,100%);min-width:0}
+.exercise-content .answer-wrap input{display:block;width:100%;position:relative;background:transparent;min-width:0}
+.fill-prompt .answer-wrap{width:8ch;min-width:6ch;flex:0 0 auto}
+.answer-overlay{position:absolute;inset:1px;display:block;padding:8px 13px;white-space:pre;overflow:hidden;pointer-events:none;font:inherit;line-height:inherit;visibility:hidden}
+.answer-wrap:has(.colored-answer) .answer-overlay{visibility:visible}
+.drill input.colored-answer{color:transparent;caret-color:#13804b}
+.drill input.colored-answer::selection{color:#13804b;background:#d8e9dd}
+
+/* v67: compact columns with equal content gutters, not equal column widths. */
+.l5-table.l5-articles{width:max-content;max-width:100%;table-layout:auto}
+.l5-table.l5-articles th,.l5-table.l5-articles td{width:auto;white-space:nowrap;padding-inline:12px;overflow-wrap:normal}
+.l5-table.l5-pairs th,.l5-table.l5-pairs td,.l5-table.l5-status th,.l5-table.l5-status td{padding-inline:16px;width:auto}
+.reference-table.dictionary-etymology{width:100%;table-layout:auto}
+.reference-table.dictionary-etymology th,.reference-table.dictionary-etymology td{width:auto;vertical-align:top}
+.reference-table.dictionary-etymology col:nth-child(3){width:55%}
+.dictionary-etymology .etymology-note{color:#656b67;font-size:.9em;overflow-wrap:anywhere}
+.answer-wrap .answer-overlay{z-index:1;visibility:hidden;box-sizing:border-box}
+.answer-wrap:has(.colored-answer) .answer-overlay{visibility:visible}
+.drill input.colored-answer{-webkit-text-fill-color:transparent;color:transparent;caret-color:#13804b}
+@media(max-width:480px){.l5-table.l5-articles th,.l5-table.l5-articles td{padding-inline:5px;white-space:normal}.l5-table.l5-pairs th,.l5-table.l5-pairs td,.l5-table.l5-status th,.l5-table.l5-status td{padding-inline:8px}.reference-table.dictionary-etymology col:nth-child(3){width:48%}}
+
+/* Lesson 6: content-sized tables, including practice reference. */
+.reference-table.l6-compact{width:max-content;max-width:100%;table-layout:auto}
+.reference-table.l6-compact th,.reference-table.l6-compact td,#help .reference-table.l6-compact th,#help .reference-table.l6-compact td{width:auto;vertical-align:top;padding:8px 12px;text-align:left}
+@media(max-width:480px){.reference-table.l6-compact th,.reference-table.l6-compact td,#help .reference-table.l6-compact th,#help .reference-table.l6-compact td{padding-inline:6px}}
+
+.future-marker{color:#a0a3af;font-size:.68em;vertical-align:super;line-height:0;margin-left:2px;font-weight:400}.future-notes{margin-top:24px;padding-top:0;color:#666a80;font-size:.85em;line-height:1.55}.future-notes>div+div{margin-top:5px}.future-number{color:#9699a5}.future-notes a{color:#087b45;text-decoration:underline}
+
+.history-book{display:inline-flex;vertical-align:middle;align-items:center;justify-content:center;margin-left:5px;padding:3px;border:0;background:transparent;color:#197545;cursor:pointer}.history-book:focus-visible{outline:2px solid currentColor}#history-dialog{max-width:min(540px,90vw);max-height:85vh;overflow:auto;padding:20px;border:1px solid #aaa;border-radius:12px}#history-dialog::backdrop{background:#0006}#history-body{line-height:1.5;margin-bottom:16px}
+
+.l5-rules td>div+div{margin-top:.55em}
+.l5-rules td:empty{padding-block:0}
+@media(max-width:560px){.l5-rules{font-size:.9em}.l5-rules :is(th,td){overflow-wrap:anywhere;padding:7px 4px;hyphens:auto}.l5-rules button.es{max-width:100%;overflow-wrap:anywhere}}

@@ -1,0 +1,124 @@
+/* Только содержание урока 2; общий каркас находится в app.js. */
+window.RIO_LESSONS = window.RIO_LESSONS || {};
+const alphabet02 = [
+  ['a','a'],['b','be larga','be, be grande, be alta'],['c','ce'],['d','de'],['e','e'],['f','efe'],['g','ge'],
+  ['h','hache'],['i','i','i latina'],['j','jota'],['k','ka'],['l','ele'],['m','eme'],
+  ['n','ene'],['ñ','eñe'],['o','o'],['p','pe'],['q','cu'],['r','erre','ere'],
+  ['s','ese'],['t','te'],['u','u'],['v','ve corta','uve, ve, ve chica, ve chiquita, ve pequeña, ve baja'],['w','doble ve','uve doble, ve doble, doble uve, doble u'],
+  ['x','equis'],['y','i griega','ye'],['z','zeta']
+];
+const say02 = text => '<button class="es" lang="es-AR">'+text+'</button>';
+const letter02 = (letter, spoken) => '<button class="es" lang="es-AR" data-say="'+spoken+'">'+letter+'</button>';
+const names02 = (primary, variants) => [primary, ...(variants?variants.split(', '):[])].map(say02).join(' · ');
+const rows02 = (heads, rows) => '<table class="sound-table"><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const reading02 = rows02(['Буква или сочетание','Как звучит','Пример'], [
+  ['a · e · i · o · u','Гласные произносятся отчётливо, особенно безударная <span class="latin-letter">o</span>',say02('comida')+' · '+say02('tomate')],
+  ['b · v','Произносятся одинаково: один звук между <span class="ru-sound">б</span> и <span class="ru-sound">в</span>',say02('buen')+' · '+say02('Vega')],
+  ['c + a/o/u','<span class="ru-sound">к</span>',say02('casa')],
+  ['c + e/i','<span class="ru-sound">с</span>',say02('Cecilia')],
+  ['qu + e/i','<span class="ru-sound">к</span>; <span class="latin-letter">u</span> не читается',say02('Quique')],
+  ['g + a/o/u','<span class="ru-sound">г</span>',say02('gato')],
+  ['g + e/i','<span class="ru-sound">х</span>',say02('gente')],
+  ['gu + a/o/u','<span class="ru-sound">гу</span>; <span class="latin-letter">u</span> читается',say02('guapo')],
+  ['gu + e/i','<span class="ru-sound">г</span>; <span class="latin-letter">u</span> не читается',say02('Guillermo')],
+  ['gü + e/i','<span class="ru-sound">гу</span>; <span class="latin-letter">ü</span> читается',say02('pingüino')],
+  ['h','Не читается',say02('hola')],
+  ['j','<span class="ru-sound">х</span>',say02('José')],
+  ['ll','<span class="ru-sound">ш</span> или <span class="ru-sound">ж</span>',say02('calle')],
+  ['y + гласная','<span class="ru-sound">ш</span> или <span class="ru-sound">ж</span>',say02('yo')],
+  ['y отдельно / в конце','<span class="ru-sound">и</span> / <span class="ru-sound">й</span>',say02('Lola y Leo')+' · '+say02('hoy')],
+  ['ñ','<span class="ru-sound">нь</span>',say02('Peña')],
+  ['r · rr','Между гласными <span class="latin-letter">r</span> короткая; в начале слова <span class="latin-letter">r</span> и сочетание <span class="latin-letter">rr</span> — раскатистые',say02('pero')+' · '+say02('Rosario')+' · '+say02('perro')],
+  ['z','<span class="ru-sound">с</span>',say02('zapato')]
+].map(([letters,sound,example])=>[letters.replace(/[a-zü]+/gi,letter=>'<span class="latin-letter">'+letter+'</span>'),sound,example]));
+const stress02 = rows02(['Окончание или знак','Куда падает ударение','Примеры'], [
+  ['Гласная, n, s','На предпоследний слог',say02('Lola')+' · '+say02('Carmen')],
+  ['Другая согласная','На последний слог',say02('papel')],
+  ['Знак ударения á, é, í, ó, ú — tilde','На гласную со знаком',say02('José')+' · '+say02('María')]
+]);
+const vocab02 = [
+  ['буква','letra'],['имя','nombre'],['как пишется?','¿Cómo se escribe?'],
+  ['писать','escribir'],['пишется…','Se escribe…'],['слово','palabra'],['слушать','escuchar'],
+  ['фамилия','apellido'],['читать','leer'],['знак ударения','tilde']
+];
+window.RIO_LESSONS[2] = {
+  title:'Алфавит и произношение',subtitle:'Имя по буквам',
+  tabs:['Урок','Практика','Анекдот'],
+  pcicUrl:'https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/04_ortografia_inventario_a1-a2.htm#11',
+  pcicLabel:'Алфавит и написание букв — Plan Curricular del Instituto Cervantes, A1',
+  objective:'Узнать названия букв, попросить собеседника произнести имя по буквам и назвать по буквам своё имя или фамилию.',
+  dialogueTitle:'Записываем имя',
+  dialogue:[
+    ['Лола','Buen día. Me llamo Lola.','Доброе утро. Меня зовут Лола.'],
+    ['Лео','¿Cómo se escribe Lola?','Как пишется Лола?'],
+    ['Лола','Ele, o, ele, a.','Эле, о, эле, а.'],
+    ['Лео','¿Y tu apellido?','А твоя фамилия?'],
+    ['Лола','Peña. Pe, e, eñe, a.','Пенья. Пе, э, эн\'е, а.']
+  ],
+  sections:[
+    {title:'Буквы и названия',html:'<p>В испанском алфавите 27 букв. Нажми на букву или её название, чтобы услышать название.</p><table class="reference-table alphabet-table"><tr><th>Буква</th><th>Название</th></tr>'+alphabet02.map(([letter,name,variants])=>'<tr><td>'+letter02(letter,name)+'</td><td>'+names02(name,variants)+'</td></tr>').join('')+'</table>'},
+    {title:'Правила чтения',html:reading02},
+    {title:'Ударение',html:stress02}
+  ],
+  examples:[
+    ['¿Cómo se escribe Hugo?','Как пишется Хуго?'],
+    ['Se escribe con hache.','Пишется с буквой эйч.'],
+    ['Mi apellido es Sol.','Моя фамилия — Соль.'],
+    ['María tiene tilde en la i.','В имени Мария знак ударения над i.']
+  ],
+  vocabulary:vocab02,
+  tasks:[
+    {title:'Знакомство',context:'Ты подходишь к девушке.',dialogue:[],instruction:'Спроси, как её зовут.',answer:'¿Cómo te llamás?'},
+    {context:'Она отвечает: «Меня зовут Лола».',dialogue:[],instruction:'Напиши её ответ по-испански.',answer:'Me llamo Lola.'},
+    {dialogue:[['Лола','Me llamo Lola.','Меня зовут Лола.']],instruction:'Спроси, как пишется её имя.',answer:'¿Cómo se escribe Lola?'},
+    {context:'Лола отвечает: «Пишется эле, о, эле, а».',dialogue:[],instruction:'Напиши её ответ по-испански.',answer:'Se escribe ele o ele a.',accepted:['Lola se escribe ele o ele a.']},
+    {context:'Лола сказала, как пишется её имя.',dialogue:[],instruction:'Спроси: «А твоя фамилия?»',answer:'¿Y tu apellido?'},
+    {context:'Лола отвечает: «Моя фамилия — Пенья».',dialogue:[],instruction:'Напиши её ответ по-испански.',answer:'Mi apellido es Peña.'},
+    {dialogue:[['Лола','Mi apellido es Peña.','Моя фамилия — Пенья.']],instruction:'Спроси: «Как пишется твоя фамилия?»',answer:'¿Cómo se escribe tu apellido?'},
+    {context:'Лола отвечает: «Пишется пе, э, эн\'е, а».',dialogue:[],instruction:'Напиши её ответ по-испански.',answer:'Se escribe pe e eñe a.',accepted:['Peña se escribe pe e eñe a.']},
+    {title:'Теперь она спрашивает тебя',dialogue:[['Лола','¿Cómo te llamás?','Как тебя зовут?']],instruction:'Ответь: «Меня зовут Хуго».',answer:'Me llamo Hugo.'},
+    {dialogue:[['Лола','¿Hugo es nombre o apellido?','Хуго — имя или фамилия?']],instruction:'Ответь: «Хуго — имя».',answer:'Hugo es un nombre.'},
+    {dialogue:[['Лола','¿Cómo se escribe Hugo?','Как пишется Хуго?']],instruction:'Ответь: «Хуго пишется эйч, у, хе, о».',answer:'Hugo se escribe hache u ge o.',accepted:['Se escribe hache u ge o.']},
+    {title:'Пишем слово',dialogue:[['Лола','¿Cómo se escribe jugo?','Как пишется слово «сок»?']],instruction:'Напиши по-испански полное предложение: «Слово „сок“ пишется…» Дальше назови все буквы по порядку.',answer:'La palabra jugo se escribe jota u ge o.'},
+    {title:'Первые буквы',context:'Как называется первая буква в фамилии Vega?',dialogue:[],instruction:'Напиши её название по-испански.',answer:'Ve corta.',accepted:['Uve.','Ve baja.']},
+    {context:'Как называется первая буква в имени Wanda?',dialogue:[],instruction:'Напиши её название по-испански.',answer:'Doble ve.',accepted:['Uve doble.','Ve doble.','Doble uve.']},
+    {context:'Как называется первая буква в имени Ximena?',dialogue:[],instruction:'Напиши её название по-испански.',answer:'Equis.'},
+    {context:'Как называется первая буква в имени Yolanda?',dialogue:[],instruction:'Напиши её название по-испански.',answer:'I griega.',accepted:['Ye.']},
+    {context:'Как называется первая буква в имени Zoe?',dialogue:[],instruction:'Напиши её название по-испански.',answer:'Zeta.'},
+    {title:'Что дальше',dialogue:[['Лола','¿Leer o escuchar?','Читать или слушать?']],instruction:'Ответь: «Слушать».',answer:'Escuchar.'},
+    {dialogue:[['Лола','¿Y ahora?','А теперь?']],instruction:'Ответь: «Читать».',answer:'Leer.'},
+    {dialogue:[['Лола','¿Y después?','А потом?']],instruction:'Ответь: «Писать».',answer:'Escribir.'},
+    {title:'Уточни знак',prompt:'Лео смотрит на имя Lucía и спрашивает: «¿Tilde?»',instruction:'Ответь: «Да, знак ударения».',answer:'Sí, tilde.'}
+  ],
+  practiceVocabulary:vocab02,
+  practiceHints:[['сок','jugo'],['а теперь?','¿Y ahora?'],['а потом?','¿Y después?']],
+  reference:{title:'Алфавит: названия букв',html:'<table class="reference-table alphabet-table"><tr><th>Буква</th><th>Название</th></tr>'+alphabet02.map(([letter,name,variants])=>'<tr><td>'+letter02(letter,name)+'</td><td>'+names02(name,variants)+'</td></tr>').join('')+'</table>'},
+  joke:{lines:[
+    ['Пепе, как пишется «бала» (пуля)?','Pepe, ¿cómo se escribe bala?'],
+    ['Так, как звучит, Маноло.','Pues como suena, Manolo.'],
+    ['И Маноло пишет: «БУМ!»','Y Manolo escribe: ¡PUM!']
+  ],source:'https://www.asale.org/sites/default/files/Glosas_Volumen_7_N10_-_Septiembre_2012.pdf#page=7'},
+  jokeDictionary:[['как пишется','cómo se escribe'],['пуля','bala'],['ну, так','pues'],['как звучит','como suena'],['и','y'],['пишет','escribe'],['бум!','¡PUM!']]
+};
+
+window.RIO_LESSONS[2].etymology = {
+  "letra": "От лат. littera — буква. рус. <b>литература</b>.",
+  "nombre": "От лат. nomen — имя, название. рус. <b>номинация, номенклатура</b>.",
+  "escribir": "От лат. scribere — писать. англ. <b>subscribe</b> — подписываться (subscription — подписка).",
+  "palabra": "От лат. parabola, заимствованного из греческого, — сравнение, иносказание, притча. рус. <b>пароль</b> — секретное слово — через французское parole восходит к тому же источнику.",
+  "apellido": "Связано с лат. appellare — обращаться, называть, призывать. англ. <b>appeal</b> — обращаться с просьбой; рус. <b>апелляция</b>.",
+  "leer": "От лат. legere — собирать, выбирать, читать. рус. <b>лектор</b> — тот, кто читает лекцию."
+};
+
+// Cross-references and additional valid answers.
+{ const l=window.RIO_LESSONS[2];
+l.tasks[0].accepted=[...new Set([...(l.tasks[0].accepted||[]),...["Cómo te llamás vos", "Cómo vos te llamás"]])];
+l.tasks[1].accepted=[...new Set([...(l.tasks[1].accepted||[]),...["Yo me llamo Lola"]])];
+l.tasks[5].accepted=[...new Set([...(l.tasks[5].accepted||[]),...["Peña", "Es Peña"]])];
+l.tasks[8].accepted=[...new Set([...(l.tasks[8].accepted||[]),...["Yo me llamo Hugo"]])];
+l.tasks[12].accepted=[...new Set([...(l.tasks[12].accepted||[]),...["Ve"]])];
+l.tasks[20].accepted=[...new Set([...(l.tasks[20].accepted||[]),...["Sí, es una tilde", "Sí, es tilde"]])];
+}
+
+window.RIO_LESSONS[2].footnotes={"dialogue": [[13, "Возвратные глаголы", ["Me llamo"]], [7, "Притяжательные слова", ["tu"]]], "examples": [[7, "Притяжательные слова", ["Mi"]], [8, "Спряжение tener", ["tiene"]], [16, "Артикли", ["la"]]]};
+
