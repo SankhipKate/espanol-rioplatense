@@ -1,6 +1,27 @@
-const LESSON_TITLES=["О курсе Español rioplatense", "Глагол Ser; первое знакомство", "Алфавит и произношение; имя по буквам", "Ser de — страны и национальности", "Глаголы на -ir; место жительства", "Род и число существительных — семья", "No и tampoco — отрицание и переспрос", "Притяжательные слова и цифры", "Tener и числительные — возраст", "Глаголы на -ar — работа и учёба", "Глаголы на -er — еда и напитки", "Чередование гласных в корне глагола", "Неправильные формы и орфографические изменения глаголов", "Возвратные глаголы — распорядок дня", "Gusta и gustan — увлечения", "Hay — наличие", "Определённый, неопределённый и нулевой артикль", "Estar и предлоги места — месторасположение", "Согласование прилагательных — описание жилья", "Hay и ver — животные и растения в парке", "Este, ese, aquel — выбор предмета", "Ser, estar и tener — внешность и самочувствие", "Cuesta и cuestan — цены", "Cuánto, mucho, poco, bastante — количество продуктов", "Querer и poder — заказ в кафе", "Lo, la, los, las — замена названия вещи", "Más… que и menos… que — сравнение цен", "Ir и предлоги en, a, de — передвижение по городу", "Tener que — поездка в транспорте", "Время по часам — расписание", "Дни недели, месяцы и даты", "Hace, hay, llueve — погода", "Estar + gerundio — действие сейчас", "Ir a + инфинитив — ближайшие планы", "Saber и короткие ответы — выразить свою позицию", "Сокращения, аббревиатуры и символы — читать объявления и анкеты"];
 const $=id=>document.getElementById(id),card=(t,b,id='')=>'<article'+(id?' id="'+id+'"':'')+'><h2>'+t+'</h2>'+b+'</article>',es=s=>'<button class="es" lang="es-AR">'+s+'</button>';let unit=0,tab=0,step=0,count=1,rec=null,revealed=[],lesson=null,staticActive=0,staticSolved=Array(10).fill(false);
-const AVAILABLE_LESSONS=[0,1,2,3,4,5,6];
+function currentCourse(){
+  return window.RIO_COURSES[$('level').value] || {titles:[],lessons:{}};
+}
+function lessonIds(){
+  return Object.keys(currentCourse().titles).map(Number).sort((a,b)=>a-b);
+}
+function updateMenu(){
+  const ids=lessonIds(), menu=$('lesson'), course=currentCourse();
+  menu.replaceChildren();
+  for(const id of ids){
+    menu.add(new Option((id===0?'':id+'. ')+course.titles[id],String(id)));
+  }
+  if(!ids.length) menu.add(new Option('Материал в разработке',''));
+  menu.disabled=!ids.length;
+  if(ids.length) menu.value=String(unit);
+  const index=ids.indexOf(unit);
+  $('prev').disabled=index<=0;
+  $('next').disabled=index<0 || index===ids.length-1;
+}
+function adjacent(offset){
+  const ids=lessonIds(), next=ids[ids.indexOf(unit)+offset];
+  if(next!==undefined) go(next);
+}
 function historyBook(note){
   if(!note)return '';
   return '<button type="button" class="history-book" aria-label="Историческая справка" aria-haspopup="dialog" onclick="showHistory(this)"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 6c-3-3-7-3-10-2v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-3-1-7-1-10 2v15"/></svg></button><template>'+note+'</template>';
@@ -49,11 +70,14 @@ function joke(){
 }
 function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
 function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
-function switchTab(i){savePractice();tab=i;render();scrollTo(0,0)}function go(i){savePractice();unit=i;tab=0;step=0;count=1;revealed=[];render();scrollTo(0,0)}function render(){endSession();lesson=window.RIO_LESSONS?.[unit]||null;const isA1=$('level').value==='A1';const ready=isA1&&!!lesson;$('lesson').innerHTML=LESSON_TITLES.map((t,i)=>'<option value="'+i+'">'+(i===0?'':i+'. ')+t+'</option>').join('');$('lesson').value=unit;$('heading').textContent=ready?[lesson.title,lesson.subtitle].filter(Boolean).join('\n'):'Уровень '+$('level').value;$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else{$('content').innerHTML=card('Материал в разработке','Этот урок появится здесь отдельным файлом в составе курса.')} $('prev').disabled=unit===0;$('next').disabled=unit===LESSON_TITLES.length-1;$('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===1&&$('field0'))restorePractice();if(ready)attachReports();setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
+function switchTab(i){savePractice();tab=i;render();scrollTo(0,0)}function go(i){savePractice();practiceKey=null;unit=i;tab=0;step=0;count=1;revealed=[];render();scrollTo(0,0)}function render(){endSession();lesson=currentCourse().lessons[unit]||null;
+const ready=!!lesson;
+updateMenu();
+$('heading').textContent=ready?[lesson.title,lesson.subtitle].filter(Boolean).join('\n'):'Уровень '+$('level').value;$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке','Этот урок появится здесь отдельным файлом в составе курса.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===1&&$('field0'))restorePractice();if(ready)attachReports();setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
 function editedStatic(i){if(staticSolved[i])staticSolved[i]=false;const note=$('static-note'+i);if(note)note.textContent='';if(i===staticActive&&$('static-action'))$('static-action').textContent='Проверить'}
 function verifyStatic(){if(staticSolved[staticActive]){if(staticActive<9){activateStatic(staticActive+1);$('static-field'+staticActive).focus()}else $('static-note9').textContent='Задание завершено.';return}const field=$('static-field'+staticActive),note=$('static-note'+staticActive),ok=norm(field.value)===norm(lesson.staticAnswers[staticActive]);note.textContent=ok?'Верно':'Попробуй ещё раз';if(ok){staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}}
 function exampleStatic(){const field=$('static-field'+staticActive),note=$('static-note'+staticActive);field.value=lesson.staticAnswers[staticActive];note.textContent='Ответ: '+lesson.staticAnswers[staticActive];staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}
-function speakSpanish(text){if(!window.speechSynthesis){$('audioMsg').textContent='Озвучка недоступна в этом браузере.';return}let voices=speechSynthesis.getVoices(),voice=voices.find(v=>v.voiceURI===$('pick').value)||voices.find(v=>v.lang.toLowerCase()==='es-ar')||voices.find(v=>v.lang.toLowerCase()==='es-419')||voices.find(v=>v.lang.toLowerCase().startsWith('es-'))||voices.find(v=>v.lang.toLowerCase().startsWith('es'));if(!voice){$('audioMsg').textContent='В браузере не найден испанский голос. Выбери испанский голос в настройках озвучки устройства.';return}let u=new SpeechSynthesisUtterance(text);u.lang='es-AR';u.voice=voice;speechSynthesis.cancel();speechSynthesis.speak(u)}document.addEventListener('click',e=>{const b=e.target.closest('.es');if(b)speakSpanish(b.dataset.say||b.textContent)});$('prev').onclick=()=>go(unit-1);$('next').onclick=()=>go(unit+1);$('level').onchange=()=>go(0);$('lesson').onchange=e=>go(+e.target.value);
+function speakSpanish(text){if(!window.speechSynthesis){$('audioMsg').textContent='Озвучка недоступна в этом браузере.';return}let voices=speechSynthesis.getVoices(),voice=voices.find(v=>v.voiceURI===$('pick').value)||voices.find(v=>v.lang.toLowerCase()==='es-ar')||voices.find(v=>v.lang.toLowerCase()==='es-419')||voices.find(v=>v.lang.toLowerCase().startsWith('es-'))||voices.find(v=>v.lang.toLowerCase().startsWith('es'));if(!voice){$('audioMsg').textContent='В браузере не найден испанский голос. Выбери испанский голос в настройках озвучки устройства.';return}let u=new SpeechSynthesisUtterance(text);u.lang='es-AR';u.voice=voice;speechSynthesis.cancel();speechSynthesis.speak(u)}document.addEventListener('click',e=>{const b=e.target.closest('.es');if(b)speakSpanish(b.dataset.say||b.textContent)});$('prev').onclick=()=>adjacent(-1);$('next').onclick=()=>adjacent(1);$('level').onchange=()=>go(lessonIds()[0]??0);$('lesson').onchange=e=>go(+e.target.value);
 
 function scoreVoice(voice) {
       const name = voice.name.toLowerCase();
@@ -95,7 +119,7 @@ function savePractice(){
  practiceMemory[practiceKey]=data;try{localStorage.setItem(practiceKey,JSON.stringify(data))}catch{}
 }
 function restorePractice(){
- practiceKey='rio-practice-v1:A1:'+unit;
+ practiceKey='rio-practice-v1:'+$('level').value+':'+unit;
  let data=practiceMemory[practiceKey];try{data=data||JSON.parse(localStorage.getItem(practiceKey))}catch{}
  if(!data||!Array.isArray(data.tasks)||data.tasks.length!==lesson.tasks.length){activate(0);return;}
  data.tasks.forEach((t,i)=>{ $('field'+i).value=t.value||'';answers[i]=!!t.solved;$('note'+i).textContent=t.note||'';if(t.colored)colorAnswer(i,lesson.tasks[i],!!t.solved);});
@@ -265,7 +289,35 @@ function setupPracticeHeight(){
   document.fonts?.ready.then(()=>{if(host.isConnected){lastWidth=-1;measure()}});
 }
 function syncAnswerScroll(i){const f=$('field'+i);if(f)f.parentElement.querySelector('.answer-overlay').scrollLeft=f.scrollLeft;}
-render();
+async function startCourses(){
+  const version=new URL(document.currentScript.src).search;
+  $('level').disabled=true;
+  $('lesson').disabled=true;
+  $('next').disabled=$('prev').disabled=true;
+  const jobs=[];
+  for(const [level,course] of Object.entries(window.RIO_COURSES)){
+    for(const id of course.files){
+      const path='lessons/'+level+'/lesson-'+String(id).padStart(2,'0')+'.js';
+      jobs.push(new Promise(resolve=>{
+        const script=document.createElement('script');
+        script.onload=script.onerror=()=>{
+          if(!course.lessons[id]){
+            course.errors.add(id);
+            console.error('Не удалось загрузить '+path);
+          }
+          resolve();
+        };
+        script.src=path+version;
+        document.head.append(script);
+      }));
+    }
+  }
+  await Promise.all(jobs);
+  $('level').disabled=false;
+  unit=lessonIds()[0]??0;
+  render();
+}
+startCourses();
 
 function clearAnswerColors(i){const f=$('field'+i);if(!f)return;f.classList.remove('colored-answer');f.parentElement.querySelector('.answer-overlay').replaceChildren();}
 function colorAnswer(i,t,ok){const f=$('field'+i);clearAnswerColors(i);const raw=f.value;if(!raw)return;const words=raw.match(/\S+|\s+/g)||[];const actual=words.filter(w=>w.trim()).map(norm);const candidates=[t.answer,...(t.accepted||[])].filter(Boolean).map(x=>norm(x).split(' '));function align(a,b){const m=a.length,n=b.length,D=Array.from({length:m+1},()=>Array(n+1).fill(0));for(let x=0;x<=m;x++)D[x][0]=x;for(let y=0;y<=n;y++)D[0][y]=y;for(let x=1;x<=m;x++)for(let y=1;y<=n;y++)D[x][y]=Math.min(D[x-1][y]+1,D[x][y-1]+1,D[x-1][y-1]+(a[x-1]===b[y-1]?0:1));let x=m,y=n,marks=Array(m).fill(false);while(x||y){if(x&&y&&D[x][y]===D[x-1][y-1]+(a[x-1]===b[y-1]?0:1)){marks[x-1]=a[x-1]===b[y-1];x--;y--;}else if(x&&D[x][y]===D[x-1][y]+1)x--;else y--;}return {cost:D[m][n],marks};}const best=candidates.map(b=>align(actual,b)).sort((a,b)=>a.cost-b.cost)[0];const out=f.parentElement.querySelector('.answer-overlay');let k=0;for(const w of words){const span=document.createElement('span');span.textContent=w;span.className=(!w.trim()||ok||(!t.free&&!t.prefix&&!t.placePrefixes&&!t.numeric&&best?.marks[k]))?'answer-good':'answer-bad';if(w.trim())k++;out.append(span);}f.classList.add('colored-answer');syncAnswerScroll(i);}
