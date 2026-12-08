@@ -2,8 +2,8 @@
 const reportEndpoint='https://hook.eu1.make.com/5deh88k96mjnsov5r3eyr6mdvh32p3wu';
 function attachReports(){
  const root=document.getElementById('content');
- if(!lesson || $('level').value!=='A1')return;
- const prefix='A1-L'+String(unit).padStart(2,'0');
+ if(!lesson)return;
+ const prefix=$('level').value+'-L'+String(unit).padStart(2,'0');
  const blocks=[...root.querySelectorAll('article,.drill,#help')];
  let blockIndex=0;
  for(const el of blocks){
