@@ -158,7 +158,8 @@ window.RIO_LESSONS[5] = {
     ],
     [
       "семейное положение",
-      "estado civil"
+      "estado civil",
+      "мн. ч. estados civiles"
     ],
     [
       "холост / не замужем",

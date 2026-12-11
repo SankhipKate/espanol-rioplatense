@@ -78,7 +78,8 @@ window.RIO_LESSONS[4] = {
     ],
     [
       "квартира",
-      "departamento"
+      "departamento",
+      "Арг."
     ],
     [
       "номер",
