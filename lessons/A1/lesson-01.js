@@ -21,7 +21,7 @@ window.RIO_LESSONS[1] = {
   examples: [['Yo soy Lola.','Я Лола.'],['Vos sos Leo.','Ты Лео.'],['Ella es Marta.','Она Марта.'],['Nosotros somos Lola y Leo.','Мы Лола и Лео.'],['Ellas son Lola y Marta.','Они — Лола и Марта.']],
   afterExamples: '<p>В примерах местоимения указаны, чтобы было легче сопоставить их с формами глагола. В разговоре их чаще опускают, если из ситуации понятно, о ком речь: <button class="es" lang="es-AR">Soy Lola</button> — «Я Лола», <button class="es" lang="es-AR">Es Marta</button> — «Она Марта». Когда местоимение необходимо или помогает уточнить смысл, смотри <a href="#lesson-4-pronouns" onclick="openLessonSection(event,4,&#39;lesson-4-pronouns&#39;)">урок 4 «Место жительства»: «Когда нужны местоимения»</a>.</p>',
   vocabularyOrdered: true,
-  vocabulary: [['взаимно','igualmente'],['до завтра','hasta mañana'],['до понедельника','hasta el lunes'],['доброе утро','buen día / buenos días'],['добрый день (после полудня)','buenas tardes'],['добрый вечер / доброй ночи','buenas noches'],['здравствуйте / привет','hola'],['как тебя зовут?','¿Cómo te llamás?'],['меня зовут…','Me llamo…'],['очень приятно / приятно познакомиться','mucho gusto'],['пока','chau'],['прощай / до свидания','adiós']],
+  vocabulary: [['взаимно','igualmente'],['до завтра','hasta mañana'],['до понедельника','hasta el lunes','мн. ч. lunes без изменений'],['доброе утро','buen día / buenos días'],['добрый день (после полудня)','buenas tardes'],['добрый вечер / доброй ночи','buenas noches'],['здравствуйте / привет','hola'],['как тебя зовут?','¿Cómo te llamás?'],['меня зовут…','Me llamo…'],['очень приятно / приятно познакомиться','mucho gusto'],['пока','chau'],['прощай / до свидания','adiós']],
   tasks: [
     {title:'Вставь форму ser',type:'fill',before:'Yo',after:'Lola.',translation:'Я Лола.',answer:'soy'},
     {type:'fill',before:'Vos',after:'Leo.',translation:'Ты Лео.',answer:'sos'},
@@ -45,7 +45,7 @@ window.RIO_LESSONS[1] = {
     {prompt:'¿Cómo te llamás?',instruction:'Ответь: «Меня зовут Лео».',answer:'Me llamo Leo.',promptLang:'es'}
   ],
   practiceVocabularyTitle: 'Слова урока',
-  practiceVocabulary: [['взаимно','igualmente'],['до завтра','hasta mañana'],['до понедельника','hasta el lunes'],['доброе утро','buen día / buenos días'],['добрый день (после полудня)','buenas tardes'],['добрый вечер / доброй ночи','buenas noches'],['здравствуйте / привет','hola'],['как тебя зовут?','¿Cómo te llamás?'],['меня зовут…','Me llamo…'],['очень приятно / приятно познакомиться','mucho gusto'],['пока','chau'],['прощай / до свидания','adiós']],
+  practiceVocabulary: [['взаимно','igualmente'],['до завтра','hasta mañana'],['до понедельника','hasta el lunes','мн. ч. lunes без изменений'],['доброе утро','buen día / buenos días'],['добрый день (после полудня)','buenas tardes'],['добрый вечер / доброй ночи','buenas noches'],['здравствуйте / привет','hola'],['как тебя зовут?','¿Cómo te llamás?'],['меня зовут…','Me llamo…'],['очень приятно / приятно познакомиться','mucho gusto'],['пока','chau'],['прощай / до свидания','adiós']],
   conjugationTitle: 'Формы ser',
   joke: {
     lines: [

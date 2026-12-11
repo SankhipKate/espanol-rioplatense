@@ -110,7 +110,7 @@ window.RIO_LESSONS[7] = {
     ['к (сочетание a + el)','al'],
     ['ему / ей','le'],
     ['говорит (форма decir)','dice'],
-    ['нравится (форма gustar)','gusta'],
+    ['нравится (форма gustar)','gusta','me gusta / me gustan'],
     ['ремень','cinturón']
   ]
 };
