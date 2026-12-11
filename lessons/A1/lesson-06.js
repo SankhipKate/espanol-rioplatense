@@ -98,7 +98,8 @@ window.RIO_LESSONS[6] = {
   "vocabulary": [
     [
       "видеть",
-      "ver"
+      "ver",
+      "yo veo"
     ],
     [
       "медленно",
@@ -106,7 +107,8 @@ window.RIO_LESSONS[6] = {
     ],
     [
       "мочь",
-      "poder"
+      "poder",
+      "o → ue"
     ],
     [
       "означать",
@@ -114,7 +116,8 @@ window.RIO_LESSONS[6] = {
     ],
     [
       "повторять",
-      "repetir"
+      "repetir",
+      "e → i"
     ],
     [
       "пожалуйста",
@@ -122,11 +125,13 @@ window.RIO_LESSONS[6] = {
     ],
     [
       "понимать",
-      "entender"
+      "entender",
+      "e → ie"
     ],
     [
-      "слушай, эй (Арг.)",
-      "che"
+      "слушай, эй",
+      "che",
+      "Арг."
     ],
     [
       "смотреть",

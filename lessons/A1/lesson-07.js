@@ -51,12 +51,12 @@ window.RIO_LESSONS[7] = {
     ['адрес электронной почты','correo electrónico'],
     ['документ','documento'],
     ['знак @','arroba'],
-    ['мобильный (сотовый) телефон (Арг.)','celular'],
+    ['мобильный (сотовый) телефон','celular','Арг.'],
     ['номер','número'],
     ['паспорт','pasaporte'],
     ['телефон','teléfono'],
     ['точка','punto'],
-    ['удостоверение личности (Арг.)','DNI']
+    ['удостоверение личности','DNI','Арг.']
   ],
   etymology:{
     'arroba':'араб. ar-rubʿ — «четверть»; слово сначала называло меру веса. Позже знак @ использовался в торговых записях, а в 1971 году его выбрали для разделения имени пользователя и компьютера в адресе электронной почты. <a href="https://www.ree.es/sites/default/files/downloadable/libroestiloree_v2.pdf" target="_blank" rel="noopener">Источник: Libro de estilo de Red Eléctrica de España</a>.',

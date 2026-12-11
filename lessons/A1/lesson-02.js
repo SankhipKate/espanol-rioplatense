@@ -66,7 +66,7 @@ window.RIO_LESSONS[2] = {
     ['Mi apellido es Sol.','Моя фамилия — Соль.'],
     ['María tiene tilde en la i.','В имени Мария знак ударения над i.']
   ],
-  vocabulary:vocab02,
+  vocabulary:vocab02.map(([ru,sp])=>sp==='tilde'?[ru,sp,'обычно ж. р.']:[ru,sp]),
   tasks:[
     {title:'Знакомство',context:'Ты подходишь к девушке.',dialogue:[],instruction:'Спроси, как её зовут.',answer:'¿Cómo te llamás?'},
     {context:'Она отвечает: «Меня зовут Лола».',dialogue:[],instruction:'Напиши её ответ по-испански.',answer:'Me llamo Lola.'},

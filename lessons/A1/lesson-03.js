@@ -45,7 +45,7 @@ window.RIO_LESSONS[3] = {
     ['¿De dónde son?','Вы откуда? (несколько человек)'],
     ['Somos de Argentina.','Мы из Аргентины.']
   ],
-  vocabulary:vocabulary03,
+  vocabulary:vocabulary03.map(([ru,sp])=>sp==='idioma'?[ru,sp,'м. р.']:[ru,sp]),
   tasks:[
     {title:'Спроси о происхождении',prompt:'Ты знакомишься с Лусией и хочешь узнать, откуда она.',instruction:'Спроси её: «Ты откуда?»',answer:'¿De dónde sos?'},
     {title:'Ответь о стране',prompt:'¿De dónde sos?','promptLang':'es',instruction:'Представь, что ты из России. Ответь полной фразой.',answer:'Soy de Rusia.'},
