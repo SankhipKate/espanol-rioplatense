@@ -128,15 +128,15 @@ function restorePractice(){
 window.addEventListener('pagehide',savePractice);
 
 function dictionary(words,keepOrder=false,etymology=null,history={}){
+  const mainDictionary=etymology!==null;
   const renderTerm=([,sp,note])=>{
     const button=es(sp);
-    if(!note)return button;
+    if(!mainDictionary||!note)return button;
     const plainNote=note.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-    return '<span class="dictionary-term">'+button+' <span class="dictionary-note">('+plainNote+')</span></span>';
+    return button+'<span class="dictionary-note">('+plainNote+')</span>';
   };
   const collator=new Intl.Collator('ru',{sensitivity:'base'});
-  const notes=etymology!==null;
-  return '<table class="reference-table'+(notes?' dictionary-etymology':'')+'">'+(notes?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Происхождение и ассоциации</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+historyBook(history[row[1]])+'</td>'+(notes?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
+  return '<table class="reference-table'+(mainDictionary?' dictionary-etymology':'')+'">'+(mainDictionary?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Происхождение и ассоциации</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+historyBook(history[row[1]])+'</td>'+(mainDictionary?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
 }
 function practice(){
   active=0; answers.length=0;
