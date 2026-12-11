@@ -25,12 +25,15 @@ const reading02 = rows02(['Буква или сочетание','Как зву�
   ['h','Не читается',say02('hola')],
   ['j','<span class="ru-sound">х</span>',say02('José')],
   ['ll','<span class="ru-sound">ш</span> или <span class="ru-sound">ж</span>',say02('calle')],
+  ['x между гласными, перед согласной или в конце слова','Обычно <span class="ru-sound">кс</span>',say02('examen')+' · '+say02('excusa')+' · '+say02('relax')],
+  ['x в начале слова','Обычно <span class="ru-sound">с</span>',say02('xilófono')],
+  ['x в некоторых именах и названиях','<span class="ru-sound">х</span>',say02('Ximena')+' · '+say02('México')],
   ['y + гласная','<span class="ru-sound">ш</span> или <span class="ru-sound">ж</span>',say02('yo')],
   ['y отдельно / в конце','<span class="ru-sound">и</span> / <span class="ru-sound">й</span>',say02('Lola y Leo')+' · '+say02('hoy')],
-  ['ñ','<span class="ru-sound">нь</span>',say02('Peña')],
+  ['ñ','<span class="ru-sound">нь</span>. Волнистая черта над буквой называется '+say02('virgulilla')+' (или <i lang="es-AR">tilde de la ñ</i>)',say02('Peña')],
   ['r · rr','Между гласными <span class="latin-letter">r</span> короткая; в начале слова <span class="latin-letter">r</span> и сочетание <span class="latin-letter">rr</span> — раскатистые',say02('pero')+' · '+say02('Rosario')+' · '+say02('perro')],
   ['z','<span class="ru-sound">с</span>',say02('zapato')]
-].map(([letters,sound,example])=>[letters.replace(/[a-zü]+/gi,letter=>'<span class="latin-letter">'+letter+'</span>'),sound,example]));
+].map(([letters,sound,example])=>[letters.replace(/[a-züñ]+/gi,letter=>'<span class="latin-letter">'+letter+'</span>'),sound,example]));
 const stress02 = rows02(['Окончание или знак','Куда падает ударение','Примеры'], [
   ['Гласная, n, s','На предпоследний слог',say02('Lola')+' · '+say02('Carmen')],
   ['Другая согласная','На последний слог',say02('papel')],
