@@ -30,7 +30,7 @@ const reading02 = rows02(['Буква или сочетание','Как зву�
   ['x в некоторых именах и названиях','<span class="ru-sound">х</span>',say02('Ximena')+' · '+say02('México')],
   ['y + гласная','<span class="ru-sound">ш</span> или <span class="ru-sound">ж</span>',say02('yo')],
   ['y отдельно / в конце','<span class="ru-sound">и</span> / <span class="ru-sound">й</span>',say02('Lola y Leo')+' · '+say02('hoy')],
-  ['ñ','<span class="ru-sound">нь</span>. Волнистая черта над буквой называется '+say02('virgulilla')+' (или <i lang="es-AR">tilde de la ñ</i>)',say02('Peña')],
+  ['ñ','<span class="ru-sound">нь</span>',say02('Peña')],
   ['r · rr','Между гласными <span class="latin-letter">r</span> короткая; в начале слова <span class="latin-letter">r</span> и сочетание <span class="latin-letter">rr</span> — раскатистые',say02('pero')+' · '+say02('Rosario')+' · '+say02('perro')],
   ['z','<span class="ru-sound">с</span>',say02('zapato')]
 ].map(([letters,sound,example])=>[letters.replace(/[a-züñ]+/gi,letter=>'<span class="latin-letter">'+letter+'</span>'),sound,example]));
@@ -63,6 +63,9 @@ window.RIO_LESSONS[2] = {
     {title:'Правила чтения',html:reading02},
     {title:'Ударение',html:stress02}
   ],
+  history:{sections:{
+    0:{'ñ':'<p>Волнистая черта над буквой <b lang="es-AR">ñ</b> называется '+say02('tilde')+' или '+say02('virgulilla')+'. Можно уточнить: <i lang="es-AR">tilde de la ñ</i>.</p><p><a href="https://www.fundeu.es/consulta/ene-1245/" target="_blank" rel="noopener">FundéuRAE</a></p>'}
+  }},
   examples:[
     ['¿Cómo se escribe Hugo?','Как пишется Хуго?'],
     ['Se escribe con hache.','Пишется с буквой эйч.'],
