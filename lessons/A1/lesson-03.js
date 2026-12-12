@@ -58,9 +58,13 @@ window.RIO_LESSONS[3] = {
     {prompt:'Томас из Аргентины. Представь его новому знакомому.',instruction:'Скажи: «Томас аргентинец».',answer:'Tomás es argentino.'},
     {title:'Обратись к группе',prompt:'Ты знакомишься сразу с несколькими людьми и спрашиваешь об их происхождении.',instruction:'Спроси: «Вы откуда?»',answer:'¿De dónde son?',accepted:['¿De dónde son ustedes?']},
     {prompt:'¿De dónde son?','promptLang':'es',instruction:'Ответьте от лица всей группы: «Мы из Аргентины».',answer:'Somos de Argentina.'},
-    {title:'Различи данные',prompt:'Нико заполняет анкету и спрашивает, что написать в графе «язык».',instruction:'Подскажи ему: «Испанский». Только название языка.',answer:'español'}
+    {title:'Различи данные',prompt:'Нико заполняет анкету и спрашивает, что написать в графе «язык».',instruction:'Подскажи ему: «Испанский». Только название языка.',answer:'español'},
+    {prompt:'Ты видишь на карте незнакомую страну.',instruction:'Спроси: «Какая это страна?»',answer:'¿Qué país es?',accepted:['¿Qué país es este?','¿Qué país es ese?']},
+    {prompt:'',instruction:'Спроси: «Какая твоя национальность?»',answer:'¿Cuál es tu nacionalidad?'},
+    {prompt:'Ты на встрече языкового обмена.',instruction:'Спроси собеседника: «На каком языке ты говоришь?»',answer:'¿Qué idioma hablás?',accepted:['¿Qué idioma hablás vos?','¿Vos qué idioma hablás?','¿En qué idioma hablás?','¿En qué idioma hablás vos?']}
   ],
   practiceVocabulary:vocabulary03,
+  practiceHints:[['говоришь','hablás']],
   reference:{title:'Страна, национальность и язык',html:distinction03},
   joke:{lines:[
     ['Привет, как тебя зовут?','Hola, ¿cómo te llamás?'],
