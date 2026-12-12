@@ -58,7 +58,6 @@ window.RIO_LESSONS[7] = {
     ['документ','documento'],
     ['знак @','arroba'],
     ['мобильный (сотовый) телефон','celular','Арг.'],
-    ['номер','número'],
     ['паспорт','pasaporte'],
     ['телефон','teléfono'],
     ['точка','punto']
@@ -91,7 +90,6 @@ window.RIO_LESSONS[7] = {
     ['документ','documento'],
     ['знак @','arroba'],
     ['мобильный (сотовый) телефон','celular'],
-    ['номер','número'],
     ['паспорт','pasaporte'],
     ['телефон','teléfono'],
     ['точка','punto']

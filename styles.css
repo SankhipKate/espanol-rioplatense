@@ -218,3 +218,42 @@ header #voice-choice{grid-area:voice;width:auto}
 .reference-table.lesson-wide-examples td{width:auto;overflow-wrap:anywhere}
 
 @media(min-width:761px){.joke-layout.joke-roomy{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}.joke-roomy aside article{padding-inline:clamp(18px,2vw,28px)}.joke-roomy .reference-table td{overflow-wrap:anywhere}}
+
+/* Desktop tables: the widest cell determines each column before any wrapping. */
+@media(min-width:761px){
+  #content article :is(.reference-table,.l5-table):not(.lesson-wide-examples){
+    width:max-content;max-width:100%;table-layout:auto
+  }
+  #content article :is(.reference-table,.l5-table):not(.lesson-wide-examples) :is(th,td){
+    width:auto;vertical-align:top;padding-inline:12px
+  }
+  #content .reference-table.dictionary-etymology col:nth-child(n){width:auto}
+  #content .reference-table.dictionary-etymology .es{overflow-wrap:anywhere}
+  #content aside .reference-table:not(.dictionary-etymology){width:100%;table-layout:auto}
+  #content aside .reference-table :is(td,.es){overflow-wrap:anywhere}
+  #help .reference-table{width:max-content;max-width:100%;table-layout:auto}
+  #help .reference-table :is(th,td){width:auto;padding-inline:12px;vertical-align:top}
+  #content article .lesson07-digits td:nth-child(3){padding-left:32px}
+  #content article .l5-table.l5-articles :is(th,td){padding-inline:20px}
+}
+@media(min-width:901px){
+  #content article table[data-gender-columns]:not(.gender-measure){
+    table-layout:fixed;
+    width:calc(var(--gender-0,0px) + var(--gender-1,0px) + var(--gender-2,0px))
+  }
+  #content article table[data-gender-columns="3"]:not(.gender-measure) col:first-child{width:var(--gender-0)}
+  #content article table[data-gender-columns="3"]:not(.gender-measure) col:nth-child(2),
+  #content article table[data-gender-columns="2"]:not(.gender-measure) col:first-child{width:var(--gender-1)}
+  #content article table[data-gender-columns="3"]:not(.gender-measure) col:nth-child(3),
+  #content article table[data-gender-columns="2"]:not(.gender-measure) col:nth-child(2){width:var(--gender-2)}
+  #content article table[data-gender-columns="2"]:not(.gender-measure){
+    margin-left:var(--gender-0);
+    width:calc(var(--gender-1,0px) + var(--gender-2,0px))
+  }
+  #content article table.gender-measure{position:absolute;visibility:hidden;max-width:none}
+}
+@media(min-width:761px){
+  #content article .sound-table{table-layout:auto}
+  #content article .sound-table :is(th,td){width:auto;padding-inline:12px;overflow-wrap:anywhere}
+  #content article .l5-table.l5-plural td:first-child{width:24%}
+}
