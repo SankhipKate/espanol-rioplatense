@@ -79,7 +79,7 @@ window.RIO_LESSONS[4] = {
     [
       "квартира",
       "departamento",
-      "Арг."
+      "Арг.; в адресах — depto."
     ],
     [
       "номер",
@@ -363,14 +363,15 @@ window.RIO_LESSONS[4] = {
     ]
   ],
   "etymology": {
-    "dirección": "От лат. directio — направление. рус. <b>директор</b> — тот, кто направляет деятельность предприятия.",
+    "dirección": "От лат. directio — направление. рус. директор — тот, кто направляет деятельность предприятия. directions — как добраться",
     "departamento": "англ. <b>part</b> — часть. Квартира — отдельная часть здания.",
-    "código postal": "Código — от лат. codex — книга, собрание записей. рус. <b>кодировка</b>.",
-    "número": "рус. <b>номер, нумерация</b>.",
-    "piso": "Связано с pisar — наступать, ступать ногой. англ. <b>piston</b> и рус. <b>пистон</b> — ассоциация с давлением на поверхность.",
-    "pueblo": "От лат. populus — народ. англ. <b>population</b> — население; рус. <b>популярный</b>.",
-    "campo": "От лат. campus — поле. англ. <b>camp</b> — лагерь; <b>camping</b> — кемпинг; рус. <b>чемпион</b> — первоначально боец на поле боя.",
-    "centro": "рус. <b>центр, концентрат, эксцентричный</b>."
+    "código postal": "Código — от лат. codex — книга, собрание записей. кодировка.",
+    "número": "нумерация",
+    "piso": "pisar — ступать; у этажа есть пол, по которому ходят",
+    "pueblo": "populus — народ. population — население; популярный.",
+    "campo": "campus — поле. camp — лагерь; camping — кемпинг",
+    "centro": "рус. <b>центр, концентрат, эксцентричный</b>.",
+    "vivir": "виват — да здравствует"
   },
   "sections": [
     {
@@ -419,3 +420,9 @@ l.tasks[13].accepted=[...new Set([...(l.tasks[13].accepted||[]),...["Cuál es la
 
 window.RIO_LESSONS[4].footnotes={"dialogue": [[7, "Цифры", ["3"]], [24, "Числительные: сотни", ["240"]]], "sections": {"2": [[7, "Цифры", ["3"]], [24, "Числительные: сотни", ["240"]]]}, "examples": [[5, "Артикли", ["el"]]]};
 
+
+{
+  const task = window.RIO_LESSONS[4].tasks[10];
+  const shorter = [task.answer, ...task.accepted].map(answer => answer.replace(/\bdepartamento\b/g, "depto."));
+  task.accepted.push(...new Set(shorter));
+}

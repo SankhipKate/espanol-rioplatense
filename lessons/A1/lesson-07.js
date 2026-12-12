@@ -65,8 +65,8 @@ window.RIO_LESSONS[7] = {
   ],
   etymology:{
     'celular':'célula — клетка; celular — телефон, работающий через сотовую сеть, разделённую на ячейки',
-    'número':'нумерация',
-    'punto':'пунктуация'
+    'punto':'пунктуация',
+    "correo electrónico": "курьер доставляет почту"
   },
   tasks:[
     {prompt:'Цифры от 0 до 4',instruction:'Назови цифры от 0 до 4 по порядку.',answer:'cero, uno, dos, tres, cuatro'},
@@ -80,10 +80,10 @@ window.RIO_LESSONS[7] = {
     {prompt:'¿Son tus documentos?',instruction:'Ответь: «Нет, это его документы».',answer:'No, son sus documentos',accepted:['No, sus documentos']},
     {prompt:'¿Es su correo electrónico?',instruction:'Ответь: «Да, это наша электронная почта».',answer:'Sí, es nuestro correo electrónico',accepted:['Es nuestro correo electrónico','Sí, nuestro correo electrónico','Nuestro correo electrónico']},
     {prompt:'¿Es su dirección?',instruction:'Ответь: «Да, это наш адрес».',answer:'Sí, es nuestra dirección',accepted:['Es nuestra dirección','Sí, nuestra dirección','Nuestra dirección']},
-    {prompt:'¿Son sus pasaportes?',instruction:'Ответь: «Нет, это наши паспорта».',answer:'No, son nuestros pasaportes',accepted:['Son nuestros pasaportes','No, nuestros pasaportes','Nuestros pasaportes']},
+    {prompt:'¿Son sus pasaportes?',instruction:'Ответь: «Нет, это наши паспорта».',answer:'No, son nuestros pasaportes',accepted:['No, nuestros pasaportes']},
     {prompt:'¿Son sus direcciones?',instruction:'Ответь: «Да, это наши адреса».',answer:'Sí, son nuestras direcciones',accepted:['Son nuestras direcciones','Sí, nuestras direcciones','Nuestras direcciones']},
-    {context:'Номер телефона принадлежит Лусии и Лоле.',dialogue:[['Лусия','¿Es tu número?','Это твой номер?']],instruction:'Ответь: «Нет, это их номер».',answer:'No, es su número',accepted:['Es su número de teléfono','No, es su número de teléfono','No, su número de teléfono','Su número de teléfono','No, su número']},
-    {context:'Документы принадлежат Лусии и Лоле.',dialogue:[['Лусия','¿Son tus documentos?','Это твои документы?']],instruction:'Ответь: «Нет, это их документы».',answer:'No, son sus documentos',accepted:['Son sus documentos','No, sus documentos','Sus documentos']}
+    {context:'Номер телефона принадлежит Лусии и Лоле.',dialogue:[['Лусия','¿Es tu número?','Это твой номер?']],instruction:'Ответь: «Нет, это их номер».',answer:'No, es su número',accepted:['No, es su número de teléfono','No, su número de teléfono','No, su número']},
+    {context:'Документы принадлежат Лусии и Лоле.',dialogue:[['Лусия','¿Son tus documentos?','Это твои документы?']],instruction:'Ответь: «Нет, это их документы».',answer:'No, son sus documentos',accepted:['No, sus documentos']}
   ],
   practiceVocabularyTitle:'Слова урока',
   practiceVocabulary:[

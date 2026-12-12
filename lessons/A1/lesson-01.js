@@ -63,11 +63,9 @@ window.RIO_LESSONS[1].etymology = {
   "igualmente": "англ. <b>equal</b> — равный; рус. <b>эквалайзер</b> — устройство для регулирования частот.",
   "hasta el lunes": "Luna — Луна. Lunes — день Луны. англ. <b>Monday</b> тоже буквально означает день Луны: Moon + day.",
   "buen día / buenos días": "Bueno происходит от лат. bonus — хороший. англ. <b>bonus</b> — премия.",
-  "buenas tardes": "англ. <b>tardy</b> — опоздавший.",
-  "buenas noches": "рус. <b>ночь</b>.",
-  "hola": "Для запоминания: рус. <b>алло</b>.",
-  "¿Cómo te llamás?": "Llamar — звать, называть — от лат. clamare — кричать, взывать. рус. <b>декламировать, реклама</b>.",
-  "mucho gusto": "Mucho — от лат. multus — многочисленный. рус. <b>мультивитамины</b>.<br>Gusto — от лат. gustus — вкус, удовольствие. рус. <b>дегустация</b>.",
+  "buenas tardes": "tardy — опоздавший; tarde — вторая половина дня",
+  "hola": "hello, алло",
+  "mucho gusto": "gusto — вкус; дегустация",
   "adiós": "Образовано из <b>a + Dios</b> — к Богу. Первоначальный смысл — пожелание Божьего покровительства при прощании."
 };
 
@@ -89,3 +87,5 @@ window.RIO_LESSONS[1].history = {
     "vos": "<b>Почему vos означает «ты»?</b><p>Латинское vos означало «вы». В средневековом испанском им также уважительно обращались к одному человеку. Позднее в ряде регионов Америки оно стало обычным дружеским обращением.</p><a href=\"https://www.rae.es/dpd/voseo\" target=\"_blank\" rel=\"noopener\">RAE: voseo</a>"
   }
 };
+
+window.RIO_LESSONS[1].tasks[14].accepted = [...(window.RIO_LESSONS[1].tasks[14].accepted || []), "Chao."];

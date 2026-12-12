@@ -549,14 +549,16 @@ window.RIO_LESSONS[5] = {
     "html": "<table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">el / un</button></td><td><button class=\"es\" lang=\"es-AR\">los / unos</button></td><td><span class=\"ru\">мужской род</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">la / una</button></td><td><button class=\"es\" lang=\"es-AR\">las / unas</button></td><td><span class=\"ru\">женский род</span></td></tr></table>"
   },
   "etymology": {
-    "familia": "англ. <b>family</b>, рус. <b>фамилия</b>.",
-    "madre": "англ. <b>maternal</b>, рус. <b>мать</b> — родственные слова.",
-    "padre": "англ. <b>paternal</b>, рус. <b>патриарх</b>.",
-    "divorciado/a": "англ. <b>divorce</b>.",
-    "separado/a": "англ. <b>separate</b>.",
-    "casado/a": "От casa — дом.",
-    "estado civil": "англ. <b>state, civil</b>, рус. <b>статус</b>.",
-    "viudo/a": "англ. <b>widow</b> — родственное слово."
+    "familia": "family — семья",
+    "madre": "maternal — материнский",
+    "padre": "paternal — отцовский",
+    "divorciado/a": "divorce — развод",
+    "separado/a": "separate — разделять",
+    "casado/a": "casa — дом; после свадьбы супруги живут под одной крышей",
+    "estado civil": "state — состояние; гражданский статус в анкете",
+    "viudo/a": "widow — вдова",
+    "hombre": "Homo sapiens — человек разумный",
+    "soltero/a": "solo — один"
   },
   "joke": {
     "lines": [
