@@ -180,3 +180,11 @@ table.course-lists tbody td { border-bottom: 0; }
 /* Course information is not a numbered lesson. */
 #lesson-choice[hidden],#lesson-controls[hidden]{display:none}
 .lesson-subtitle{display:block;margin-top:.22em;font-size:.63em;font-weight:500}
+
+/* A1-07: compact two-pair digit table and full-width examples only. */
+.dialogue-note{margin:.55em 0;color:#656b67;font-style:italic}
+.reference-table.lesson07-digits{width:auto;table-layout:auto}
+.reference-table.lesson07-digits td{width:auto;white-space:nowrap}
+.lesson07-digits td:nth-child(3){padding-left:clamp(20px,5vw,38px)}
+.reference-table.lesson-wide-examples{width:100%;table-layout:auto}
+.reference-table.lesson-wide-examples td{width:auto;overflow-wrap:anywhere}
