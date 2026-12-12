@@ -50,7 +50,8 @@ function theory(){
     return html+(entries.length?'<div class="future-notes">'+entries.join('')+'</div>':'');
   };
   const refs=lesson.footnotes||{};
-  const dialogue=lesson.dialogue?card(lesson.dialogueTitle||'Диалог',annotate('<p class="usage-note">Нажми на испанскую реплику, чтобы услышать произношение.</p><div class="dialogue">'+lesson.dialogue.map(([n,sp,ru])=>'<div class="turn"><div class="speaker">'+n+'</div><div class="utterance">'+es(sp)+'<br><span class="ru">'+ru+'</span></div></div>').join('')+'</div>',refs.dialogue)):'';
+  const dialogueNote=i=>lesson.dialogueNotes?.[i]?'<p class="dialogue-note">'+lesson.dialogueNotes[i]+'</p>':'';
+  const dialogue=lesson.dialogue?card(lesson.dialogueTitle||'Диалог',annotate('<p class="usage-note">Нажми на испанскую реплику, чтобы услышать произношение.</p><div class="dialogue">'+lesson.dialogue.map(([n,sp,ru],i)=>dialogueNote(i)+'<div class="turn"><div class="speaker">'+n+'</div><div class="utterance">'+es(sp)+'<br><span class="ru">'+ru+'</span></div></div>').join('')+dialogueNote(lesson.dialogue.length)+'</div>',refs.dialogue)):'';
   const sections=(lesson.sections||[]).map((section,index)=>{
     let body=section.html||'';
     if(section.pronouns){body+='<h3>Личные местоимения</h3><table class="reference-table"><tr><th>Местоимение</th><th>Перевод</th></tr>'+section.pronouns.map(([person,translation])=>'<tr><td>'+person+historyBook(lesson.history?.pronouns?.[person])+'</td><td><span class="ru">'+translation+'</span></td></tr>').join('')+'</table>';}
@@ -59,7 +60,7 @@ function theory(){
   }).join('');
   const legacyTheory=lesson.sections?'':(lesson.explanation||[]).length?card(lesson.explanationTitle||lesson.theoryTitle||'Грамматика',lesson.explanation.join('')):'';
   const legacyConjugation=!lesson.sections&&(lesson.conjugation||[]).length?card(lesson.conjugationTitle||'Спряжение','<table class="reference-table"><tr><th>Местоимение</th><th>Форма</th></tr>'+lesson.conjugation.map(([person,form])=>'<tr><td>'+person+'</td><td>'+es(form)+'</td></tr>').join('')+'</table>'):'';
-  const examples=lesson.examples?.length?card('Примеры',annotate('<table class="reference-table examples-table">'+lesson.examples.map(x=>'<tr><td>'+es(x[0])+'</td><td><span class="ru">'+x[1]+'</span></td></tr>').join('')+'</table>'+(lesson.afterExamples||''),refs.examples)):'';
+  const examples=lesson.examples?.length?card('Примеры',annotate('<table class="reference-table examples-table'+(lesson.wideExamples?' lesson-wide-examples':'')+'">'+lesson.examples.map(x=>'<tr><td>'+es(x[0])+'</td><td><span class="ru">'+x[1]+'</span></td></tr>').join('')+'</table>'+(lesson.afterExamples||''),refs.examples)):'';
   const words=lesson.vocabulary||lesson.addressWords||[];
   const vocab=words.length?card('Словарь',annotate(dictionary(words,!!lesson.vocabularyOrdered,lesson.etymology||{},lesson.history?.vocabulary||{}),refs.vocabulary)):'';
   const pronouns=lesson.pronounNote?card('Когда нужны местоимения',lesson.pronounNote,'lesson-4-pronouns'):'';
@@ -134,8 +135,25 @@ function savePractice(){
  practiceMemory[practiceKey]=data;try{localStorage.setItem(practiceKey,JSON.stringify(data))}catch{}
 }
 function restorePractice(){
- practiceKey='rio-practice-v1:'+$('level').value+':'+unit;
- let data=practiceMemory[practiceKey];try{data=data||JSON.parse(localStorage.getItem(practiceKey))}catch{}
+ const legacyKey='rio-practice-v1:'+$('level').value+':'+unit, migration=lesson.practiceMigration;
+ practiceKey=migration?legacyKey+':'+migration.revision:legacyKey;
+ let data=practiceMemory[practiceKey];
+ try{
+  data=data||JSON.parse(localStorage.getItem(practiceKey));
+  if(!data&&migration){
+   const previous=JSON.parse(localStorage.getItem(legacyKey));
+   if(Array.isArray(previous?.tasks)){
+    const tasks=migration.from.map((old,i)=>{
+     const saved=old===null?null:previous.tasks[old],task=lesson.tasks[i];
+     if(!saved||typeof saved.value!=='string')return {value:'',solved:false};
+     const solved=!!saved.solved&&[task.answer,...(task.accepted||[])].some(v=>norm(v)===norm(saved.value));
+     return {value:saved.value,solved,note:solved?'Верно':'',colored:solved};
+    });
+    const first=tasks.findIndex(t=>!t.solved);
+    data={tasks,active:first<0?tasks.length-1:first,completed:first<0};
+   }
+  }
+ }catch{}
  if(!data||!Array.isArray(data.tasks)||data.tasks.length!==lesson.tasks.length){activate(0);return;}
  data.tasks.forEach((t,i)=>{ $('field'+i).value=t.value||'';answers[i]=!!t.solved;$('note'+i).textContent=t.note||'';if(t.colored)colorAnswer(i,lesson.tasks[i],!!t.solved);});
  $('row0').hidden=true;active=Math.max(0,Math.min(lesson.tasks.length-1,Number(data.active)||0));$('row'+active).hidden=false;activate(active);if(data.completed)completePractice();
@@ -151,7 +169,7 @@ function dictionary(words,keepOrder=false,etymology=null,history={}){
     return button+'<span class="dictionary-note">('+plainNote+')</span>';
   };
   const collator=new Intl.Collator('ru',{sensitivity:'base'});
-  return '<table class="reference-table'+(mainDictionary?' dictionary-etymology':'')+'">'+(mainDictionary?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Происхождение и ассоциации</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+historyBook(history[row[1]])+'</td>'+(mainDictionary?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
+  return '<table class="reference-table'+(mainDictionary?' dictionary-etymology':'')+'">'+(mainDictionary?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Как запомнить</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+historyBook(history[row[1]])+'</td>'+(mainDictionary?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
 }
 function practice(){
   active=0; answers.length=0;
