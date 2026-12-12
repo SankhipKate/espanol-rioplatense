@@ -159,13 +159,13 @@ window.RIO_LESSONS[6] = {
     ]
   ],
   "etymology": {
-    "ver": "Лат. videre, рус. <b>видео</b>.",
-    "poder": "Англ. <b>potential</b> — родственное слово.",
-    "significar": "Англ. <b>sign, significant</b>.",
-    "por favor": "Англ. <b>favor</b>.",
-    "repetir": "Англ. <b>repeat</b>, рус. <b>репетиция</b>.",
-    "también": "tan + bien.",
-    "tampoco": "tan + poco."
+    "ver": "видео — то, что видим",
+    "poder": "power — сила, возможность; потенциал — то, на что способен",
+    "significar": "sign — знак; significant — значимый",
+    "por favor": "favor — услуга; просьба об услуге",
+    "repetir": "repeat — повторять; на репетиции повторяем одно и то же",
+    "también": "tan + bien",
+    "tampoco": "tan + poco"
   },
   "tasks": [
     {
@@ -584,3 +584,5 @@ l.tasks[23].accepted=[...new Set([...(l.tasks[23].accepted||[]),...["Escucho mal
 
 window.RIO_LESSONS[6].footnotes={"dialogue": [[10, "Спряжение глаголов на -er (общая модель)", ["Entendés"]], [11, "Чередование e → ie в корне глагола", ["entiendo"]], [26, "Спряжение poder", ["Podés"]], [21, "Спряжение ver", ["Ves", "veo"]], [27, "Местоимения прямого дополнения", ["Me", "te"]], [9, "Спряжение глаголов на -ar", ["escuchás", "escucho"]]], "sections": {"0": [[10, "Спряжение глаголов на -er", ["Leo", "leo"]]], "1": [[11, "Чередование e → ie в корне глагола", ["entiendo"]]], "2": [[9, "Спряжение глаголов на -ar", ["significa"]]], "3": [[21, "Спряжение ver", ["veo", "Veo"]], [9, "Спряжение глаголов на -ar", ["escucho", "Escucho"]], [27, "Местоимения прямого дополнения", ["te"]], [11, "Чередование e → ie в корне глагола", ["entiendo"]]], "4": [[26, "Спряжение poder", ["Podés", "Puede"]], [27, "Местоимения прямого дополнения", ["Me"]], [9, "Спряжение глаголов на -ar", ["escuchás", "escucha"]], [10, "Спряжение глаголов на -er (общая модель)", ["Entendés"]], [11, "Чередование e → ie в корне глагола", ["Entiende"]], [21, "Спряжение ver", ["Ves", "Ve"]]], "5": [["A2", "Повелительное наклонение", ["mirá", "escuchá", "repetí"]]]}, "examples": [[9, "Спряжение глаголов на -ar", ["significa"]], [26, "Спряжение poder", ["Puede"]]]};
 
+
+window.RIO_LESSONS[6].tasks[6].accepted = [...(window.RIO_LESSONS[6].tasks[6].accepted || []), "¿Me lo podés repetir, por favor?"];

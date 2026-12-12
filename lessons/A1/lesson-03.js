@@ -90,3 +90,5 @@ l.tasks[10].accepted=[...new Set([...(l.tasks[10].accepted||[]),...["Nosotros so
 
 window.RIO_LESSONS[3].footnotes={"sections": {"0": [[19, "Согласование прилагательных", ["argentino / argentina", "ruso / rusa", "argentino", "argentina", "ruso", "rusa"]]], "1": [[5, "Артикли", ["de Rusia", "de Argentina"]], [19, "Согласование прилагательных", ["rusa", "argentino"]]]}};
 
+
+window.RIO_LESSONS[3].tasks[3].accepted = [...(window.RIO_LESSONS[3].tasks[3].accepted || []), "Paula, ¿de dónde sos vos?"];

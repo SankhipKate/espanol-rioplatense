@@ -108,12 +108,11 @@ window.RIO_LESSONS[2] = {
 };
 
 window.RIO_LESSONS[2].etymology = {
-  "letra": "От лат. littera — буква. рус. <b>литература</b>.",
-  "nombre": "От лат. nomen — имя, название. рус. <b>номинация, номенклатура</b>.",
-  "escribir": "От лат. scribere — писать. англ. <b>subscribe</b> — подписываться (subscription — подписка).",
-  "palabra": "От лат. parabola, заимствованного из греческого, — сравнение, иносказание, притча. рус. <b>пароль</b> — секретное слово — через французское parole восходит к тому же источнику.",
-  "apellido": "Связано с лат. appellare — обращаться, называть, призывать. англ. <b>appeal</b> — обращаться с просьбой; рус. <b>апелляция</b>.",
-  "leer": "От лат. legere — собирать, выбирать, читать. рус. <b>лектор</b> — тот, кто читает лекцию."
+  "letra": "littera — буква; литература.",
+  "nombre": "nomen — имя, название; номинация.",
+  "escribir": "scribere — писать; subscribe — подпишись; скрипт — запись.",
+  "apellido": "appeal — обращаться с просьбой; апелляция.",
+  "leer": "legere — собирать, выбирать, читать; лектор — тот, кто читает лекцию."
 };
 
 // Cross-references and additional valid answers.
@@ -128,3 +127,5 @@ l.tasks[20].accepted=[...new Set([...(l.tasks[20].accepted||[]),...["Sí, es una
 
 window.RIO_LESSONS[2].footnotes={"dialogue": [[14, "Возвратные глаголы", ["Me llamo"]], [7, "Притяжательные слова", ["tu"]]], "examples": [[7, "Притяжательные слова", ["Mi"]], [8, "Спряжение tener", ["tiene"]], [5, "Артикли", ["la"]]]};
 
+
+window.RIO_LESSONS[2].tasks[9].accepted = [...(window.RIO_LESSONS[2].tasks[9].accepted || []), "Es un nombre."];

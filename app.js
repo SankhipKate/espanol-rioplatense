@@ -33,20 +33,38 @@ function showHistory(button){const d=$('history-dialog');$('history-body').repla
 function addHistory(html,notes={}){const seen=new Set();return html.replace(/<button\b[^>]*class="es"[^>]*>[\s\S]*?<\/button>/g,b=>{const key=b.replace(/<[^>]*>/g,'');if(!notes[key]||seen.has(key))return b;seen.add(key);return b+historyBook(notes[key]);});}
 function theory(){
   const goal=lesson.objective?card('Цель урока','<p>'+lesson.objective+'</p>'):'';
+  const seenTopics=new Set();
   const annotate=(html,notes=[])=>{
-    let entries=[];
-    for(const [target,label,words] of notes){
-      const n=entries.length+1;let found=false;
-      const pattern=new RegExp('(?<![\\p{L}\\p{N}])(?:'+words.map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}])','gu');
-      html=html.replace(/<button\b[^>]*class="es"[^>]*>[\s\S]*?<\/button>/g,button=>{
-        const plain=button.replace(/<[^>]*>/g,'').replace(/\(\d+\)/g,'');
-        let changed=false;
-        let result=button.split(/(<[^>]+>)/).map(part=>part.startsWith('<')?part:part.replace(pattern,m=>{found=changed=true;return m+'<sup class="future-marker" aria-hidden="true">('+n+')</sup>'})).join('');
-        if(changed&&!/data-say=/.test(result))result=result.replace('<button ','<button data-say="'+plain.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'" ');
-        return result;
-      });
-      if(found)entries.push('<div><span class="future-number">('+n+')</span> '+label+' — '+(typeof target==='number'?'урок <a href="#lesson-'+target+'" onclick="openLessonSection(event,'+target+',&quot;&quot;)">'+target+'</a>':target==='A2'?'уровень A2':'номер урока пока не определён')+'.</div>');
-    }
+    const entries=[];
+    const topics=notes.filter(([, ,words])=>words.length).map(([target,label,words])=>({
+      target,label,key:JSON.stringify([target,label.replace(/ \(общая модель\)$/, '')]),
+      pattern:new RegExp('(?<![\\p{L}\\p{N}])(?:'+words.map(w=>w.replace(/[.*+?^{}$()|[\]\\]/g,'\\$&')).sort((a,b)=>b.length-a.length).join('|')+')(?![\\p{L}\\p{N}])','u')
+    }));
+    html=html.replace(/<button\b[^>]*class="es"[^>]*>[\s\S]*?<\/button>/g,button=>{
+      let changed=false;
+      const result=button.split(/(<[^>]+>)/).map(part=>{
+        if(part.startsWith('<'))return part;
+        const matches=topics.flatMap(topic=>{
+          if(seenTopics.has(topic.key))return [];
+          const match=topic.pattern.exec(part);
+          return match?[{topic,end:match.index+match[0].length}]:[];
+        }).sort((a,b)=>a.end-b.end);
+        let last=0,marked='';
+        for(const {topic,end} of matches){
+          if(seenTopics.has(topic.key))continue;
+          seenTopics.add(topic.key);
+          changed=true;
+          const n=seenTopics.size,{target,label}=topic;
+          marked+=part.slice(last,end)+'<sup class="future-marker" aria-hidden="true">('+n+')</sup>';
+          last=end;
+          entries.push('<div><span class="future-number">('+n+')</span> '+label+' — '+(typeof target==='number'?'урок <a href="#lesson-'+target+'" onclick="openLessonSection(event,'+target+',&quot;&quot;)">'+target+'</a>':target==='A2'?'уровень A2':'номер урока пока не определён')+'.</div>');
+        }
+        return marked+part.slice(last);
+      }).join('');
+      if(!changed||result.includes('data-say='))return result;
+      const plain=button.replace(/<[^>]*>/g,'');
+      return result.replace('<button ','<button data-say="'+plain.replace(/&/g,'&amp;').replace(/"/g,'&quot;')+'" ');
+    });
     return html+(entries.length?'<div class="future-notes">'+entries.join('')+'</div>':'');
   };
   const refs=lesson.footnotes||{};
@@ -70,7 +88,7 @@ function openLessonSection(event,number,id){event.preventDefault();go(number);re
 function joke(){
   const lines=lesson.joke.lines.slice(0,count).map((line,i)=>{const ru=line.length===3?line[1]:line[0],sp=line.length===3?line[2]:line[1];return '<div class="joke-line"><button class="joke-ru" onclick="reveal('+i+')">'+ru+'</button><span class="translation" id="joke-'+i+'" '+(revealed[i]?'':'hidden')+'>'+es(sp)+'</span></div>'}).join('');
   const dict=dictionary(lesson.jokeDictionary||lesson.dictionary||[],!!lesson.jokeDictionary);
-  const source=lesson.joke.source||'';const sourceLine=/^https?:\/\//.test(source)?'<p class="source"><a target="_blank" rel="noopener" href="'+source+'">Источник</a></p>':source?'<p class="source">'+source+'</p>':'';return card('Анекдот','<div class="joke-layout"><div><p>Сначала переведи фразу вслух, затем нажми на неё, чтобы проверить себя.</p><div class="joke-lines">'+lines+'</div>'+(count===lesson.joke.lines.length?'<button class="small-button" onclick="count=1;revealed=[];render()">Сначала</button>':'')+sourceLine+'</div><aside>'+card('Словарь',dict)+'</aside></div>');
+  const source=lesson.joke.source||'';const sourceLine=/^https?:\/\//.test(source)?'<p class="source"><a target="_blank" rel="noopener" href="'+source+'">Источник</a></p>':source?'<p class="source">'+source+'</p>':'';return card('Анекдот','<div class="joke-layout'+($('level').value==='A1'&&(unit===5||unit===6)?' joke-roomy':'')+'"><div><p>Сначала переведи фразу вслух, затем нажми на неё, чтобы проверить себя.</p><div class="joke-lines">'+lines+'</div>'+(count===lesson.joke.lines.length?'<button class="small-button" onclick="count=1;revealed=[];render()">Сначала</button>':'')+sourceLine+'</div><aside>'+card('Словарь',dict)+'</aside></div>');
 }
 function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
 function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
