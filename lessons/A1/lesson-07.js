@@ -64,11 +64,9 @@ window.RIO_LESSONS[7] = {
     ['точка','punto']
   ],
   etymology:{
-    'celular':'célula — «клетка». Представь карту сотовой сети, разбитую на ячейки.',
-    'número':'Вспомни русское «номер».',
-    'pasaporte':'Свяжи с русским «паспорт».',
-    'teléfono':'Звучит почти как русское «телефон».',
-    'punto':'Как точка в «пунктуации».'
+    'celular':'célula — клетка; celular — телефон, работающий через сотовую сеть, разделённую на ячейки',
+    'número':'нумерация',
+    'punto':'пунктуация'
   },
   tasks:[
     {prompt:'Цифры от 0 до 4',instruction:'Назови цифры от 0 до 4 по порядку.',answer:'cero, uno, dos, tres, cuatro'},
@@ -99,7 +97,10 @@ window.RIO_LESSONS[7] = {
     ['точка','punto']
   ],
   reference:{title:'Притяжательные слова',html:possessivesTable07},
-  history:{vocabulary:{'arroba':'<p>Слово <i>arroba</i> пришло из арабского и первоначально называло меру веса. Позже оно стало названием символа @; электронная почта дала этому символу новое широкое применение.</p><p><a href="https://www.ree.es/sites/default/files/downloadable/libroestiloree_v2.pdf" target="_blank" rel="noopener">Источник: Libro de estilo de Red Eléctrica de España</a>.</p>'}},
+  history:{vocabulary:{'arroba':'<p>Слово <i>arroba</i> пришло из арабского и первоначально называло меру веса. Позже оно стало названием символа @; электронная почта дала этому символу новое широкое применение.</p><p><a href="https://www.ree.es/sites/default/files/downloadable/libroestiloree_v2.pdf" target="_blank" rel="noopener">Источник: Libro de estilo de Red Eléctrica de España</a>.</p>',
+    'pasaporte':'<p>passe — проходить, port — дверь; документ для пересечения границы</p>',
+    'teléfono':'<p>tele — далеко + phonē — голос, звук</p>'
+  }},
   joke:{
     lines:[
       ['Что говорит ноль восьмёрке?','¿Qué le dice el 0 al 8?'],
