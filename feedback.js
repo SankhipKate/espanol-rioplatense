@@ -3,7 +3,9 @@ const reportEndpoint='https://hook.eu1.make.com/5deh88k96mjnsov5r3eyr6mdvh32p3wu
 function attachReports(){
  const root=document.getElementById('content');
  if(!lesson)return;
- const prefix=$('level').value+'-L'+String(unit).padStart(2,'0');
+ const about=isAbout();
+ const prefix=about?'ABOUT':$('level').value+'-L'+String(unit).padStart(2,'0');
+ const label=about?lesson.title:unit+'. '+(currentCourse().titles[unit]||[lesson.title,lesson.subtitle].filter(Boolean).join('; '));
  const blocks=[...root.querySelectorAll('article,.drill,#help')];
  let blockIndex=0;
  for(const el of blocks){
@@ -16,7 +18,7 @@ function attachReports(){
   button.addEventListener('click',()=>{
    const currentTask=task?n:(heading==='Практика'?active:null);
    const clone=el.cloneNode(true);clone.querySelectorAll('.report-trigger,.dock,.drill[hidden],#help[hidden],.translation[hidden]').forEach(x=>x.remove());
-   openReport({version:document.querySelector('.site-version').textContent.trim(),level:$('level').value,lesson:unit+'. '+[lesson.title,lesson.subtitle].filter(Boolean).join('; '),block:task?'Практика':heading,element_id:id,text:clone.textContent.trim().replace(/\s+/g,' ').slice(0,1900),student_answer:currentTask===null?'':$('field'+currentTask)?.value||'',check_result:currentTask===null?'':$('note'+currentTask)?.textContent||''},button);
+   openReport({version:document.querySelector('.site-version').textContent.trim(),level:$('level').value,lesson:label,block:task?'Практика':heading,element_id:id,text:clone.textContent.trim().replace(/\s+/g,' ').slice(0,1900),student_answer:currentTask===null?'':$('field'+currentTask)?.value||'',check_result:currentTask===null?'':$('note'+currentTask)?.textContent||''},button);
   });
   if(el.id==='help' && el.querySelector('.help-head')) el.querySelector('.help-head').prepend(button);
   else {el.classList.add('report-host');el.append(button);}

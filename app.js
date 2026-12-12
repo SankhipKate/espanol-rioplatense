@@ -1,4 +1,5 @@
 const $=id=>document.getElementById(id),card=(t,b,id='')=>'<article'+(id?' id="'+id+'"':'')+'><h2>'+t+'</h2>'+b+'</article>',es=s=>'<button class="es" lang="es-AR">'+s+'</button>';let unit=0,tab=0,step=0,count=1,rec=null,revealed=[],lesson=null,staticActive=0,staticSolved=Array(10).fill(false);
+function isAbout(){ return $('level').value==='about'; }
 function currentCourse(){
   return window.RIO_COURSES[$('level').value] || {titles:[],lessons:{}};
 }
@@ -7,9 +8,11 @@ function lessonIds(){
 }
 function updateMenu(){
   const ids=lessonIds(), menu=$('lesson'), course=currentCourse();
+  $('lesson-choice').hidden=isAbout();
+  $('lesson-controls').hidden=isAbout();
   menu.replaceChildren();
   for(const id of ids){
-    menu.add(new Option((id===0?'':id+'. ')+course.titles[id],String(id)));
+    menu.add(new Option(id+'. '+course.titles[id],String(id)));
   }
   if(!ids.length) menu.add(new Option('Материал в разработке',''));
   menu.disabled=!ids.length;
@@ -70,10 +73,22 @@ function joke(){
 }
 function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
 function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
-function switchTab(i){savePractice();tab=i;render();scrollTo(0,0)}function go(i){savePractice();practiceKey=null;unit=i;tab=0;step=0;count=1;revealed=[];render();scrollTo(0,0)}function render(){endSession();lesson=currentCourse().lessons[unit]||null;
+function switchTab(i){savePractice();tab=i;render();scrollTo(0,0)}function go(i){savePractice();practiceKey=null;unit=i;tab=0;step=0;count=1;revealed=[];render();scrollTo(0,0)}function render(){endSession();lesson=isAbout()?window.RIO_ABOUT:(currentCourse().lessons[unit]||null);
 const ready=!!lesson;
 updateMenu();
-$('heading').textContent=ready?[lesson.title,lesson.subtitle].filter(Boolean).join('\n'):'Уровень '+$('level').value;$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке','Этот урок появится здесь отдельным файлом в составе курса.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===1&&$('field0'))restorePractice();if(ready)attachReports();setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
+const heading=$('heading'), title=currentCourse().titles[unit];
+if(title){
+  const [main,sub]=title.split(/;\s*/,2);
+  heading.textContent=main;
+  if(sub){
+    const subtitle=document.createElement('span');
+    subtitle.className='lesson-subtitle';
+    subtitle.textContent=sub;
+    heading.append(subtitle);
+  }
+}else{
+  heading.textContent=ready?lesson.title:'Уровень '+$('level').value;
+}$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке',title?'Этот урок появится здесь отдельным файлом в составе курса.':'Уроки этого уровня ещё не опубликованы.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===1&&$('field0'))restorePractice();if(ready)attachReports();setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
 function editedStatic(i){if(staticSolved[i])staticSolved[i]=false;const note=$('static-note'+i);if(note)note.textContent='';if(i===staticActive&&$('static-action'))$('static-action').textContent='Проверить'}
 function verifyStatic(){if(staticSolved[staticActive]){if(staticActive<9){activateStatic(staticActive+1);$('static-field'+staticActive).focus()}else $('static-note9').textContent='Задание завершено.';return}const field=$('static-field'+staticActive),note=$('static-note'+staticActive),ok=norm(field.value)===norm(lesson.staticAnswers[staticActive]);note.textContent=ok?'Верно':'Попробуй ещё раз';if(ok){staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}}
 function exampleStatic(){const field=$('static-field'+staticActive),note=$('static-note'+staticActive);field.value=lesson.staticAnswers[staticActive];note.textContent='Ответ: '+lesson.staticAnswers[staticActive];staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}
