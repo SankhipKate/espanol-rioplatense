@@ -63,23 +63,28 @@ window.RIO_LESSONS[6] = {
   "vocabulary": [
     [
       "карандаш",
-      "lápiz (мн. ч. lápices)"
+      "lápiz",
+      "мн. ч. lápices"
     ],
     [
       "фотография",
-      "foto (ж. р.)"
+      "foto",
+      "ж. р."
     ],
     [
       "цветок",
-      "flor (ж. р.)"
+      "flor",
+      "ж. р."
     ],
     [
       "молодой человек",
-      "joven (мн. ч. jóvenes)"
+      "joven",
+      "мн. ч. jóvenes"
     ],
     [
       "вода",
-      "agua (ж. р.)"
+      "agua",
+      "ж. р."
     ]
   ],
   "vocabularyOrdered": true,
@@ -173,23 +178,23 @@ window.RIO_LESSONS[6] = {
   "practiceVocabulary": [
     [
       "карандаш",
-      "lápiz (мн. ч. lápices)"
+      "lápiz"
     ],
     [
       "фотография",
-      "foto (ж. р.)"
+      "foto"
     ],
     [
       "цветок",
-      "flor (ж. р.)"
+      "flor"
     ],
     [
       "молодой человек",
-      "joven (мн. ч. jóvenes)"
+      "joven"
     ],
     [
       "вода",
-      "agua (ж. р.)"
+      "agua"
     ],
     [
       "мать",

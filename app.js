@@ -100,7 +100,8 @@ function theory(){
   const words=lesson.vocabulary||lesson.addressWords||[];
   const vocab=words.length?card('Словарь',annotate(dictionary(words,!!lesson.vocabularyOrdered,lesson.etymology||{},lesson.history?.vocabulary||{},lesson.dictionaryClass)+(lesson.afterVocabulary||''),refs.vocabulary)):'';
   const pronouns=lesson.pronounNote?card('Когда нужны местоимения',lesson.pronounNote,'lesson-4-pronouns'):'';
-  return goal+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
+  const opening=lesson.openingTable;
+  return goal+(opening?card(opening.title,opening.html):'')+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
 }
 addEventListener("resize",alignGenderTables);
 function openLessonSection(event,number,id){event.preventDefault();go(number);requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}))}

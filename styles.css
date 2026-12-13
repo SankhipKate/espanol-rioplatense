@@ -330,3 +330,11 @@ header #voice-choice{grid-area:voice;width:auto}
 /* A1-05: lightly distinguish the two gender columns. */
 #content article table[data-gender-tint] tr > :is(th,td):first-child{background-color:#f9fbfd}
 #content article table[data-gender-tint] tr > :is(th,td):nth-child(2){background-color:#fdf9fb}
+
+/* Color follows grammatical gender, not an example column's position. */
+#content article [data-gender-order="examples-m"] tr > :is(th,td):nth-child(2),
+#content article [data-gender-order="examples-f"] tr > :is(th,td):nth-child(3){background-color:#f9fbfd}
+#content article [data-gender-order="examples-m"] tr > :is(th,td):nth-child(3),
+#content article [data-gender-order="examples-f"] tr > :is(th,td):nth-child(2){background-color:#fdf9fb}
+#content article .article-forms :is(th,td):nth-child(n+2){text-align:center}
+#content article .article-forms th[scope=row]{font-weight:normal;text-align:left}
