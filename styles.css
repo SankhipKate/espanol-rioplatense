@@ -326,3 +326,7 @@ header #voice-choice{grid-area:voice;width:auto}
 @media(min-width:561px){
   #content article table[data-gender-columns] :is(th,td):last-child{padding-left:20px}
 }
+
+/* A1-05: lightly distinguish the two gender columns. */
+#content article table[data-gender-tint] tr > :is(th,td):first-child{background-color:#f9fbfd}
+#content article table[data-gender-tint] tr > :is(th,td):nth-child(2){background-color:#fdf9fb}

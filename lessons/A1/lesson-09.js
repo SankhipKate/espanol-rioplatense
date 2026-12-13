@@ -1,4 +1,4 @@
-/* Содержание урока 7. Общий каркас находится в app.js. */
+/* Содержание урока 9. Общий каркас находится в app.js. */
 window.RIO_LESSONS = window.RIO_LESSONS || {};
 const es07 = text => '<button class="es" lang="es-AR">'+text+'</button>';
 const possessivesTable07 =
@@ -9,7 +9,7 @@ const possessivesTable07 =
   '<tr><td>nosotros / nosotras</td><td>'+es07('nuestro número')+'<br>'+es07('nuestra dirección')+'</td><td>'+es07('nuestros documentos')+'<br>'+es07('nuestras direcciones')+'</td></tr>'+
   '<tr><td>ellos / ellas / ustedes</td><td>'+es07('su número')+'</td><td>'+es07('sus documentos')+'</td></tr>'+
   '</tbody></table>';
-window.RIO_LESSONS[7] = {
+window.RIO_LESSONS[9] = {
   title:'Притяжательные слова',
   subtitle:'Цифры, телефон и документы',
   tabs:['Урок','Практика','Анекдот'],
@@ -23,7 +23,6 @@ window.RIO_LESSONS[7] = {
     8:'Нико передаёт Лусии паспорт.'
   },
   wideExamples:true,
-  practiceMigration:{revision:'2',from:[null,null,3,5,6,7,8,null,null,11,12,13,14,9,10]},
   dialogue:[
     ['Лусия','¿Tu número de celular?','Твой номер мобильного телефона?'],
     ['Нико','Mi número es uno, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve.','Мой номер — 11 2345 6789.'],

@@ -107,7 +107,7 @@ function openLessonSection(event,number,id){event.preventDefault();go(number);re
 function joke(){
   const lines=lesson.joke.lines.slice(0,count).map((line,i)=>{const ru=line.length===3?line[1]:line[0],sp=line.length===3?line[2]:line[1];return '<div class="joke-line"><button class="joke-ru" onclick="reveal('+i+')">'+ru+'</button><span class="translation" id="joke-'+i+'" '+(revealed[i]?'':'hidden')+'>'+es(sp)+'</span></div>'}).join('');
   const dict=dictionary(lesson.jokeDictionary||lesson.dictionary||[],!!lesson.jokeDictionary);
-  const source=lesson.joke.source||'';const sourceLine=/^https?:\/\//.test(source)?'<p class="source"><a target="_blank" rel="noopener" href="'+source+'">Источник</a></p>':source?'<p class="source">'+source+'</p>':'';return card('Анекдот','<div class="joke-layout'+($('level').value==='A1'&&(unit===5||unit===6)?' joke-roomy':'')+'"><div><p>Сначала переведи фразу вслух, затем нажми на неё, чтобы проверить себя.</p><div class="joke-lines">'+lines+'</div>'+(count===lesson.joke.lines.length?'<button class="small-button" onclick="count=1;revealed=[];render()">Сначала</button>':'')+sourceLine+'</div><aside>'+card('Словарь',dict)+'</aside></div>');
+  const source=lesson.joke.source||'';const sourceLine=/^https?:\/\//.test(source)?'<p class="source"><a target="_blank" rel="noopener" href="'+source+'">Источник</a></p>':source?'<p class="source">'+source+'</p>':'';return card('Анекдот','<div class="joke-layout'+($('level').value==='A1'&&(unit===5||unit===8)?' joke-roomy':'')+'"><div><p>Сначала переведи фразу вслух, затем нажми на неё, чтобы проверить себя.</p><div class="joke-lines">'+lines+'</div>'+(count===lesson.joke.lines.length?'<button class="small-button" onclick="count=1;revealed=[];render()">Сначала</button>':'')+sourceLine+'</div><aside>'+card('Словарь',dict)+'</aside></div>');
 }
 function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
 function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
@@ -187,7 +187,7 @@ function savePractice(){
 }
 function restorePractice(){
  const legacyKey='rio-practice-v1:'+$('level').value+':'+unit, migration=lesson.practiceMigration;
- practiceKey=migration?legacyKey+':'+migration.revision:legacyKey;
+ practiceKey=migration?legacyKey+':'+migration.revision:lesson.practiceRevision?legacyKey+':'+lesson.practiceRevision:legacyKey;
  let data=practiceMemory[practiceKey];
  try{
   data=data||JSON.parse(localStorage.getItem(practiceKey));
@@ -234,7 +234,7 @@ function practice(){
     const title=t.title && t.title!==previousTitle?'<h3>'+t.title+'</h3>':'';
     if(t.title)previousTitle=t.title;
     const dialogue=t.dialogue?'<div class="task-dialogue">'+(t.context?'<p class="task-context">'+t.context+'</p>':'')+t.dialogue.map(([speaker,line,ru])=>'<p><b>'+speaker+':</b> '+es(line)+(ru?'<span class="task-translation">'+ru+'</span>':'')+'</p>').join('')+'</div><p class="task-hint"><b>Твоя реплика:</b> '+t.instruction+'</p>':'';
-    const prompt=fill?'<div class="fill-prompt">'+es(t.before)+' '+input+' '+es(t.after)+'</div>':dialogue||'<p class="task-prompt">'+(t.promptLang==='es'||(!t.promptLang&&/^[¿¡]/.test(t.prompt))?es(t.prompt):t.prompt)+'</p><p class="task-hint"><b>Задание:</b> '+t.instruction+'</p>';
+    const prompt=fill?'<div class="fill-prompt">'+es(t.before)+' '+input+' '+es(t.after)+'</div>':dialogue||(t.prompt?'<p class="task-prompt">'+(t.promptLang==='es'||(!t.promptLang&&/^[¿¡]/.test(t.prompt))?es(t.prompt):t.prompt)+'</p>':'')+'<p class="task-hint"><b>Задание:</b> '+t.instruction+'</p>';
     const taskInput=fill?'':input;
     const translation=fill?'<span class="pair-translation">'+t.translation+'</span>':'';
     return '<section class="drill'+(long?' drill-long':'')+'" id="row'+i+'" '+(i?'hidden':'')+'><small>Задание '+(i+1)+'</small>'+title+'<div class="exercise-content">'+prompt+taskInput+translation+'</div><div class="feedback" role="status" id="note'+i+'"></div></section>';
@@ -242,7 +242,7 @@ function practice(){
   const conjugationRows=lesson.conjugation||lesson.sections?.find(s=>s.conjugation)?.conjugation||[];
   const translated=conjugationRows.some(row=>row[2]);
   const conjugation='<table class="reference-table"><tr><th>Местоимение</th>'+(translated?'<th>Перевод</th>':'')+'<th>Форма</th></tr>'+conjugationRows.map(([p,v,ru])=>'<tr><td>'+p+'</td>'+(translated?'<td><span class="ru">'+(ru||'')+'</span></td>':'')+'<td>'+es(v)+'</td></tr>').join('')+'</table>';
-  return '<article><h2>Практика</h2><p class="practice-enter-hint">Enter — проверить ответ / перейти дальше.</p>'+rows+'<div class="dock" id="practice-dock"><button id="back" type="button" onclick="previousTask()" disabled>Назад</button><button id="next-task" type="button" onclick="nextTask()">Далее</button><span id="current">1 / '+lesson.tasks.length+'</span><button id="practice-joke" class="primary" type="button" onclick="switchTab(2)" hidden>Перейти к анекдоту</button><button id="action" onclick="verify(active)">Проверить</button><button id="unknown" onclick="example(active)">Я не знаю</button><button id="mic" onclick="toggleSession()">Голосовой ввод</button><button id="help-toggle" aria-controls="help" aria-expanded="false" onclick="toggleHelp()">Подсказка урока</button><span id="voice"></span></div><aside id="help" class="help-panel" aria-label="Подсказка к уроку" hidden><div class="help-head"><button type="button" class="help-close" aria-label="Закрыть подсказку" onclick="toggleHelp(false)">×</button></div><h2>Словарь</h2>'+dictionary(lesson.practiceVocabulary||lesson.addressWords||lesson.vocabulary||[],!!lesson.vocabularyOrdered)+(lesson.practiceHints?'<h2>Фразы практики</h2>'+dictionary(lesson.practiceHints,true):'')+(lesson.reference?'<h2>'+lesson.reference.title+'</h2>'+lesson.reference.html:conjugationRows.length?'<h2>'+(lesson.conjugationTitle||'Спряжение')+'</h2>'+conjugation:'')+'</aside></article><p id="practice-joke-link" class="practice-anecdote-link"><button class="primary" onclick="switchTab(2)">Перейти к анекдоту</button></p>';
+  return '<article><h2>Практика</h2><p class="practice-enter-hint">Enter — проверить ответ / перейти дальше.</p>'+rows+'<div class="dock" id="practice-dock"><button id="back" type="button" onclick="previousTask()" disabled>Назад</button><button id="next-task" type="button" onclick="nextTask()">Далее</button><span id="current">1 / '+lesson.tasks.length+'</span><button id="practice-joke" class="primary" type="button" onclick="switchTab(2)" hidden>Перейти к анекдоту</button><button id="action" onclick="verify(active)">Проверить</button><button id="unknown" onclick="example(active)">Я не знаю</button><button id="mic" onclick="toggleSession()">Голосовой ввод</button><button id="help-toggle" aria-controls="help" aria-expanded="false" onclick="toggleHelp()">Подсказка урока</button><span id="voice"></span></div><aside id="help" class="help-panel" aria-label="Подсказка к уроку" hidden><div class="help-head"><button type="button" class="help-close" aria-label="Закрыть подсказку" onclick="toggleHelp(false)">×</button></div><h2>Словарь</h2>'+dictionary(lesson.practiceVocabulary||lesson.addressWords||lesson.vocabulary||[],!!lesson.vocabularyOrdered)+(lesson.practiceHints?'<h2>Фразы практики</h2>'+dictionary(lesson.practiceHints,true):'')+(lesson.reference?'<h2>'+lesson.reference.title+'</h2>'+lesson.reference.html:conjugationRows.length?'<h2>'+(lesson.conjugationTitle||'Спряжение')+'</h2>'+conjugation:'')+'</aside></article><p id="practice-joke-link" class="practice-anecdote-link"'+(lesson.joke?'':' hidden')+'><button class="primary" onclick="switchTab(2)">Перейти к анекдоту</button></p>';
 }
 function showTask(i){
   if(practiceCompleted||i<0||i>=lesson.tasks.length)return;
@@ -297,7 +297,7 @@ function completePractice(moveFocus=false){
   practiceFields().forEach(field=>field.disabled=true);
   $('practice-dock').classList.add('practice-done');
   $('current').hidden=true;
-  $('practice-joke').hidden=false;
+  $('practice-joke').hidden=!lesson.joke;
   $('practice-joke-link').hidden=true;
   $('back').disabled=true;
   $('next-task').disabled=true;
@@ -309,7 +309,7 @@ function completePractice(moveFocus=false){
   action.classList.remove('ready');
   action.onclick=restartPractice;
   savePractice();
-  if(moveFocus)$('practice-joke').focus({preventScroll:true});
+  if(moveFocus)(lesson.joke?$('practice-joke'):action).focus({preventScroll:true});
 }
 function restartPractice(){
   endSession();
@@ -319,7 +319,7 @@ function restartPractice(){
   $('practice-dock').classList.remove('practice-done');
   $('current').hidden=false;
   $('practice-joke').hidden=true;
-  $('practice-joke-link').hidden=false;
+  $('practice-joke-link').hidden=!lesson.joke;
   document.querySelectorAll('.drill').forEach((row,i)=>row.hidden=i!==0);
   practiceFields().forEach(field=>{field.disabled=false;field.value='';resizeAnswer(field);clearAnswerColors(Number(field.id.slice(5)))});
   document.querySelectorAll('.feedback').forEach(note=>note.textContent='');
