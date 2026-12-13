@@ -17,7 +17,7 @@ function attachReports(){
   const button=document.createElement('button');button.type='button';button.className='report-trigger';button.setAttribute('aria-label','Сообщить о неточности');button.title='Сообщить о неточности';button.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V3m0 1c6-5 10 5 16 0v12c-6 5-10-5-16 0"/></svg>';
   button.addEventListener('click',()=>{
    const currentTask=task?n:(heading==='Практика'?active:null);
-   const clone=el.cloneNode(true);clone.querySelectorAll('.report-trigger,.dock,.drill[hidden],#help[hidden],.translation[hidden]').forEach(x=>x.remove());
+   const clone=el.cloneNode(true);clone.querySelectorAll('.report-trigger,.dock,.drill[hidden],#help[hidden],.translation[hidden],.verb-forms-toggle,.verb-forms-panel').forEach(x=>x.remove());
    openReport({version:document.querySelector('.site-version').textContent.trim(),level:$('level').value,lesson:label,block:task?'Практика':heading,element_id:id,text:clone.textContent.trim().replace(/\s+/g,' ').slice(0,1900),student_answer:currentTask===null?'':$('field'+currentTask)?.value||'',check_result:currentTask===null?'':$('note'+currentTask)?.textContent||''},button);
   });
   if(el.id==='help' && el.querySelector('.help-head')) el.querySelector('.help-head').prepend(button);
