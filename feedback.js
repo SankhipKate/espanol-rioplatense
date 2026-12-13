@@ -17,14 +17,17 @@ function attachReports(){
   const button=document.createElement('button');button.type='button';button.className='report-trigger';button.setAttribute('aria-label','Сообщить о неточности');button.title='Сообщить о неточности';button.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V3m0 1c6-5 10 5 16 0v12c-6 5-10-5-16 0"/></svg>';
   button.addEventListener('click',()=>{
    const currentTask=task?n:(heading==='Практика'?active:null);
-   const clone=el.cloneNode(true);clone.querySelectorAll('.report-trigger,.dock,.drill[hidden],#help[hidden],.translation[hidden],.verb-forms-toggle,.verb-forms-panel').forEach(x=>x.remove());
+   const clone=el.cloneNode(true);clone.querySelectorAll('.report-trigger,.dock,.drill[hidden],#help[hidden],.translation[hidden],.verb-forms-tools,.verb-forms-panel').forEach(x=>x.remove());
    openReport({version:document.querySelector('.site-version').textContent.trim(),level:$('level').value,lesson:label,block:task?'Практика':heading,element_id:id,text:clone.textContent.trim().replace(/\s+/g,' ').slice(0,1900),student_answer:currentTask===null?'':$('field'+currentTask)?.value||'',check_result:currentTask===null?'':$('note'+currentTask)?.textContent||''},button);
   });
   if(el.id==='help' && el.querySelector('.help-head')) el.querySelector('.help-head').prepend(button);
   else {el.classList.add('report-host');el.append(button);}
  }
 }
+let reportSession=0;
 function openReport(data,trigger){
+ const session=++reportSession;
+ let closeTimer;
  const dialog=$('report-dialog'),form=$('report-form'),comment=$('report-comment'),status=$('report-status'),send=$('report-send');
  form.reset();status.textContent='';send.disabled=false;$('report-context').textContent=data.lesson+' · '+data.block+' · '+data.element_id;
  dialog.showModal();comment.focus();
@@ -34,9 +37,11 @@ function openReport(data,trigger){
   try{
    const response=await fetch(reportEndpoint,{method:'POST',body:new URLSearchParams({...data,comment:comment.value.trim(),submitted_at:new Date().toISOString()}),signal:AbortSignal.timeout(20000)});
    if(!response.ok)throw Error('HTTP '+response.status);
-   status.textContent='Сообщение принято обработчиком.';comment.disabled=true;
-  }catch(e){status.textContent='Не удалось подтвердить отправку. Комментарий сохранён в форме; можно повторить попытку.';send.disabled=false;}
+   if(session!==reportSession||!dialog.open)return;
+   status.textContent='Спасибо! Ваше сообщение отправлено';comment.disabled=true;
+   closeTimer=setTimeout(()=>{if(session===reportSession&&dialog.open)dialog.close();},1000);
+  }catch(e){if(session!==reportSession||!dialog.open)return;status.textContent='Не удалось подтвердить отправку. Комментарий сохранён в форме; можно повторить попытку.';send.disabled=false;}
  };
  comment.disabled=false;
- dialog.onclose=()=>{trigger.focus();};
+ dialog.onclose=()=>{if(dialog.open||session!==reportSession)return;clearTimeout(closeTimer);++reportSession;trigger.focus();};
 }

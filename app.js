@@ -98,7 +98,7 @@ function theory(){
   const legacyConjugation=!lesson.sections&&(lesson.conjugation||[]).length?card(lesson.conjugationTitle||'Спряжение','<table class="reference-table"><tr><th>Местоимение</th><th>Форма</th></tr>'+lesson.conjugation.map(([person,form])=>'<tr><td>'+person+'</td><td>'+es(form)+'</td></tr>').join('')+'</table>'):'';
   const examples=lesson.examples?.length?card('Примеры',annotate('<table class="reference-table examples-table'+(lesson.wideExamples?' lesson-wide-examples':'')+'">'+lesson.examples.map(x=>'<tr><td>'+es(x[0])+'</td><td><span class="ru">'+x[1]+'</span></td></tr>').join('')+'</table>'+(lesson.afterExamples||''),refs.examples)):'';
   const words=lesson.vocabulary||lesson.addressWords||[];
-  const vocab=words.length?card('Словарь',annotate(dictionary(words,!!lesson.vocabularyOrdered,lesson.etymology||{},lesson.history?.vocabulary||{}),refs.vocabulary)):'';
+  const vocab=words.length?card('Словарь',annotate(dictionary(words,!!lesson.vocabularyOrdered,lesson.etymology||{},lesson.history?.vocabulary||{},lesson.dictionaryClass)+(lesson.afterVocabulary||''),refs.vocabulary)):'';
   const pronouns=lesson.pronounNote?card('Когда нужны местоимения',lesson.pronounNote,'lesson-4-pronouns'):'';
   return goal+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
 }
@@ -126,7 +126,7 @@ if(title){
   }
 }else{
   heading.textContent=ready?lesson.title:'Уровень '+$('level').value;
-}$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке',title?'Этот урок появится здесь отдельным файлом в составе курса.':'Уроки этого уровня ещё не опубликованы.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===0)alignGenderTables();if(ready&&tab===1&&$('field0'))restorePractice();if(ready){attachReports();wireVerbForms();}setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
+}$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке',title?'Этот урок появится здесь отдельным файлом в составе курса.':'Уроки этого уровня ещё не опубликованы.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===0)alignGenderTables();if(ready&&tab===1&&$('field0'))restorePractice();if(ready){attachReports();wireVerbForms();alignReplyTranslations();}setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
 function editedStatic(i){if(staticSolved[i])staticSolved[i]=false;const note=$('static-note'+i);if(note)note.textContent='';if(i===staticActive&&$('static-action'))$('static-action').textContent='Проверить'}
 function verifyStatic(){if(staticSolved[staticActive]){if(staticActive<9){activateStatic(staticActive+1);$('static-field'+staticActive).focus()}else $('static-note9').textContent='Задание завершено.';return}const field=$('static-field'+staticActive),note=$('static-note'+staticActive),ok=norm(field.value)===norm(lesson.staticAnswers[staticActive]);note.textContent=ok?'Верно':'Попробуй ещё раз';if(ok){staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}}
 function exampleStatic(){const field=$('static-field'+staticActive),note=$('static-note'+staticActive);field.value=lesson.staticAnswers[staticActive];note.textContent='Ответ: '+lesson.staticAnswers[staticActive];staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}
@@ -197,11 +197,13 @@ function restorePractice(){
     const tasks=migration.from.map((old,i)=>{
      const saved=old===null?null:previous.tasks[old],task=lesson.tasks[i];
      if(!saved||typeof saved.value!=='string')return {value:'',solved:false};
+     if(migration.unchangedTasks)return saved;
      const solved=!!saved.solved&&[task.answer,...(task.accepted||[])].some(v=>norm(v)===norm(saved.value));
      return {value:saved.value,solved,note:solved?'Верно':'',colored:solved};
     });
     const first=tasks.findIndex(t=>!t.solved);
-    data={tasks,active:first<0?tasks.length-1:first,completed:first<0};
+    const savedIndex=migration.from.findIndex(old=>old!==null&&old>=previous.active);
+    data={tasks,active:migration.unchangedTasks?(savedIndex<0?tasks.length-1:savedIndex):(first<0?tasks.length-1:first),completed:migration.unchangedTasks?!!previous.completed:first<0};
    }
   }
  }catch{}
@@ -211,7 +213,7 @@ function restorePractice(){
 }
 window.addEventListener('pagehide',savePractice);
 
-function dictionary(words,keepOrder=false,etymology=null,history={}){
+function dictionary(words,keepOrder=false,etymology=null,history={},tableClass=''){
   const mainDictionary=etymology!==null;
   const renderTerm=([,sp,note])=>{
     const button=es(sp);
@@ -220,7 +222,7 @@ function dictionary(words,keepOrder=false,etymology=null,history={}){
     return button+'<span class="dictionary-note">('+plainNote+')</span>';
   };
   const collator=new Intl.Collator('ru',{sensitivity:'base'});
-  return '<table class="reference-table'+(mainDictionary?' dictionary-etymology':'')+'">'+(mainDictionary?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Как запомнить</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+historyBook(history[row[1]])+'</td>'+(mainDictionary?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
+  return '<table class="reference-table'+(mainDictionary?' dictionary-etymology':'')+(tableClass?' '+tableClass:'')+'">'+(mainDictionary?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Как запомнить</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+historyBook(history[row[1]])+'</td>'+(mainDictionary?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
 }
 function practice(){
   active=0; answers.length=0; practiceCompleted=false;
@@ -427,91 +429,129 @@ startCourses();
 function clearAnswerColors(i){const f=$('field'+i);if(!f)return;f.classList.remove('colored-answer');f.parentElement.querySelector('.answer-overlay').replaceChildren();}
 function colorAnswer(i,t,ok){const f=$('field'+i);clearAnswerColors(i);const raw=f.value;if(!raw)return;const words=raw.match(/\S+|\s+/g)||[];const actual=words.filter(w=>w.trim()).map(norm);const candidates=[t.answer,...(t.accepted||[])].filter(Boolean).map(x=>norm(x).split(' '));function align(a,b){const m=a.length,n=b.length,D=Array.from({length:m+1},()=>Array(n+1).fill(0));for(let x=0;x<=m;x++)D[x][0]=x;for(let y=0;y<=n;y++)D[0][y]=y;for(let x=1;x<=m;x++)for(let y=1;y<=n;y++)D[x][y]=Math.min(D[x-1][y]+1,D[x][y-1]+1,D[x-1][y-1]+(a[x-1]===b[y-1]?0:1));let x=m,y=n,marks=Array(m).fill(false);while(x||y){if(x&&y&&D[x][y]===D[x-1][y-1]+(a[x-1]===b[y-1]?0:1)){marks[x-1]=a[x-1]===b[y-1];x--;y--;}else if(x&&D[x][y]===D[x-1][y]+1)x--;else y--;}return {cost:D[m][n],marks};}const best=candidates.map(b=>align(actual,b)).sort((a,b)=>a.cost-b.cost)[0];const out=f.parentElement.querySelector('.answer-overlay');let k=0;for(const w of words){const span=document.createElement('span');span.textContent=w;span.className=(!w.trim()||ok||(!t.free&&!t.prefix&&!t.placePrefixes&&!t.numeric&&best?.marks[k]))?'answer-good':'answer-bad';if(w.trim())k++;out.append(span);}f.classList.add('colored-answer');syncAnswerScroll(i);}
 
-// The lesson supplies the paradigms; only forms actually present in the
-// visible Spanish text of each section are offered to the learner.
-function wireVerbForms(){
-  if(!lesson?.verbForms?.length)return;
-  const root=$('content'), headings=[];
-  const heading=(section,query,headingSelector=':scope > h2')=>{
-    const title=section?.querySelector(headingSelector);
-    if(title)headings.push([title,[...section.querySelectorAll(query)].filter(b=>!b.closest('.translation[hidden]'))]);
-  };
-  if(tab===0){
-    for(const article of root.querySelectorAll(':scope > article'))heading(article,'button.es');
-  }else if(tab===1){
-    for(const row of root.querySelectorAll('.drill'))heading(row,'.task-prompt button.es,.task-dialogue button.es',':scope > small');
-    const help=$('help');
-    const title=[...help.querySelectorAll(':scope > h2')].find(h=>h.textContent===lesson.reference?.title);
-    if(title)headings.push([title,[...help.querySelectorAll('button.es')]]);
-  }else if(tab===2){
-    heading(root.querySelector(':scope > article'),'.joke-lines button.es');
+function alignReplyTranslations(){
+  for(const phrase of $('content').querySelectorAll('p > button.es')){
+    const marker=phrase.firstChild;
+    const lineBreak=phrase.nextElementSibling, translation=lineBreak?.nextElementSibling;
+    if(marker?.nodeType!==Node.TEXT_NODE||!marker.data.startsWith('— ')||lineBreak?.tagName!=='BR'||!translation?.matches('.ru'))continue;
+    const dash=document.createElement('span');
+    dash.className='reply-dash';
+    marker.splitText(2);
+    dash.textContent=marker.data;
+    phrase.replaceChild(dash,marker);
+    translation.classList.add('reply-translation');
+    const align=()=>{if(dash.isConnected&&dash.getClientRects().length)translation.style.marginInlineStart=dash.getBoundingClientRect().width+'px';};
+    align();
+    document.fonts?.ready.then(align);
   }
+}
 
-  const collator=new Intl.Collator('es-AR');
+// Use the Spanish forms present in each theory section, excluding its model table.
+function wireVerbForms(){
+  if(tab!==0||!lesson?.verbForms?.length)return;
+  const root=$('content'), known=new Map(), collator=new Intl.Collator('es-AR');
   const people=['yo','vos','él / ella / usted','nosotros / nosotras','ellos / ellas / ustedes'];
-  const personLabels=['1-е лицо, ед. ч.','2-е лицо, ед. ч.','3-е лицо, ед. ч.','1-е лицо, мн. ч.','3-е лицо, мн. ч.'];
-  const known=new Map();
-  for(const [lemma,meaning,forms] of lesson.verbForms){
+  for(const [lemma,meaning,forms,gerund] of lesson.verbForms){
     forms.forEach((form,i)=>known.set(form,{lemma,meaning,forms,i}));
+    if(gerund)known.set(gerund,{lemma,meaning,gerund});
   }
-  for(const [index,[title,buttons]] of headings.entries()){
+  const words=button=>(button.dataset.say||button.textContent).match(/\p{L}+/gu)||[];
+  const normalize=word=>word.toLocaleLowerCase('es-AR');
+  let current=null;
+  for(const [index,article] of [...root.querySelectorAll(':scope > article')].entries()){
+    const flag=article.querySelector(':scope > .report-trigger');
+    if(!flag)continue;
+    const represented=new Set([...article.querySelectorAll('[data-verb-paradigm] button.es')].flatMap(words).map(normalize));
     const present=new Map();
-    for(const button of buttons){
-      const spoken=button.dataset.say||button.textContent;
-      for(const word of spoken.match(/\p{L}+/gu)||[]){
-        const key=word.toLocaleLowerCase('es-AR');
-        if(known.has(key)&&!present.has(key))present.set(key,word);
+    for(const button of article.querySelectorAll('button.es')){
+      for(const word of words(button)){
+        const key=normalize(word);
+        if(known.has(key)&&!represented.has(key)&&!present.has(key))present.set(key,word);
       }
     }
     if(!present.size)continue;
 
-    const panel=document.createElement('div');
+    const panel=document.createElement('aside');
     panel.className='verb-forms-panel';
     panel.id='verb-forms-'+index;
+    panel.setAttribute('aria-label','Формы глаголов');
     panel.hidden=true;
-
     const opener=document.createElement('button');
     opener.type='button';
     opener.className='verb-forms-toggle';
     opener.textContent='Формы глаголов';
     opener.setAttribute('aria-expanded','false');
     opener.setAttribute('aria-controls',panel.id);
-    opener.onclick=()=>{
-      panel.hidden=!panel.hidden;
-      opener.setAttribute('aria-expanded',String(!panel.hidden));
-    };
-
-    const navigation=document.createElement('div');
+    const head=document.createElement('div');
+    head.className='verb-forms-head';
+    const close=document.createElement('button');
+    close.type='button';
+    close.className='verb-forms-close';
+    close.textContent='×';
+    close.setAttribute('aria-label','Закрыть');
+    head.append(close);
+    const body=document.createElement('div');
+    body.className='verb-forms-body';
+    const navigation=document.createElement('ul');
     navigation.className='verb-forms-list';
-    navigation.setAttribute('role','group');
     navigation.setAttribute('aria-label','Формы из текста');
     const details=document.createElement('div');
     details.className='verb-forms-details';
     details.setAttribute('aria-live','polite');
     details.textContent='Выбери форму из списка.';
-    panel.append(navigation,details);
-    const header=document.createElement('div');
-    header.className='verb-forms-heading';
-    title.before(header);
-    header.append(title,opener);
-    header.after(panel);
+    body.append(navigation,details);
+    panel.append(head,body);
+
+    const hide=(focus=true)=>{
+      panel.hidden=true;
+      opener.setAttribute('aria-expanded','false');
+      current=null;
+      if(focus)opener.focus();
+    };
+    close.onclick=()=>hide();
+    panel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();hide();}});
+    opener.onclick=()=>{
+      if(!panel.hidden){hide();return;}
+      current?.(false);
+      panel.hidden=false;
+      opener.setAttribute('aria-expanded','true');
+      current=hide;
+      close.focus({preventScroll:true});
+    };
+    const controls=document.createElement('div');
+    controls.className='verb-forms-tools';
+    article.classList.add('verb-forms-host');
+    flag.before(controls);
+    controls.append(opener,flag);
+    article.append(panel);
 
     for(const [key,original] of [...present].sort(([a],[b])=>collator.compare(a,b))){
-      const button=document.createElement('button');
-      button.type='button';
-      button.lang='es-AR';
-      button.textContent=original;
-      button.setAttribute('aria-pressed','false');
-      button.onclick=()=>{
-        for(const entry of navigation.children)entry.setAttribute('aria-pressed',String(entry===button));
-        const {lemma,meaning,forms,i}=known.get(key);
+      const item=document.createElement('li');
+      const link=document.createElement('a');
+      link.href='#'+panel.id+'-details';
+      link.lang='es-AR';
+      link.textContent=original;
+      details.id=panel.id+'-details';
+      link.onclick=e=>{
+        e.preventDefault();
+        navigation.querySelector('[aria-current]')?.removeAttribute('aria-current');
+        link.setAttribute('aria-current','true');
+        const {lemma,meaning,forms,i,gerund}=known.get(key);
         const summary=document.createElement('h3');
         const infinitive=document.createElement('span');
         infinitive.lang='es-AR';
         infinitive.textContent=lemma;
         summary.append(infinitive,' · '+meaning);
         const description=document.createElement('p');
-        description.textContent='Настоящее время · '+personLabels[i];
+        description.textContent=gerund?'Герундий':'Настоящее время';
+        if(gerund){
+          const value=document.createElement('span');
+          value.lang='es-AR';
+          value.textContent=gerund;
+          description.append(': ',value);
+          details.replaceChildren(summary,description);
+          return;
+        }
         const paradigm=document.createElement('dl');
         paradigm.className='verb-forms-paradigm';
         forms.forEach((form,row)=>{
@@ -527,7 +567,8 @@ function wireVerbForms(){
         });
         details.replaceChildren(summary,description,paradigm);
       };
-      navigation.append(button);
+      item.append(link);
+      navigation.append(item);
     }
   }
 }

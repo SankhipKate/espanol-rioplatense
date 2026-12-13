@@ -101,6 +101,7 @@ window.RIO_COURSES.A2.lessons[1] = {
       "hacer las compras"
     ]
   ],
+  "afterVocabulary": "<p><i lang=\"es-AR\">De lunes a viernes</i> — с понедельника по пятницу. <i lang=\"es-AR\">De</i> указывает на начало периода, <i lang=\"es-AR\">a</i> — на его конец.</p>",
   "etymology": {
     "finde": "fin de semana → finde",
     "por lo general": "in general — в общем",
@@ -330,7 +331,7 @@ window.RIO_COURSES.A2.lessons[1] = {
   "sections": [
     {
       "title": "Как выбрать форму",
-      "html": "<h3>Обычно так бывает → настоящее время</h3><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p><h3>Действие происходит прямо сейчас → estar + герундий</h3><p><button class=\"es\" lang=\"es-AR\">Estoy haciendo las compras.</button><br><span class=\"ru\">Я сейчас делаю покупки.</span></p><h3>Действие ещё впереди, но уже есть план → ir a + инфинитив</h3><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Обычно</th><th>В процессе</th><th>План</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td><td><i>estar</i> + герундий</td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button class=\"es\" lang=\"es-AR\">estoy trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button class=\"es\" lang=\"es-AR\">estás trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button class=\"es\" lang=\"es-AR\">está trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button class=\"es\" lang=\"es-AR\">estamos trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button class=\"es\" lang=\"es-AR\">están trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table><p>Сравни:</p><ul><li><button class=\"es\" lang=\"es-AR\">los sábados</button> — <span class=\"ru\">«по субботам»</span></li><li><button class=\"es\" lang=\"es-AR\">el sábado</button> — <span class=\"ru\">«в субботу», про один день</span></li></ul><p>Слово времени помогает, но не решает за тебя:</p><ul><li><button class=\"es\" lang=\"es-AR\">Ahora estoy trabajando.</button> — <span class=\"ru\">«Я сейчас работаю».</span></li><li><button class=\"es\" lang=\"es-AR\">Ahora voy a trabajar.</button> — <span class=\"ru\">«Сейчас начну работать».</span></li></ul>"
+      "html": "<h3>Обычно так бывает → настоящее время</h3><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p><h3>Действие происходит прямо сейчас → estar + герундий</h3><p><button class=\"es\" lang=\"es-AR\">Estoy haciendo las compras.</button><br><span class=\"ru\">Я сейчас делаю покупки.</span></p><h3>Действие ещё впереди, но уже есть план → ir a + инфинитив</h3><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\" data-verb-paradigm><thead><tr><th>Кто</th><th>Обычно</th><th>В процессе</th><th>План</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td><td><i>estar</i> + герундий</td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button class=\"es\" lang=\"es-AR\">estoy trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button class=\"es\" lang=\"es-AR\">estás trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button class=\"es\" lang=\"es-AR\">está trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button class=\"es\" lang=\"es-AR\">estamos trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button class=\"es\" lang=\"es-AR\">están trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table><p>Сравни:</p><ul><li><button class=\"es\" lang=\"es-AR\">los sábados</button> — <span class=\"ru\">«по субботам»</span></li><li><button class=\"es\" lang=\"es-AR\">el sábado</button> — <span class=\"ru\">«в субботу», про один день</span></li></ul><p>Слово времени помогает, но не решает за тебя:</p><ul><li><button class=\"es\" lang=\"es-AR\">Ahora estoy trabajando.</button> — <span class=\"ru\">«Я сейчас работаю».</span></li><li><button class=\"es\" lang=\"es-AR\">Ahora voy a trabajar.</button> — <span class=\"ru\">«Сейчас начну работать».</span></li></ul>"
     }
   ],
   "reference": {
@@ -373,16 +374,15 @@ window.RIO_COURSES.A2.lessons[1] = {
   ]
 };
 
-// This lesson uses finite present forms. Non-finite forms and the set reply
-// "Dale" are not treated as personal forms in its contextual reference.
+// Present forms and gerunds used in the lesson tab. The main conjugation table is excluded from the section list.
 window.RIO_COURSES.A2.lessons[1].verbForms = [
   ['caminar', 'ходить пешком, гулять', ['camino', 'caminás', 'camina', 'caminamos', 'caminan']],
   ['estar', 'быть, находиться', ['estoy', 'estás', 'está', 'estamos', 'están']],
   ['estudiar', 'учиться, заниматься', ['estudio', 'estudiás', 'estudia', 'estudiamos', 'estudian']],
-  ['hacer', 'делать', ['hago', 'hacés', 'hace', 'hacemos', 'hacen']],
+  ['hacer', 'делать', ['hago', 'hacés', 'hace', 'hacemos', 'hacen'], 'haciendo'],
   ['ir', 'идти, ехать', ['voy', 'vas', 'va', 'vamos', 'van']],
   ['poder', 'мочь', ['puedo', 'podés', 'puede', 'podemos', 'pueden']],
   ['saber', 'знать, уметь', ['sé', 'sabés', 'sabe', 'sabemos', 'saben']],
   ['tener', 'иметь', ['tengo', 'tenés', 'tiene', 'tenemos', 'tienen']],
-  ['trabajar', 'работать', ['trabajo', 'trabajás', 'trabaja', 'trabajamos', 'trabajan']]
+  ['trabajar', 'работать', ['trabajo', 'trabajás', 'trabaja', 'trabajamos', 'trabajan'], 'trabajando']
 ];

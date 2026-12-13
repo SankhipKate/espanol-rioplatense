@@ -10,7 +10,7 @@ const alphabet02 = [
 const say02 = text => '<button class="es" lang="es-AR">'+text+'</button>';
 const letter02 = (letter, spoken) => '<button class="es" lang="es-AR" data-say="'+spoken+'">'+letter+'</button>';
 const names02 = (primary, variants) => [primary, ...(variants?variants.split(', '):[])].map(say02).join(' · ');
-const rows02 = (heads, rows) => '<table class="sound-table"><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const rows02 = (heads, rows, style) => '<table class="sound-table '+style+'"><thead><tr>'+heads.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(cell=>'<td>'+cell+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
 const reading02 = rows02(['Буква или сочетание','Как звучит','Пример'], [
   ['a · e · i · o · u','Гласные произносятся отчётливо, особенно безударная <span class="latin-letter">o</span>',say02('comida')+' · '+say02('tomate')],
   ['b · v','Произносятся одинаково: один звук между <span class="ru-sound">б</span> и <span class="ru-sound">в</span>',say02('buen')+' · '+say02('Vega')],
@@ -33,12 +33,12 @@ const reading02 = rows02(['Буква или сочетание','Как зву�
   ['ñ','<span class="ru-sound">нь</span>',say02('Peña')],
   ['r · rr','Между гласными <span class="latin-letter">r</span> короткая; в начале слова <span class="latin-letter">r</span> и сочетание <span class="latin-letter">rr</span> — раскатистые',say02('pero')+' · '+say02('Rosario')+' · '+say02('perro')],
   ['z','<span class="ru-sound">с</span>',say02('zapato')]
-].map(([letters,sound,example])=>[letters.replace(/[a-züñ]+/gi,letter=>'<span class="latin-letter">'+letter+'</span>'),sound,example]));
+].map(([letters,sound,example])=>[letters.replace(/[a-züñ]+/gi,letter=>'<span class="latin-letter">'+letter+'</span>'),sound,example]),'a1-02-reading');
 const stress02 = rows02(['Окончание или знак','Куда падает ударение','Примеры'], [
   ['Гласная, n, s','На предпоследний слог',say02('Lola')+' · '+say02('Carmen')],
   ['Другая согласная','На последний слог',say02('papel')],
   ['Знак ударения á, é, í, ó, ú — tilde','На гласную со знаком',say02('José')+' · '+say02('María')]
-]);
+],'a1-02-stress');
 const vocab02 = [
   ['буква','letra'],['имя','nombre'],['как пишется?','¿Cómo se escribe?'],
   ['писать','escribir'],['пишется…','Se escribe…'],['слово','palabra'],['слушать','escuchar'],
@@ -72,6 +72,7 @@ window.RIO_LESSONS[2] = {
     ['Mi apellido es Sol.','Моя фамилия — Соль.'],
     ['María tiene tilde en la i.','В имени Мария знак ударения над i.']
   ],
+  dictionaryClass:'a1-02-dictionary',
   vocabulary:vocab02.map(([ru,sp])=>sp==='tilde'?[ru,sp,'обычно ж. р.']:[ru,sp]),
   tasks:[
     {title:'Знакомство',context:'Ты подходишь к девушке.',dialogue:[],instruction:'Спроси, как её зовут.',answer:'¿Cómo te llamás?'},
