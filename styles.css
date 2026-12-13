@@ -257,3 +257,43 @@ header #voice-choice{grid-area:voice;width:auto}
   #content article .sound-table :is(th,td){width:auto;padding-inline:12px;overflow-wrap:anywhere}
   #content article .l5-table.l5-plural td:first-child{width:24%}
 }
+
+
+/* Practice: keep long responses visible, with the same wrap in the feedback layer. */
+.drill.drill-long{height:auto;min-height:var(--task-height,0px)}
+.answer-wrap.answer-wrap-long{width:100%}
+.answer-wrap-long textarea.answer-field{
+  display:block;position:relative;width:100%;min-width:0;resize:none;overflow:hidden;
+  border:1px solid #ced0df;border-radius:9px;background:transparent;padding:8px 13px;
+  color:#13804b;scroll-margin-block:20vh
+}
+.answer-wrap-long textarea.answer-field,.answer-wrap-long .answer-overlay{
+  font:inherit;line-height:inherit;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4
+}
+.answer-wrap-long textarea.answer-field:disabled{opacity:1}
+.answer-wrap-long textarea.colored-answer{-webkit-text-fill-color:transparent;color:transparent;caret-color:#13804b}
+.answer-wrap-long textarea.colored-answer::selection{-webkit-text-fill-color:#13804b;color:#13804b;background:#d8e9dd}
+.dock [hidden]{display:none}
+.dock.practice-done{display:flex;flex-wrap:wrap;justify-content:flex-start;overflow-x:visible}
+.dock.practice-done :is(#back,#next-task,#unknown,#mic,#voice){display:none}
+.dock.practice-done button{max-width:100%;white-space:normal}
+
+/* Accessible close controls for the two existing dialogs. */
+#history-dialog,#report-dialog{padding-top:34px}
+.dialog-close{position:absolute;top:8px;right:8px;display:grid;place-items:center;width:36px;height:36px;padding:0;font-size:24px;line-height:1;background:white}
+
+/* Course section disclosure for the forms that are already visible in its text. */
+.verb-forms-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25em .8em;margin-right:24px}
+.verb-forms-heading>h2{margin-right:0}
+.verb-forms-toggle{font-size:.8rem;font-weight:600;padding:.3em .65em;color:#116641}
+.verb-forms-panel{display:grid;grid-template-columns:minmax(7rem,1fr) minmax(0,3fr);gap:.8em;border:1px solid #c9d9cf;border-radius:10px;padding:.8em;margin:.55em 0 1em;font-size:.95rem}
+.verb-forms-panel[hidden]{display:none}
+.verb-forms-list{display:flex;flex-wrap:wrap;align-content:start;gap:.3em}
+.verb-forms-list button{padding:.2em .4em}
+.verb-forms-list button[aria-pressed=true],.verb-form-current{background:#e5f4eb;color:#115f3d;font-weight:700}
+.verb-forms-details{min-width:0}
+.verb-forms-details h3,.verb-forms-details p{margin:0 0 .3em}
+.verb-forms-paradigm{margin:0}
+.verb-forms-paradigm>div{display:grid;grid-template-columns:1fr minmax(4rem,auto);gap:.5em;border-radius:4px;padding:.15em .35em}
+.verb-forms-paradigm dd{margin:0}
+@media(max-width:600px){.verb-forms-panel{grid-template-columns:1fr}}

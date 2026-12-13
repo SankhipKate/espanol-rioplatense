@@ -372,3 +372,17 @@ window.RIO_COURSES.A2.lessons[1] = {
     ]
   ]
 };
+
+// This lesson uses finite present forms. Non-finite forms and the set reply
+// "Dale" are not treated as personal forms in its contextual reference.
+window.RIO_COURSES.A2.lessons[1].verbForms = [
+  ['caminar', 'ходить пешком, гулять', ['camino', 'caminás', 'camina', 'caminamos', 'caminan']],
+  ['estar', 'быть, находиться', ['estoy', 'estás', 'está', 'estamos', 'están']],
+  ['estudiar', 'учиться, заниматься', ['estudio', 'estudiás', 'estudia', 'estudiamos', 'estudian']],
+  ['hacer', 'делать', ['hago', 'hacés', 'hace', 'hacemos', 'hacen']],
+  ['ir', 'идти, ехать', ['voy', 'vas', 'va', 'vamos', 'van']],
+  ['poder', 'мочь', ['puedo', 'podés', 'puede', 'podemos', 'pueden']],
+  ['saber', 'знать, уметь', ['sé', 'sabés', 'sabe', 'sabemos', 'saben']],
+  ['tener', 'иметь', ['tengo', 'tenés', 'tiene', 'tenemos', 'tienen']],
+  ['trabajar', 'работать', ['trabajo', 'trabajás', 'trabaja', 'trabajamos', 'trabajan']]
+];

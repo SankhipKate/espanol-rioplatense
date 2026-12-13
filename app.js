@@ -126,7 +126,7 @@ if(title){
   }
 }else{
   heading.textContent=ready?lesson.title:'Уровень '+$('level').value;
-}$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке',title?'Этот урок появится здесь отдельным файлом в составе курса.':'Уроки этого уровня ещё не опубликованы.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===0)alignGenderTables();if(ready&&tab===1&&$('field0'))restorePractice();if(ready)attachReports();setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
+}$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке',title?'Этот урок появится здесь отдельным файлом в составе курса.':'Уроки этого уровня ещё не опубликованы.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===0)alignGenderTables();if(ready&&tab===1&&$('field0'))restorePractice();if(ready){attachReports();wireVerbForms();}setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
 function editedStatic(i){if(staticSolved[i])staticSolved[i]=false;const note=$('static-note'+i);if(note)note.textContent='';if(i===staticActive&&$('static-action'))$('static-action').textContent='Проверить'}
 function verifyStatic(){if(staticSolved[staticActive]){if(staticActive<9){activateStatic(staticActive+1);$('static-field'+staticActive).focus()}else $('static-note9').textContent='Задание завершено.';return}const field=$('static-field'+staticActive),note=$('static-note'+staticActive),ok=norm(field.value)===norm(lesson.staticAnswers[staticActive]);note.textContent=ok?'Верно':'Попробуй ещё раз';if(ok){staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}}
 function exampleStatic(){const field=$('static-field'+staticActive),note=$('static-note'+staticActive);field.value=lesson.staticAnswers[staticActive];note.textContent='Ответ: '+lesson.staticAnswers[staticActive];staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}
@@ -165,10 +165,24 @@ $('pick').onchange = () => {
 let active = 0, recognizer = null, session = false;
 const answers = [];
 const practiceMemory={};
-let practiceKey=null;
+let practiceKey=null, practiceCompleted=false;
+const practiceFields=()=>[...document.querySelectorAll('.drill .answer-field')];
+function longAnswer(task){
+  if(task.type==='fill')return false;
+  if(task.answerLayout)return task.answerLayout==='multiline';
+  return [task.answer,...(task.accepted||[])].some(v=>String(v||'').length>=30);
+}
+function answerEnter(event,i){
+  if(event.key==='Enter'&&!event.isComposing){event.preventDefault();if(!event.repeat)verify(i);}
+}
+function resizeAnswer(field){
+  if(field?.tagName!=='TEXTAREA'||!field.getClientRects().length)return;
+  field.style.height='auto';
+  field.style.height=Math.max(field.offsetHeight,field.scrollHeight+field.offsetHeight-field.clientHeight)+'px';
+}
 function savePractice(){
  if(!practiceKey||!$('field0'))return;
- const data={active,completed:$('current').textContent==='Завершено',tasks:[...document.querySelectorAll('.drill input')].map((f,i)=>({value:f.value,solved:!!answers[i],note:$('note'+i).textContent,colored:f.classList.contains('colored-answer')}))};
+ const data={active,completed:practiceCompleted,tasks:practiceFields().map((f,i)=>({value:f.value,solved:!!answers[i],note:$('note'+i).textContent,colored:f.classList.contains('colored-answer')}))};
  practiceMemory[practiceKey]=data;try{localStorage.setItem(practiceKey,JSON.stringify(data))}catch{}
 }
 function restorePractice(){
@@ -209,26 +223,27 @@ function dictionary(words,keepOrder=false,etymology=null,history={}){
   return '<table class="reference-table'+(mainDictionary?' dictionary-etymology':'')+'">'+(mainDictionary?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Как запомнить</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+historyBook(history[row[1]])+'</td>'+(mainDictionary?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
 }
 function practice(){
-  active=0; answers.length=0;
+  active=0; answers.length=0; practiceCompleted=false;
   let previousTitle='';
   const rows=lesson.tasks.map((t,i)=>{
-    const input='<span class="answer-wrap"><span class="answer-overlay" aria-hidden="true"></span><input id="field'+i+'" lang="es-AR" aria-label="Ответ '+(i+1)+'" onfocus="activate('+i+')" oninput="edited('+i+')" onkeydown="if(event.key===&quot;Enter&quot;) verify('+i+')" onscroll="syncAnswerScroll('+i+')"></span>';
-    const fill=t.type==='fill';
+    const fill=t.type==='fill', long=longAnswer(t);
+    const control=' class="answer-field" id="field'+i+'" lang="es-AR" aria-label="Ответ '+(i+1)+'" onfocus="activate('+i+')" oninput="edited('+i+')" onkeydown="answerEnter(event,'+i+')" onscroll="syncAnswerScroll('+i+')"';
+    const input='<span class="answer-wrap'+(long?' answer-wrap-long':'')+'"><span class="answer-overlay" aria-hidden="true"></span>'+(long?'<textarea rows="1"'+control+'></textarea>':'<input'+control+'>')+'</span>';
     const title=t.title && t.title!==previousTitle?'<h3>'+t.title+'</h3>':'';
     if(t.title)previousTitle=t.title;
     const dialogue=t.dialogue?'<div class="task-dialogue">'+(t.context?'<p class="task-context">'+t.context+'</p>':'')+t.dialogue.map(([speaker,line,ru])=>'<p><b>'+speaker+':</b> '+es(line)+(ru?'<span class="task-translation">'+ru+'</span>':'')+'</p>').join('')+'</div><p class="task-hint"><b>Твоя реплика:</b> '+t.instruction+'</p>':'';
     const prompt=fill?'<div class="fill-prompt">'+es(t.before)+' '+input+' '+es(t.after)+'</div>':dialogue||'<p class="task-prompt">'+(t.promptLang==='es'||(!t.promptLang&&/^[¿¡]/.test(t.prompt))?es(t.prompt):t.prompt)+'</p><p class="task-hint"><b>Задание:</b> '+t.instruction+'</p>';
     const taskInput=fill?'':input;
     const translation=fill?'<span class="pair-translation">'+t.translation+'</span>':'';
-    return '<section class="drill" id="row'+i+'" '+(i?'hidden':'')+'><small>Задание '+(i+1)+'</small>'+title+'<div class="exercise-content">'+prompt+taskInput+translation+'</div><div class="feedback" role="status" id="note'+i+'"></div></section>';
+    return '<section class="drill'+(long?' drill-long':'')+'" id="row'+i+'" '+(i?'hidden':'')+'><small>Задание '+(i+1)+'</small>'+title+'<div class="exercise-content">'+prompt+taskInput+translation+'</div><div class="feedback" role="status" id="note'+i+'"></div></section>';
   }).join('');
   const conjugationRows=lesson.conjugation||lesson.sections?.find(s=>s.conjugation)?.conjugation||[];
   const translated=conjugationRows.some(row=>row[2]);
   const conjugation='<table class="reference-table"><tr><th>Местоимение</th>'+(translated?'<th>Перевод</th>':'')+'<th>Форма</th></tr>'+conjugationRows.map(([p,v,ru])=>'<tr><td>'+p+'</td>'+(translated?'<td><span class="ru">'+(ru||'')+'</span></td>':'')+'<td>'+es(v)+'</td></tr>').join('')+'</table>';
-  return '<article><h2>Практика</h2><p class="practice-enter-hint">Enter — проверить ответ / перейти дальше.</p>'+rows+'<div class="dock"><button id="back" type="button" onclick="previousTask()" disabled>Назад</button><button id="next-task" type="button" onclick="nextTask()">Далее</button><span id="current">1 / '+lesson.tasks.length+'</span><button id="action" onclick="verify(active)">Проверить</button><button id="unknown" onclick="example(active)">Я не знаю</button><button id="mic" onclick="toggleSession()">Голосовой ввод</button><button id="help-toggle" aria-controls="help" aria-expanded="false" onclick="toggleHelp()">Подсказка урока</button><span id="voice"></span></div><aside id="help" class="help-panel" aria-label="Подсказка к уроку" hidden><div class="help-head"><button type="button" class="help-close" aria-label="Закрыть подсказку" onclick="toggleHelp(false)">×</button></div><h2>Словарь</h2>'+dictionary(lesson.practiceVocabulary||lesson.addressWords||lesson.vocabulary||[],!!lesson.vocabularyOrdered)+(lesson.practiceHints?'<h2>Фразы практики</h2>'+dictionary(lesson.practiceHints,true):'')+(lesson.reference?'<h2>'+lesson.reference.title+'</h2>'+lesson.reference.html:conjugationRows.length?'<h2>'+(lesson.conjugationTitle||'Спряжение')+'</h2>'+conjugation:'')+'</aside></article><p class="practice-anecdote-link"><button class="primary" onclick="switchTab(2)">Перейти к анекдоту</button></p>';
+  return '<article><h2>Практика</h2><p class="practice-enter-hint">Enter — проверить ответ / перейти дальше.</p>'+rows+'<div class="dock" id="practice-dock"><button id="back" type="button" onclick="previousTask()" disabled>Назад</button><button id="next-task" type="button" onclick="nextTask()">Далее</button><span id="current">1 / '+lesson.tasks.length+'</span><button id="practice-joke" class="primary" type="button" onclick="switchTab(2)" hidden>Перейти к анекдоту</button><button id="action" onclick="verify(active)">Проверить</button><button id="unknown" onclick="example(active)">Я не знаю</button><button id="mic" onclick="toggleSession()">Голосовой ввод</button><button id="help-toggle" aria-controls="help" aria-expanded="false" onclick="toggleHelp()">Подсказка урока</button><span id="voice"></span></div><aside id="help" class="help-panel" aria-label="Подсказка к уроку" hidden><div class="help-head"><button type="button" class="help-close" aria-label="Закрыть подсказку" onclick="toggleHelp(false)">×</button></div><h2>Словарь</h2>'+dictionary(lesson.practiceVocabulary||lesson.addressWords||lesson.vocabulary||[],!!lesson.vocabularyOrdered)+(lesson.practiceHints?'<h2>Фразы практики</h2>'+dictionary(lesson.practiceHints,true):'')+(lesson.reference?'<h2>'+lesson.reference.title+'</h2>'+lesson.reference.html:conjugationRows.length?'<h2>'+(lesson.conjugationTitle||'Спряжение')+'</h2>'+conjugation:'')+'</aside></article><p id="practice-joke-link" class="practice-anecdote-link"><button class="primary" onclick="switchTab(2)">Перейти к анекдоту</button></p>';
 }
 function showTask(i){
-  if(i<0||i>=lesson.tasks.length)return;
+  if(practiceCompleted||i<0||i>=lesson.tasks.length)return;
   detach();
   $('row'+active).hidden=true;
   active=i;
@@ -239,7 +254,8 @@ function showTask(i){
 function previousTask(){if(active>0)showTask(active-1)}
 function nextTask(){if(active+1<lesson.tasks.length)showTask(active+1)}
 function activate(i){
-  if(i!==active)return;
+  if(i!==active||practiceCompleted)return;
+  resizeAnswer($('field'+i));
   $('current').textContent=(i+1)+' / '+lesson.tasks.length;
   $('back').disabled=i===0;
   $('next-task').disabled=i===lesson.tasks.length-1;
@@ -249,7 +265,8 @@ function activate(i){
   if(session && !answers[i])listen();
 }
 function edited(i){
-  if(i!==active)return;
+  if(i!==active||practiceCompleted)return;
+  resizeAnswer($('field'+i));
   answers[i]=false;
   $('action').textContent='Проверить';
   $('action').disabled=false;
@@ -261,10 +278,10 @@ function matchesPlace(value,prefixes){
   return prefixes.some(p=>{const prefix=norm(p)+" "; if(!value.startsWith(prefix))return false; const place=value.slice(prefix.length); return /\p{L}/u.test(place)&&/^[\p{L}\p{N} -]+$/u.test(place)&&! /^(?:el|la|los|las|un|una|de|en|no|si)$/.test(place)&&! /(?:^| )(?:no|pero|vivo|vives|vivis|vive|vivimos|viven|soy|sos|somos|son)(?: |$)/.test(place);});
 }
 function verify(i){
-  if(i!==active)return;
+  if(i!==active||practiceCompleted)return;
   if(answers[i]){
     if(i+1<lesson.tasks.length){showTask(i+1);}
-    else {completePractice()}
+    else {completePractice(true)}
     return;
   }
   const t=lesson.tasks[i], value=norm($('field'+i).value);
@@ -272,10 +289,14 @@ function verify(i){
   $('note'+i).textContent=ok?'Верно':'Попробуй ещё раз'; colorAnswer(i,t,ok);
   if(ok){detach();answers[i]=true;$('action').classList.add('ready');$('action').textContent='Далее';$('action').disabled=false}savePractice();
 }
-function completePractice(){
+function completePractice(moveFocus=false){
   endSession();
-  document.querySelectorAll('.drill input').forEach(field=>field.disabled=true);
-  $('current').textContent='Завершено';
+  practiceCompleted=true;
+  practiceFields().forEach(field=>field.disabled=true);
+  $('practice-dock').classList.add('practice-done');
+  $('current').hidden=true;
+  $('practice-joke').hidden=false;
+  $('practice-joke-link').hidden=true;
   $('back').disabled=true;
   $('next-task').disabled=true;
   $('unknown').disabled=true;
@@ -284,14 +305,21 @@ function completePractice(){
   const action=$('action');
   action.textContent='Начать заново';
   action.classList.remove('ready');
-  action.onclick=restartPractice;savePractice();
+  action.onclick=restartPractice;
+  savePractice();
+  if(moveFocus)$('practice-joke').focus({preventScroll:true});
 }
 function restartPractice(){
   endSession();
   answers.length=0;
   active=0;
+  practiceCompleted=false;
+  $('practice-dock').classList.remove('practice-done');
+  $('current').hidden=false;
+  $('practice-joke').hidden=true;
+  $('practice-joke-link').hidden=false;
   document.querySelectorAll('.drill').forEach((row,i)=>row.hidden=i!==0);
-  document.querySelectorAll('.drill input').forEach(field=>{field.disabled=false;field.value='';clearAnswerColors(Number(field.id.slice(5)))});
+  practiceFields().forEach(field=>{field.disabled=false;field.value='';resizeAnswer(field);clearAnswerColors(Number(field.id.slice(5)))});
   document.querySelectorAll('.feedback').forEach(note=>note.textContent='');
   $('current').textContent='1 / '+lesson.tasks.length;
   $('back').disabled=true;
@@ -354,6 +382,7 @@ function setupPracticeHeight(){
     let max=0;
     for(const row of rows){
       const hidden=row.hidden;row.hidden=false;
+      resizeAnswer(row.querySelector('textarea.answer-field'));
       const note=row.querySelector('.feedback'), old=note.textContent;
       note.textContent=lesson.tasks[Number(row.id.slice(3))].answer||'';
       max=Math.max(max,row.getBoundingClientRect().height);
@@ -397,3 +426,108 @@ startCourses();
 
 function clearAnswerColors(i){const f=$('field'+i);if(!f)return;f.classList.remove('colored-answer');f.parentElement.querySelector('.answer-overlay').replaceChildren();}
 function colorAnswer(i,t,ok){const f=$('field'+i);clearAnswerColors(i);const raw=f.value;if(!raw)return;const words=raw.match(/\S+|\s+/g)||[];const actual=words.filter(w=>w.trim()).map(norm);const candidates=[t.answer,...(t.accepted||[])].filter(Boolean).map(x=>norm(x).split(' '));function align(a,b){const m=a.length,n=b.length,D=Array.from({length:m+1},()=>Array(n+1).fill(0));for(let x=0;x<=m;x++)D[x][0]=x;for(let y=0;y<=n;y++)D[0][y]=y;for(let x=1;x<=m;x++)for(let y=1;y<=n;y++)D[x][y]=Math.min(D[x-1][y]+1,D[x][y-1]+1,D[x-1][y-1]+(a[x-1]===b[y-1]?0:1));let x=m,y=n,marks=Array(m).fill(false);while(x||y){if(x&&y&&D[x][y]===D[x-1][y-1]+(a[x-1]===b[y-1]?0:1)){marks[x-1]=a[x-1]===b[y-1];x--;y--;}else if(x&&D[x][y]===D[x-1][y]+1)x--;else y--;}return {cost:D[m][n],marks};}const best=candidates.map(b=>align(actual,b)).sort((a,b)=>a.cost-b.cost)[0];const out=f.parentElement.querySelector('.answer-overlay');let k=0;for(const w of words){const span=document.createElement('span');span.textContent=w;span.className=(!w.trim()||ok||(!t.free&&!t.prefix&&!t.placePrefixes&&!t.numeric&&best?.marks[k]))?'answer-good':'answer-bad';if(w.trim())k++;out.append(span);}f.classList.add('colored-answer');syncAnswerScroll(i);}
+
+// The lesson supplies the paradigms; only forms actually present in the
+// visible Spanish text of each section are offered to the learner.
+function wireVerbForms(){
+  if(!lesson?.verbForms?.length)return;
+  const root=$('content'), headings=[];
+  const heading=(section,query,headingSelector=':scope > h2')=>{
+    const title=section?.querySelector(headingSelector);
+    if(title)headings.push([title,[...section.querySelectorAll(query)].filter(b=>!b.closest('.translation[hidden]'))]);
+  };
+  if(tab===0){
+    for(const article of root.querySelectorAll(':scope > article'))heading(article,'button.es');
+  }else if(tab===1){
+    for(const row of root.querySelectorAll('.drill'))heading(row,'.task-prompt button.es,.task-dialogue button.es',':scope > small');
+    const help=$('help');
+    const title=[...help.querySelectorAll(':scope > h2')].find(h=>h.textContent===lesson.reference?.title);
+    if(title)headings.push([title,[...help.querySelectorAll('button.es')]]);
+  }else if(tab===2){
+    heading(root.querySelector(':scope > article'),'.joke-lines button.es');
+  }
+
+  const collator=new Intl.Collator('es-AR');
+  const people=['yo','vos','él / ella / usted','nosotros / nosotras','ellos / ellas / ustedes'];
+  const personLabels=['1-е лицо, ед. ч.','2-е лицо, ед. ч.','3-е лицо, ед. ч.','1-е лицо, мн. ч.','3-е лицо, мн. ч.'];
+  const known=new Map();
+  for(const [lemma,meaning,forms] of lesson.verbForms){
+    forms.forEach((form,i)=>known.set(form,{lemma,meaning,forms,i}));
+  }
+  for(const [index,[title,buttons]] of headings.entries()){
+    const present=new Map();
+    for(const button of buttons){
+      const spoken=button.dataset.say||button.textContent;
+      for(const word of spoken.match(/\p{L}+/gu)||[]){
+        const key=word.toLocaleLowerCase('es-AR');
+        if(known.has(key)&&!present.has(key))present.set(key,word);
+      }
+    }
+    if(!present.size)continue;
+
+    const panel=document.createElement('div');
+    panel.className='verb-forms-panel';
+    panel.id='verb-forms-'+index;
+    panel.hidden=true;
+
+    const opener=document.createElement('button');
+    opener.type='button';
+    opener.className='verb-forms-toggle';
+    opener.textContent='Формы глаголов';
+    opener.setAttribute('aria-expanded','false');
+    opener.setAttribute('aria-controls',panel.id);
+    opener.onclick=()=>{
+      panel.hidden=!panel.hidden;
+      opener.setAttribute('aria-expanded',String(!panel.hidden));
+    };
+
+    const navigation=document.createElement('div');
+    navigation.className='verb-forms-list';
+    navigation.setAttribute('role','group');
+    navigation.setAttribute('aria-label','Формы из текста');
+    const details=document.createElement('div');
+    details.className='verb-forms-details';
+    details.setAttribute('aria-live','polite');
+    details.textContent='Выбери форму из списка.';
+    panel.append(navigation,details);
+    const header=document.createElement('div');
+    header.className='verb-forms-heading';
+    title.before(header);
+    header.append(title,opener);
+    header.after(panel);
+
+    for(const [key,original] of [...present].sort(([a],[b])=>collator.compare(a,b))){
+      const button=document.createElement('button');
+      button.type='button';
+      button.lang='es-AR';
+      button.textContent=original;
+      button.setAttribute('aria-pressed','false');
+      button.onclick=()=>{
+        for(const entry of navigation.children)entry.setAttribute('aria-pressed',String(entry===button));
+        const {lemma,meaning,forms,i}=known.get(key);
+        const summary=document.createElement('h3');
+        const infinitive=document.createElement('span');
+        infinitive.lang='es-AR';
+        infinitive.textContent=lemma;
+        summary.append(infinitive,' · '+meaning);
+        const description=document.createElement('p');
+        description.textContent='Настоящее время · '+personLabels[i];
+        const paradigm=document.createElement('dl');
+        paradigm.className='verb-forms-paradigm';
+        forms.forEach((form,row)=>{
+          const pair=document.createElement('div');
+          const label=document.createElement('dt');
+          const value=document.createElement('dd');
+          label.lang=value.lang='es-AR';
+          label.textContent=people[row];
+          value.textContent=form;
+          if(row===i)pair.className='verb-form-current';
+          pair.append(label,value);
+          paradigm.append(pair);
+        });
+        details.replaceChildren(summary,description,paradigm);
+      };
+      navigation.append(button);
+    }
+  }
+}
