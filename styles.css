@@ -340,13 +340,19 @@ header #voice-choice{grid-area:voice;width:auto}
 #content article .article-forms th[scope=row]{font-weight:normal;text-align:left}
 
 /* Rule references in the lesson and practice. */
-.study-point{scroll-margin-block-start:4rem;margin-block:1rem;padding-block-start:.15rem}
+.study-point{position:relative;scroll-margin-block-start:4rem;margin-block:1rem;padding-block-start:.15rem}
+.study-point>.study-mark{position:absolute;inset-block-start:.17rem;inset-inline-end:0;margin:0}
+.study-point>:is(.study-heading,.study-lead){padding-inline-end:6.4rem;margin-block-start:0}
+.study-point>.study-heading{font-size:inherit;line-height:inherit;margin-block-end:.3rem}
+.study-point>.study-example{margin-block:.35rem}
+.study-point .es{font-size:inherit;white-space:normal}
+.study-point>.study-mark>span{color:#727970}
 .study-point:focus{outline:1px solid #7e8e85;outline-offset:4px;border-radius:4px}
 .study-mark{display:flex;justify-content:flex-end;align-items:baseline;gap:.5rem;margin-block-end:.22rem;font-size:.8rem}
 .study-mark>span,.study-mark>a{color:#667169;font-size:inherit;white-space:nowrap}
 .study-mark>a{text-decoration:underline;text-underline-offset:.2em;display:inline-block;padding:.2rem 0}
 .study-task-mark{justify-content:space-between}
-.rule-return-bar{position:sticky;top:0;z-index:4;display:flex;justify-content:flex-end;padding:.38rem 0;background:#f7faf8}
+.rule-return-bar{display:flex;justify-content:flex-start;margin-block-start:.8rem}
 
 @media(max-width:620px){
   #content .reference-table.a202-dictionary{width:100%;table-layout:fixed}
