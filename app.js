@@ -51,7 +51,6 @@ function alignGenderTables(){
 }
 function theory(){
   const goal=lesson.objective?card('Цель урока','<p>'+lesson.objective+'</p>'+(lesson.estimatedDuration?'<p class="usage-note">Примерное время: '+lesson.estimatedDuration+'.</p>':'')):'';
-  const backToPractice=ruleReturn?'<div class="rule-return-bar"><button type="button" class="small-button" id="return-exercise" onclick="returnToRuleExercise()">К заданию №'+(ruleReturn.index+1)+'</button></div>':'';
   const seenTopics=new Set();
   const annotate=(html,notes=[])=>{
     const entries=[];
@@ -102,7 +101,7 @@ function theory(){
   const vocab=words.length?card('Словарь',annotate(dictionary(words,!!lesson.vocabularyOrdered,lesson.etymology||{},lesson.history?.vocabulary||{},lesson.dictionaryClass)+(lesson.afterVocabulary||''),refs.vocabulary)):'';
   const pronouns=lesson.pronounNote?card('Когда нужны местоимения',lesson.pronounNote,'lesson-4-pronouns'):'';
   const opening=lesson.openingTable;
-  return backToPractice+goal+(opening?card(opening.title,opening.html):'')+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
+  return goal+(opening?card(opening.title,opening.html):'')+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
 }
 addEventListener("resize",alignGenderTables);
 function openLessonSection(event,number,id){event.preventDefault();go(number);requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}))}
@@ -125,7 +124,10 @@ function openPracticeRule(event,index){
   tab=0;
   render();
   const target=$('rule-'+code);
-  if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'});}
+  if(target){
+    target.insertAdjacentHTML('beforeend','<div class="rule-return-bar"><button type="button" class="primary" id="return-exercise" onclick="returnToRuleExercise()">Вернуться к заданию</button></div>');
+    target.focus({preventScroll:true});target.scrollIntoView({block:'start'});
+  }
 }
 function returnToRuleExercise(){
   if(!ruleReturn||tab!==0)return;
