@@ -50,7 +50,8 @@ function alignGenderTables(){
   for(const [i,width] of widths.entries())group.style.setProperty('--gender-'+i,width+'px');
 }
 function theory(){
-  const goal=lesson.objective?card('Цель урока','<p>'+lesson.objective+'</p>'):'';
+  const goal=lesson.objective?card('Цель урока','<p>'+lesson.objective+'</p>'+(lesson.estimatedDuration?'<p class="usage-note">Примерное время: '+lesson.estimatedDuration+'.</p>':'')):'';
+  const backToPractice=ruleReturn?'<div class="rule-return-bar"><button type="button" class="small-button" id="return-exercise" onclick="returnToRuleExercise()">К заданию №'+(ruleReturn.index+1)+'</button></div>':'';
   const seenTopics=new Set();
   const annotate=(html,notes=[])=>{
     const entries=[];
@@ -101,7 +102,7 @@ function theory(){
   const vocab=words.length?card('Словарь',annotate(dictionary(words,!!lesson.vocabularyOrdered,lesson.etymology||{},lesson.history?.vocabulary||{},lesson.dictionaryClass)+(lesson.afterVocabulary||''),refs.vocabulary)):'';
   const pronouns=lesson.pronounNote?card('Когда нужны местоимения',lesson.pronounNote,'lesson-4-pronouns'):'';
   const opening=lesson.openingTable;
-  return goal+(opening?card(opening.title,opening.html):'')+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
+  return backToPractice+goal+(opening?card(opening.title,opening.html):'')+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
 }
 addEventListener("resize",alignGenderTables);
 function openLessonSection(event,number,id){event.preventDefault();go(number);requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}))}
@@ -112,7 +113,36 @@ function joke(){
 }
 function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
 function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
-function switchTab(i){savePractice();tab=i;render();scrollTo(0,0)}function go(i){savePractice();practiceKey=null;unit=i;tab=0;step=0;count=1;revealed=[];render();scrollTo(0,0)}function render(){endSession();lesson=isAbout()?window.RIO_ABOUT:(currentCourse().lessons[unit]||null);
+let ruleReturn=null;
+function openPracticeRule(event,index){
+  event.preventDefault();
+  const code=lesson?.tasks?.[index]?.rule;
+  if(tab!==1||index!==active||!code)return;
+  savePractice();
+  const field=$('field'+index);
+  const viewportOffset=$('row'+index).getBoundingClientRect().top;
+  ruleReturn={index,start:field.selectionStart,end:field.selectionEnd,viewportOffset};
+  tab=0;
+  render();
+  const target=$('rule-'+code);
+  if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'});}
+}
+function returnToRuleExercise(){
+  if(!ruleReturn||tab!==0)return;
+  const {index,start,end,viewportOffset}=ruleReturn;
+  ruleReturn=null;
+  tab=1;
+  render();
+  const row=$('row'+index),field=$('field'+index);
+  if(!row||row.hidden||!field)return;
+  const top=Math.max(0,scrollY+row.getBoundingClientRect().top-Math.max(16,viewportOffset));
+  scrollTo(0,top);
+  if(!field.disabled){
+    field.focus({preventScroll:true});
+    if(start!==null&&end!==null)field.setSelectionRange(start,end);
+  }
+}
+function switchTab(i){savePractice();ruleReturn=null;tab=i;render();scrollTo(0,0)}function go(i){savePractice();ruleReturn=null;practiceKey=null;unit=i;tab=0;step=0;count=1;revealed=[];render();scrollTo(0,0)}function render(){endSession();lesson=isAbout()?window.RIO_ABOUT:(currentCourse().lessons[unit]||null);
 const ready=!!lesson;
 updateMenu();
 const heading=$('heading'), title=currentCourse().titles[unit];
@@ -238,7 +268,9 @@ function practice(){
     const prompt=fill?'<div class="fill-prompt">'+es(t.before)+' '+input+' '+es(t.after)+'</div>':dialogue||(t.prompt?'<p class="task-prompt">'+(t.promptLang==='es'||(!t.promptLang&&/^[¿¡]/.test(t.prompt))?es(t.prompt):t.prompt)+'</p>':'')+'<p class="task-hint"><b>Задание:</b> '+t.instruction+'</p>';
     const taskInput=fill?'':input;
     const translation=fill?'<span class="pair-translation">'+t.translation+'</span>':'';
-    return '<section class="drill'+(long?' drill-long':'')+'" id="row'+i+'" '+(i?'hidden':'')+'><small>Задание '+(i+1)+'</small>'+title+'<div class="exercise-content">'+prompt+taskInput+translation+'</div><div class="feedback" role="status" id="note'+i+'"></div></section>';
+    const number='<small>Задание '+(i+1)+'</small>';
+    const label=t.rule?'<div class="study-mark study-task-mark">'+number+'<a href="#rule-'+t.rule+'" onclick="openPracticeRule(event,'+i+')">'+t.rule+'</a></div>':number;
+    return '<section class="drill'+(long?' drill-long':'')+'" id="row'+i+'" '+(i?'hidden':'')+'>'+label+title+'<div class="exercise-content">'+prompt+taskInput+translation+'</div><div class="feedback" role="status" id="note'+i+'"></div></section>';
   }).join('');
   const conjugationRows=lesson.conjugation||lesson.sections?.find(s=>s.conjugation)?.conjugation||[];
   const translated=conjugationRows.some(row=>row[2]);

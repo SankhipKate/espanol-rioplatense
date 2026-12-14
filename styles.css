@@ -338,3 +338,23 @@ header #voice-choice{grid-area:voice;width:auto}
 #content article [data-gender-order="examples-f"] tr > :is(th,td):nth-child(2){background-color:#fdf9fb}
 #content article .article-forms :is(th,td):nth-child(n+2){text-align:center}
 #content article .article-forms th[scope=row]{font-weight:normal;text-align:left}
+
+/* Rule references in the lesson and practice. */
+.study-point{scroll-margin-block-start:4rem;margin-block:1rem;padding-block-start:.15rem}
+.study-point:focus{outline:1px solid #7e8e85;outline-offset:4px;border-radius:4px}
+.study-mark{display:flex;justify-content:flex-end;align-items:baseline;gap:.5rem;margin-block-end:.22rem;font-size:.8rem}
+.study-mark>span,.study-mark>a{color:#667169;font-size:inherit;white-space:nowrap}
+.study-mark>a{text-decoration:underline;text-underline-offset:.2em;display:inline-block;padding:.2rem 0}
+.study-task-mark{justify-content:space-between}
+.rule-return-bar{position:sticky;top:0;z-index:4;display:flex;justify-content:flex-end;padding:.38rem 0;background:#f7faf8}
+
+@media(max-width:620px){
+  #content .reference-table.a202-dictionary{width:100%;table-layout:fixed}
+  #content .a202-dictionary col:nth-child(1){width:35%}
+  #content .a202-dictionary col:nth-child(2){width:36%}
+  #content .a202-dictionary col:nth-child(3){width:29%}
+  #content .a202-dictionary :is(th,td){padding-inline:5px;overflow-wrap:anywhere}
+  #content .a202-dictionary .es{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+}
+
+.drill.report-host>.study-task-mark{padding-inline-end:42px}
