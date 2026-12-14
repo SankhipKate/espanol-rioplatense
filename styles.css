@@ -364,3 +364,7 @@ header #voice-choice{grid-area:voice;width:auto}
 }
 
 .drill.report-host>.study-task-mark{padding-inline-end:42px}
+
+#content .lesson-source-note{font-size:.78rem;color:#656b67;margin-block:.35rem .8rem}
+#content .lesson-source-note a{color:inherit}
+#content .practice-rule-hint{margin-block-start:-.35rem}
