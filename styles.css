@@ -371,19 +371,22 @@ header #voice-choice{grid-area:voice;width:auto}
 
 /* Keep the course selectors visible without hiding scrolled-to rules. */
 body>header{position:sticky;top:0;z-index:10}
-html{scroll-padding-block-start:var(--course-header-height,80px)}
+main>.lesson-header{margin-bottom:0}
+main>#tabs:not(:empty){position:sticky;top:var(--course-header-height,80px);z-index:8;margin-bottom:28px;background:#f4f8f5}
+main>#tabs:empty{display:none}
+html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--course-tabs-height,0px))}
 .study-point{scroll-margin-block-start:.75rem}
 #help.help-panel,#content .verb-forms-panel{
   inset-block-start:var(--course-header-height,80px);
   height:calc(100dvh - var(--course-header-height,80px));
-  max-height:calc(100dvh - var(--course-header-height,80px))
+  max-height:calc(100dvh - var(--course-header-height,80px));z-index:9
 }
 
 /* A2-02 pilot: contextual, non-modal practice help. */
 .practice-pilot .dock{display:flex;flex-wrap:wrap;overflow:visible}
 .practice-pilot .dock button{max-width:100%;white-space:normal}
 #task-help-toggle[aria-expanded="true"]{background:#e2f3e8;border-color:#197545;color:#116641}
-#task-help{position:fixed;inset:var(--course-header-height,80px) 0 0 auto;box-sizing:border-box;width:min(30rem,100vw);padding:1.35rem 1.6rem;background:#fff;border:1px solid #dce5de;border-radius:16px 0 0 16px;overflow:auto;overflow-wrap:anywhere;overscroll-behavior:contain;box-shadow:0 0 22px #13271926;z-index:6}
+#task-help{position:fixed;inset:var(--course-header-height,80px) 0 0 auto;box-sizing:border-box;width:min(30rem,100vw);padding:1.35rem 1.6rem;background:#fff;border:1px solid #dce5de;border-radius:16px 0 0 16px;overflow:auto;overflow-wrap:anywhere;overscroll-behavior:contain;box-shadow:0 0 22px #13271926;z-index:9}
 @media(min-width:700px){#task-help{width:min(30rem,43vw)}}
 .task-help-head{position:sticky;top:-1.35rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin:-1.35rem -1.6rem .55rem;padding:.95rem 1.6rem .55rem;background:#fff;z-index:2}
 .task-help-head h3,.task-help-rule h4{margin:0}

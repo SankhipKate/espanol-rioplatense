@@ -124,7 +124,16 @@ function joke(){
 function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
 function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
 const courseHeader=document.querySelector('body>header');
-new ResizeObserver(()=>document.documentElement.style.setProperty('--course-header-height',courseHeader.offsetHeight+'px')).observe(courseHeader);
+const courseTabs=$('tabs');
+const measureCourseBar=()=>{
+  const style=document.documentElement.style;
+  style.setProperty('--course-header-height',courseHeader.offsetHeight+'px');
+  style.setProperty('--course-tabs-height',courseTabs.offsetHeight+'px');
+};
+measureCourseBar();
+const courseBarObserver=new ResizeObserver(measureCourseBar);
+courseBarObserver.observe(courseHeader);
+courseBarObserver.observe(courseTabs);
 let ruleReturn=null;
 function openPracticeRule(event,index){
   event.preventDefault();
