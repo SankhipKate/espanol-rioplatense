@@ -4,7 +4,8 @@ window.RIO_LESSONS[6] = {
   "subtitle": "Люди и предметы",
   "tabs": [
     "Урок",
-    "Практика"
+    "Практика",
+    "Анекдот"
   ],
   "pcicUrl": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm#1",
   "pcicLabel": "El sustantivo: género y número — Plan Curricular del Instituto Cervantes, A1",
@@ -287,6 +288,57 @@ window.RIO_LESSONS[6] = {
     [
       "кто",
       "quién"
+    ]
+  ],
+  "joke": {
+    "lines": [
+      [
+        "Летят два воздушных шарика над пустыней. Один говорит другому:",
+        "Dos globos van por el desierto y uno dice al otro:"
+      ],
+      [
+        "Эй, осторожно, кактус!",
+        "¡Che, guarda con el cactus!"
+      ],
+      [
+        "Какой кактус-с-с-с?..",
+        "¿Qué cactusssss…?"
+      ]
+    ],
+    "source": "https://www.labiaba.com.ar/MALOS.HTM"
+  },
+  "jokeDictionary": [
+    [
+      "два",
+      "dos"
+    ],
+    [
+      "воздушные шарики",
+      "globos"
+    ],
+    [
+      "летят (здесь)",
+      "van"
+    ],
+    [
+      "над пустыней",
+      "por el desierto"
+    ],
+    [
+      "один говорит другому",
+      "uno dice al otro"
+    ],
+    [
+      "эй",
+      "che"
+    ],
+    [
+      "осторожно",
+      "guarda con"
+    ],
+    [
+      "кактус",
+      "cactus"
     ]
   ]
 };

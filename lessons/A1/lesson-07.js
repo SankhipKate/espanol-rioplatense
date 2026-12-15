@@ -4,7 +4,8 @@ window.RIO_LESSONS[7] = {
   "subtitle": "Предметы и вещи",
   "tabs": [
     "Урок",
-    "Практика"
+    "Практика",
+    "Анекдот"
   ],
   "pcicUrl": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm#p3",
   "pcicLabel": "El artículo — Plan Curricular del Instituto Cervantes, A1",
@@ -481,6 +482,41 @@ window.RIO_LESSONS[7] = {
     [
       "дорогой",
       "caro"
+    ]
+  ],
+  "joke": {
+    "lines": [
+      [
+        "Что одна стена говорит другой?",
+        "¿Qué dice una pared a la otra?"
+      ],
+      [
+        "Увидимся на углу.",
+        "Nos vemos en la esquina."
+      ]
+    ],
+    "source": "https://www.diarco.com.ar/blog/consejos/dia-del-nino-ideas-para-festejar/"
+  },
+  "jokeDictionary": [
+    [
+      "говорит",
+      "dice"
+    ],
+    [
+      "стена",
+      "pared"
+    ],
+    [
+      "другой стене",
+      "a la otra"
+    ],
+    [
+      "увидимся",
+      "nos vemos"
+    ],
+    [
+      "на углу",
+      "en la esquina"
     ]
   ]
 };
