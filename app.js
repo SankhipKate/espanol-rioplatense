@@ -123,6 +123,10 @@ function joke(){
 }
 function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
 function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
+const courseDev=new URLSearchParams(location.search).get('dev')==='1';
+document.documentElement.classList.toggle('course-dev',courseDev);
+const courseHeader=document.querySelector('body>header');
+new ResizeObserver(()=>document.documentElement.style.setProperty('--course-header-height',courseHeader.offsetHeight+'px')).observe(courseHeader);
 let ruleReturn=null;
 function openPracticeRule(event,index){
   event.preventDefault();
@@ -269,6 +273,7 @@ function dictionary(words,keepOrder=false,etymology=null,history={},tableClass='
   return '<table class="reference-table'+(mainDictionary?' dictionary-etymology':'')+(tableClass?' '+tableClass:'')+'">'+(mainDictionary?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Как запомнить</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+historyBook(history[row[1]])+'</td>'+(mainDictionary?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
 }
 function practice(){
+  const pilot=!!lesson.taskHelp;
   active=0; answers.length=0; practiceCompleted=false;
   let previousTitle='';
   const rows=lesson.tasks.map((t,i)=>{
@@ -282,14 +287,56 @@ function practice(){
     const taskInput=fill?'':input;
     const translation=fill?'<span class="pair-translation">'+t.translation+'</span>':'';
     const number='<small>Задание '+(i+1)+'</small>';
-    const label=t.rule?'<div class="study-mark study-task-mark">'+number+'<a href="#rule-'+t.rule+'" onclick="openPracticeRule(event,'+i+')">'+t.rule+'</a></div>':number;
+    const label=pilot?(t.rule&&courseDev?'<div class="study-mark study-task-mark">'+number+'<span>'+t.rule+'</span></div>':number):t.rule?'<div class="study-mark study-task-mark">'+number+'<a href="#rule-'+t.rule+'" onclick="openPracticeRule(event,'+i+')">'+t.rule+'</a></div>':number;
     return '<section class="drill'+(long?' drill-long':'')+'" id="row'+i+'" '+(i?'hidden':'')+'>'+label+title+'<div class="exercise-content">'+prompt+taskInput+translation+'</div><div class="feedback" role="status" id="note'+i+'"></div></section>';
   }).join('');
   const conjugationRows=lesson.conjugation||lesson.sections?.find(s=>s.conjugation)?.conjugation||[];
   const translated=conjugationRows.some(row=>row[2]);
   const conjugation='<table class="reference-table"><tr><th>Местоимение</th>'+(translated?'<th>Перевод</th>':'')+'<th>Форма</th></tr>'+conjugationRows.map(([p,v,ru])=>'<tr><td>'+p+'</td>'+(translated?'<td><span class="ru">'+(ru||'')+'</span></td>':'')+'<td>'+es(v)+'</td></tr>').join('')+'</table>';
-  return '<article><h2>Практика</h2><p class="practice-enter-hint">Enter — проверить ответ / перейти дальше.</p>'+(lesson.tasks.some(t=>t.rule)?'<p class="practice-enter-hint practice-rule-hint">Нажми на номер справа, чтобы открыть правило.</p>':'')+rows+'<div class="dock" id="practice-dock"><button id="back" type="button" onclick="previousTask()" disabled>Назад</button><button id="next-task" type="button" onclick="nextTask()">Далее</button><span id="current">1 / '+lesson.tasks.length+'</span><button id="practice-joke" class="primary" type="button" onclick="switchTab(2)" hidden>Перейти к анекдоту</button><button id="action" onclick="verify(active)">Проверить</button><button id="unknown" onclick="example(active)">Я не знаю</button><button id="mic" onclick="toggleSession()">Голосовой ввод</button><button id="help-toggle" aria-controls="help" aria-expanded="false" onclick="toggleHelp()">Подсказка урока</button><span id="voice"></span></div><aside id="help" class="help-panel" aria-label="Подсказка к уроку" hidden><div class="help-head"><button type="button" class="help-close" aria-label="Закрыть подсказку" onclick="toggleHelp(false)">×</button></div><h2>Словарь</h2>'+dictionary(lesson.practiceVocabulary||lesson.addressWords||lesson.vocabulary||[],!!lesson.vocabularyOrdered)+(lesson.practiceHints?'<h2>Фразы практики</h2>'+dictionary(lesson.practiceHints,true):'')+(lesson.reference?'<h2>'+lesson.reference.title+'</h2>'+lesson.reference.html:conjugationRows.length?'<h2>'+(lesson.conjugationTitle||'Спряжение')+'</h2>'+conjugation:'')+'</aside></article><p id="practice-joke-link" class="practice-anecdote-link"'+(lesson.joke?'':' hidden')+'><button class="primary" onclick="switchTab(2)">Перейти к анекдоту</button></p>';
+  const helpButton='<button type="button" id="task-help-toggle" aria-controls="task-help" aria-expanded="false" onclick="toggleTaskHelp()">Подсказка</button>';
+  const helpPanel='<aside id="task-help" aria-labelledby="task-help-title" hidden><div class="task-help-head"><h3 id="task-help-title">Подсказка</h3><button type="button" id="task-help-close" aria-label="Закрыть подсказку" onclick="toggleTaskHelp(false,true)">×</button></div><div id="task-help-body"></div></aside>';
+  return (pilot?'<div class="practice-pilot">':'')+'<article><h2>Практика</h2><p class="practice-enter-hint">Enter — проверить ответ / перейти дальше.</p>'+(!pilot&&lesson.tasks.some(t=>t.rule)?'<p class="practice-enter-hint practice-rule-hint">Нажми на номер справа, чтобы открыть правило.</p>':'')+rows+'<div class="dock" id="practice-dock"><button id="back" type="button" onclick="previousTask()" disabled>Назад</button><button id="next-task" type="button" onclick="nextTask()">Далее</button><span id="current">1 / '+lesson.tasks.length+'</span><button id="practice-joke" class="primary" type="button" onclick="switchTab(2)" hidden>Перейти к анекдоту</button><button id="action" onclick="verify(active)">Проверить</button>'+(pilot?helpButton:'<button id="unknown" onclick="example(active)">Я не знаю</button>')+'<button id="mic" onclick="toggleSession()">Голосовой ввод</button>'+(pilot?'':'<button id="help-toggle" aria-controls="help" aria-expanded="false" onclick="toggleHelp()">Подсказка урока</button>')+'<span id="voice"></span></div>'+(pilot?'':'<aside id="help" class="help-panel" aria-label="Подсказка к уроку" hidden><div class="help-head"><button type="button" class="help-close" aria-label="Закрыть подсказку" onclick="toggleHelp(false)">×</button></div><h2>Словарь</h2>'+dictionary(lesson.practiceVocabulary||lesson.addressWords||lesson.vocabulary||[],!!lesson.vocabularyOrdered)+(lesson.practiceHints?'<h2>Фразы практики</h2>'+dictionary(lesson.practiceHints,true):'')+(lesson.reference?'<h2>'+lesson.reference.title+'</h2>'+lesson.reference.html:conjugationRows.length?'<h2>'+(lesson.conjugationTitle||'Спряжение')+'</h2>'+conjugation:'')+'</aside>')+'</article>'+(pilot?helpPanel+'</div>':'')+'<p id="practice-joke-link" class="practice-anecdote-link"'+(lesson.joke?'':' hidden')+'><button class="primary" onclick="switchTab(2)">Перейти к анекдоту</button></p>';
 }
+function renderTaskHelp(){
+  const panel=$('task-help'),task=lesson.tasks[active],body=$('task-help-body');
+  if(!panel||panel.hidden||!task)return;
+  const source=document.createElement('template');
+  source.innerHTML=(lesson.sections||[]).map(section=>section.html||'').join('');
+  const rule=source.content.getElementById('rule-'+task.rule);
+  rule?.querySelector('.study-mark')?.remove();
+  if(rule&&lesson.taskHelp[task.rule]?.coreOnly)
+    [...rule.children].slice(3).forEach(node=>node.remove());
+  const words=lesson.taskHelp[task.rule]?.words||[];
+  body.innerHTML=(rule?'<section><h4>Правило</h4><div class="task-help-rule">'+rule.innerHTML+'</div></section>':'')
+    +(words.length?'<section><h4>Слова</h4>'+dictionary(words)+'</section>':'')
+    +'<div class="task-help-answer"><button type="button" id="task-help-answer-toggle" aria-controls="task-help-answer-text" aria-expanded="false" onclick="toggleTaskHelpAnswer()">Показать ответ</button><p id="task-help-answer-text" hidden></p></div>';
+  panel.scrollTop=0;
+}
+function toggleTaskHelp(force,returnFocus=false){
+  const panel=$('task-help'),button=$('task-help-toggle');
+  if(!panel||!button)return;
+  const open=typeof force==='boolean'?force:panel.hidden;
+  panel.hidden=!open;
+  button.setAttribute('aria-expanded',String(open));
+  panel.parentElement.classList.toggle('has-task-help',open);
+  if(open){renderTaskHelp();$('task-help-close').focus({preventScroll:true});}
+  else if(returnFocus)button.focus({preventScroll:true});
+}
+function toggleTaskHelpAnswer(){
+  const output=$('task-help-answer-text'),button=$('task-help-answer-toggle');
+  if(!output||!button)return;
+  const show=output.hidden;
+  output.hidden=!show;
+  output.innerHTML=show?es(lesson.tasks[active].answer):'';
+  button.textContent=show?'Скрыть ответ':'Показать ответ';
+  button.setAttribute('aria-expanded',String(show));
+}
+document.addEventListener('keydown',e=>{
+  const panel=$('task-help');
+  if(e.key==='Escape'&&panel&&!panel.hidden&&!document.querySelector('dialog[open]')){
+    e.preventDefault();toggleTaskHelp(false,true);
+  }
+});
 function showTask(i){
   if(practiceCompleted||i<0||i>=lesson.tasks.length)return;
   detach();
@@ -297,6 +344,7 @@ function showTask(i){
   active=i;
   $('row'+active).hidden=false;
   activate(active);
+  if($('task-help'))renderTaskHelp();
   $('field'+active).focus();savePractice();
 }
 function previousTask(){if(active>0)showTask(active-1)}
@@ -347,7 +395,8 @@ function completePractice(moveFocus=false){
   $('practice-joke-link').hidden=true;
   $('back').disabled=true;
   $('next-task').disabled=true;
-  $('unknown').disabled=true;
+  if($('unknown'))$('unknown').disabled=true;
+  if($('task-help-toggle')){toggleTaskHelp(false);$('task-help-toggle').hidden=true;}
   $('mic').disabled=true;
   $('note'+active).textContent='Практика завершена.';
   const action=$('action');
@@ -372,7 +421,8 @@ function restartPractice(){
   $('current').textContent='1 / '+lesson.tasks.length;
   $('back').disabled=true;
   $('next-task').disabled=false;
-  $('unknown').disabled=false;
+  if($('unknown'))$('unknown').disabled=false;
+  if($('task-help-toggle'))$('task-help-toggle').hidden=false;
   $('mic').disabled=false;
   $('voice').textContent='';
   const action=$('action');
