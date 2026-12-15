@@ -123,8 +123,6 @@ function joke(){
 }
 function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
 function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
-const courseDev=new URLSearchParams(location.search).get('dev')==='1';
-document.documentElement.classList.toggle('course-dev',courseDev);
 const courseHeader=document.querySelector('body>header');
 new ResizeObserver(()=>document.documentElement.style.setProperty('--course-header-height',courseHeader.offsetHeight+'px')).observe(courseHeader);
 let ruleReturn=null;
@@ -287,7 +285,7 @@ function practice(){
     const taskInput=fill?'':input;
     const translation=fill?'<span class="pair-translation">'+t.translation+'</span>':'';
     const number='<small>Задание '+(i+1)+'</small>';
-    const label=pilot?(t.rule&&courseDev?'<div class="study-mark study-task-mark">'+number+'<span>'+t.rule+'</span></div>':number):t.rule?'<div class="study-mark study-task-mark">'+number+'<a href="#rule-'+t.rule+'" onclick="openPracticeRule(event,'+i+')">'+t.rule+'</a></div>':number;
+    const label=pilot?(t.rule?'<div class="study-mark study-task-mark">'+number+'<span>'+t.rule+'</span></div>':number):t.rule?'<div class="study-mark study-task-mark">'+number+'<a href="#rule-'+t.rule+'" onclick="openPracticeRule(event,'+i+')">'+t.rule+'</a></div>':number;
     return '<section class="drill'+(long?' drill-long':'')+'" id="row'+i+'" '+(i?'hidden':'')+'>'+label+title+'<div class="exercise-content">'+prompt+taskInput+translation+'</div><div class="feedback" role="status" id="note'+i+'"></div></section>';
   }).join('');
   const conjugationRows=lesson.conjugation||lesson.sections?.find(s=>s.conjugation)?.conjugation||[];
@@ -303,11 +301,13 @@ function renderTaskHelp(){
   const source=document.createElement('template');
   source.innerHTML=(lesson.sections||[]).map(section=>section.html||'').join('');
   const rule=source.content.getElementById('rule-'+task.rule);
-  rule?.querySelector('.study-mark')?.remove();
-  if(rule&&lesson.taskHelp[task.rule]?.coreOnly)
-    [...rule.children].slice(3).forEach(node=>node.remove());
+  const intro=source.content.getElementById('a202-question-intro');
+  const title=rule?.querySelector('.study-heading');
+  const example=rule?.querySelector('[data-task-example]');
   const words=lesson.taskHelp[task.rule]?.words||[];
-  body.innerHTML=(rule?'<section><h4>Правило</h4><div class="task-help-rule">'+rule.innerHTML+'</div></section>':'')
+  body.innerHTML=(intro||example?'<section class="task-help-rule">'+
+    (intro?'<h4>'+lesson.sections[0].title+'</h4>'+intro.outerHTML:'')+
+    (title?'<h4>'+title.innerHTML+'</h4>':'')+(example?.outerHTML||'')+'</section>':'')
     +(words.length?'<section><h4>Слова</h4>'+dictionary(words)+'</section>':'')
     +'<div class="task-help-answer"><button type="button" id="task-help-answer-toggle" aria-controls="task-help-answer-text" aria-expanded="false" onclick="toggleTaskHelpAnswer()">Показать ответ</button><p id="task-help-answer-text" hidden></p></div>';
   panel.scrollTop=0;
@@ -318,7 +318,6 @@ function toggleTaskHelp(force,returnFocus=false){
   const open=typeof force==='boolean'?force:panel.hidden;
   panel.hidden=!open;
   button.setAttribute('aria-expanded',String(open));
-  panel.parentElement.classList.toggle('has-task-help',open);
   if(open){renderTaskHelp();$('task-help-close').focus({preventScroll:true});}
   else if(returnFocus)button.focus({preventScroll:true});
 }

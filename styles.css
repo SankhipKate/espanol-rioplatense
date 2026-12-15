@@ -380,24 +380,18 @@ html{scroll-padding-block-start:var(--course-header-height,80px)}
 }
 
 /* A2-02 pilot: contextual, non-modal practice help. */
-html:not(.course-dev) .study-point[id^="rule-A2-02-"]>.study-mark{display:none}
-html:not(.course-dev) .study-point[id^="rule-A2-02-"]>:is(.study-heading,.study-lead){padding-inline-end:0}
-.practice-pilot{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem;align-items:start}
-.practice-pilot>article{min-width:0}
 .practice-pilot .dock{display:flex;flex-wrap:wrap;overflow:visible}
 .practice-pilot .dock button{max-width:100%;white-space:normal}
 #task-help-toggle[aria-expanded="true"]{background:#e2f3e8;border-color:#197545;color:#116641}
-#task-help{min-width:0;padding:1rem;background:#fff;border:1px solid #dce5de;border-radius:12px;overflow-wrap:anywhere}
-.task-help-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-bottom:.6rem}
+#task-help{position:fixed;inset:var(--course-header-height,80px) 0 0 auto;box-sizing:border-box;width:min(30rem,100vw);padding:1.35rem 1.6rem;background:#fff;border:1px solid #dce5de;border-radius:16px 0 0 16px;overflow:auto;overflow-wrap:anywhere;overscroll-behavior:contain;box-shadow:0 0 22px #13271926;z-index:6}
+@media(min-width:700px){#task-help{width:min(30rem,43vw)}}
+.task-help-head{position:sticky;top:-1.35rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin:-1.35rem -1.6rem .55rem;padding:.95rem 1.6rem .55rem;background:#fff;z-index:2}
 .task-help-head h3,.task-help-rule h4{margin:0}
 #task-help-close{border:0;background:transparent;font-size:1.5rem;line-height:1;padding:.3rem .5rem}
 #task-help-body section{padding:.65rem 0;border-top:1px solid #e5e9e5}
-#task-help-body section>h4{margin:0 0 .45rem;color:#536357}
-.task-help-rule p{margin:.35rem 0}
+#task-help-body section>h4{margin:0 0 .45rem;color:#243029}
+#task-help .study-example{margin-block:.5rem}
+#task-help #a202-question-intro{margin-bottom:1.15rem}
 #task-help .study-example .es,#task-help-answer-text .es{white-space:normal;text-align:left}
 .task-help-answer{border-top:1px solid #e5e9e5;padding-top:.75rem}
 #task-help-answer-text{margin:.5rem 0 0}
-@media(min-width:980px){
-  .practice-pilot.has-task-help{grid-template-columns:minmax(0,1fr) minmax(17rem,29%)}
-  #task-help{position:sticky;top:calc(var(--course-header-height,80px) + .75rem);max-height:calc(100dvh - var(--course-header-height,80px) - 1.5rem);overflow:auto}
-}
