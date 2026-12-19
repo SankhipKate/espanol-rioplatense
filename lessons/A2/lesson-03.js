@@ -46,16 +46,28 @@ window.RIO_COURSES.A2.lessons[3] = {
   "sections": [
     {
       "title": "Местоимения после предлогов",
-      "html": "<p>В диалоге уже сказали, для кого подарок: <button type=\"button\" class=\"es\" lang=\"es-AR\">para mi hermana</button> («для моей сестры»). Когда речь зашла о торте, повторять «для моей сестры» не надо: местоимение заменяет слова <button type=\"button\" class=\"es\" lang=\"es-AR\">mi hermana</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">para ella</button> («для неё»).</p><h3>Формы после предлога</h3><table class=\"reference-table\"><thead><tr><th>Кто</th><th>После предлога (на примере <button type=\"button\" class=\"es\" lang=\"es-AR\">para</button>)</th></tr></thead><tbody><tr><td>Я</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">para mí</button></td></tr><tr><td>Ты</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">para vos</button></td></tr><tr><td>Вы (один человек)</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">para usted</button></td></tr><tr><td>Он / она</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">para él</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">para ella</button></td></tr><tr><td>Мы</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">para nosotros</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">para nosotras</button></td></tr><tr><td>Вы (несколько человек)</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">para ustedes</button></td></tr><tr><td>Они</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">para ellos</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">para ellas</button></td></tr></tbody></table><h3>Примеры по предлогам</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-01\"><div class=\"study-mark\"><span>A2-03-01</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Para</button>: для кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vamos a hacer una fiesta de cumpleaños para vos.</button><br><span class=\"ru\">Мы собираемся устроить праздник в честь твоего дня рождения.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">La invitación es para usted.</button><br><span class=\"ru\">Приглашение для вас.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">La sorpresa es para ellos.</button><br><span class=\"ru\">Сюрприз для них.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-02\"><div class=\"study-mark\"><span>A2-03-02</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">De</button>: чей? от кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El álbum de fotos es de mi papá.</button> → <button type=\"button\" class=\"es\" lang=\"es-AR\">El álbum de fotos es de él.</button><br><span class=\"ru\">Фотоальбом моего папы. → Это его фотоальбом.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Gracias por la tarjeta de cumpleaños. ¿Es de ustedes?</button><br><span class=\"ru\">Спасибо за открытку ко дню рождения. Она от вас?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-03\"><div class=\"study-mark\"><span>A2-03-03</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">A</button>: короткий ответ на <button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién?</button></h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién buscan para la foto? — A mí.</button><br><span class=\"ru\">Кого ищут для фото? — Меня.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién llaman? — A mí.</button><br><span class=\"ru\">Кому звонят? — Мне.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién invitás a tu cumpleaños? — A ella.</button><br><span class=\"ru\">Кого ты приглашаешь на день рождения? — Её.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-04\"><div class=\"study-mark\"><span>A2-03-04</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">En</button>: о ком? кому? в кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuando elijo el regalo, pienso en vos.</button><br><span class=\"ru\">Когда выбираю подарок, думаю о тебе.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Confío en ustedes para preparar la torta.</button><br><span class=\"ru\">Я рассчитываю, что вы приготовите торт.</span></p><p>У тебя получится украсить зал.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Creo en vos.</button><br><span class=\"ru\">Я верю в тебя.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-05\"><div class=\"study-mark\"><span>A2-03-05</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Por</button>: ради кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá viene a la fiesta por mí.</button><br><span class=\"ru\">Мой папа приходит на праздник ради меня.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Me quedo a limpiar el salón por ustedes.</button><br><span class=\"ru\">Ради вас я остаюсь убрать зал.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-06\"><div class=\"study-mark\"><span>A2-03-06</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Sin</button>: без кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No vamos a abrir los regalos sin él.</button><br><span class=\"ru\">Мы не будем открывать подарки без него.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No quiero celebrar mi cumpleaños sin vos.</button><br><span class=\"ru\">Я не хочу отмечать свой день рождения без тебя.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-07\"><div class=\"study-mark\"><span>A2-03-07</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Sobre</button>: о ком?</h4><div data-task-example><p>Видео для показа на празднике.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El video es sobre mis amigas.</button> → <button type=\"button\" class=\"es\" lang=\"es-AR\">El video es sobre ellas.</button><br><span class=\"ru\">Видео о моих подругах. → Видео о них.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">En tu cumpleaños, todos quieren escuchar historias sobre vos.</button><br><span class=\"ru\">В твой день рождения все хотят послушать истории о тебе.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-08\"><div class=\"study-mark\"><span>A2-03-08</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Con</button>: с кем?</h4><div data-task-example><p>С предлогом <button type=\"button\" class=\"es\" lang=\"es-AR\">con</button> вместо <button type=\"button\" class=\"es\" lang=\"es-AR\">mí</button> употребляем <button type=\"button\" class=\"es\" lang=\"es-AR\">conmigo</button> («со мной»).</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Querés ir a la fiesta conmigo?</button><br><span class=\"ru\">Хочешь пойти на праздник со мной?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Voy con vos.</button><br><span class=\"ru\">Я пойду с тобой.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiero hablar con usted sobre el regalo.</button><br><span class=\"ru\">Я хочу поговорить с вами о подарке.</span></p></div></div><h3>Формы в других вариантах испанского</h3><p>В риоплатском испанском говорят <button type=\"button\" class=\"es\" lang=\"es-AR\">para vos</button> («для тебя») и <button type=\"button\" class=\"es\" lang=\"es-AR\">con vos</button> («с тобой»). В других вариантах испанского можно встретить <button type=\"button\" class=\"es\" lang=\"es-AR\">para ti</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">contigo</button>. Их достаточно узнавать: в упражнениях используем формы с <button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button>.</p>"
+      "html": "<p>В диалоге уже сказали, для кого подарок: <button type=\"button\" class=\"es\" lang=\"es-AR\">para mi hermana</button> («для моей сестры»). Когда речь зашла о торте, повторять «для моей сестры» не надо: местоимение заменяет слова <button type=\"button\" class=\"es\" lang=\"es-AR\">mi hermana</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">para ella</button> («для неё»).</p><h3>Формы после предлога</h3><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Форма после предлога</th></tr></thead><tbody><tr><td>Я</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">mí</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">conmigo</button> (только с <button type=\"button\" class=\"es\" lang=\"es-AR\">con</button>)</td></tr><tr><td>Ты</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td></tr><tr><td>Вы (один человек)</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button></td></tr><tr><td>Он / она</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">ella</button></td></tr><tr><td>Мы</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">nosotras</button></td></tr><tr><td>Вы (несколько человек)</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ustedes</button></td></tr><tr><td>Они</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">ellas</button></td></tr></tbody></table><h3>Примеры по предлогам</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-01\"><div class=\"study-mark\"><span>A2-03-01</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Para</button>: для кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vamos a hacer una fiesta de cumpleaños para vos.</button><br><span class=\"ru\">Мы собираемся устроить праздник в честь твоего дня рождения.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">La invitación es para usted.</button><br><span class=\"ru\">Приглашение для вас.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">La sorpresa es para ellos.</button><br><span class=\"ru\">Сюрприз для них.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-02\"><div class=\"study-mark\"><span>A2-03-02</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">De</button>: чей? от кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El álbum de fotos es de mi papá.</button> → <button type=\"button\" class=\"es\" lang=\"es-AR\">El álbum de fotos es de él.</button><br><span class=\"ru\">Фотоальбом моего папы. → Это его фотоальбом.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Gracias por la tarjeta de cumpleaños. ¿Es de ustedes?</button><br><span class=\"ru\">Спасибо за открытку ко дню рождения. Она от вас?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-03\"><div class=\"study-mark\"><span>A2-03-03</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">A</button>: короткий ответ на <button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién?</button></h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién buscan para la foto? — A mí.</button><br><span class=\"ru\">Кого ищут для фото? — Меня.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién llaman? — A mí.</button><br><span class=\"ru\">Кому звонят? — Мне.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién invitás a tu cumpleaños? — A ella.</button><br><span class=\"ru\">Кого ты приглашаешь на день рождения? — Её.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-04\"><div class=\"study-mark\"><span>A2-03-04</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">En</button>: о ком? кому? в кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuando elijo el regalo, pienso en vos.</button><br><span class=\"ru\">Когда выбираю подарок, думаю о тебе.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Confío en ustedes para preparar la torta.</button><br><span class=\"ru\">Я доверяю вам приготовление торта.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Creo en vos.</button><br><span class=\"ru\">Я верю в тебя.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-05\"><div class=\"study-mark\"><span>A2-03-05</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Por</button>: ради кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá viene a la fiesta por mí.</button><br><span class=\"ru\">Мой папа приходит на праздник ради меня.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Me quedo a limpiar el salón por ustedes.</button><br><span class=\"ru\">Ради вас я остаюсь убрать зал.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-06\"><div class=\"study-mark\"><span>A2-03-06</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Sin</button>: без кого?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No vamos a abrir los regalos sin él.</button><br><span class=\"ru\">Мы не будем открывать подарки без него.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No quiero celebrar mi cumpleaños sin vos.</button><br><span class=\"ru\">Я не хочу отмечать свой день рождения без тебя.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-07\"><div class=\"study-mark\"><span>A2-03-07</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Sobre</button>: о ком?</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El video es sobre mis amigas.</button> → <button type=\"button\" class=\"es\" lang=\"es-AR\">El video es sobre ellas.</button><br><span class=\"ru\">Видео о моих подругах. → Видео о них.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">En tu cumpleaños, todos quieren escuchar historias sobre vos.</button><br><span class=\"ru\">В твой день рождения все хотят послушать истории о тебе.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-03-08\"><div class=\"study-mark\"><span>A2-03-08</span></div><h4 class=\"study-heading\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Con</button>: с кем?</h4><div data-task-example><p>С предлогом <button type=\"button\" class=\"es\" lang=\"es-AR\">con</button> вместо <button type=\"button\" class=\"es\" lang=\"es-AR\">mí</button> употребляем <button type=\"button\" class=\"es\" lang=\"es-AR\">conmigo</button> («со мной»).</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Querés ir a la fiesta conmigo?</button><br><span class=\"ru\">Хочешь пойти на праздник со мной?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Voy con vos.</button><br><span class=\"ru\">Я пойду с тобой.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiero hablar con usted sobre el regalo.</button><br><span class=\"ru\">Я хочу поговорить с вами о подарке.</span></p></div></div><h3>Формы в других вариантах испанского</h3><p>В риоплатском испанском говорят <button type=\"button\" class=\"es\" lang=\"es-AR\">para vos</button> («для тебя») и <button type=\"button\" class=\"es\" lang=\"es-AR\">con vos</button> («с тобой»). В других вариантах испанского можно встретить <button type=\"button\" class=\"es\" lang=\"es-AR\">para ti</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">contigo</button>. Их достаточно узнавать: в упражнениях используем формы с <button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button>.</p>"
     }
   ],
   "vocabulary": [
+    [
+      "открывать",
+      "abrir"
+    ],
+    [
+      "фотоальбом",
+      "álbum de fotos"
+    ],
+    [
+      "искать",
+      "buscar"
+    ],
     [
       "праздновать, отмечать",
       "celebrar"
     ],
     [
-      "доверять, рассчитывать на кого-то",
+      "доверять кому-то",
       "confiar en"
     ],
     [
@@ -71,12 +83,36 @@ window.RIO_COURSES.A2.lessons[3] = {
       "decorar"
     ],
     [
+      "выбирать",
+      "elegir"
+    ],
+    [
       "праздник; вечеринка",
       "fiesta"
     ],
     [
+      "праздник в честь дня рождения",
+      "fiesta de cumpleaños"
+    ],
+    [
+      "праздник-сюрприз",
+      "fiesta sorpresa"
+    ],
+    [
+      "устроить праздник",
+      "hacer una fiesta"
+    ],
+    [
       "приглашение",
       "invitación"
+    ],
+    [
+      "приглашать",
+      "invitar a"
+    ],
+    [
+      "убирать, чистить",
+      "limpiar"
     ],
     [
       "полдник",
@@ -87,8 +123,16 @@ window.RIO_COURSES.A2.lessons[3] = {
       "organizar"
     ],
     [
+      "думать о ком-то или о чём-то",
+      "pensar en"
+    ],
+    [
       "готовить, подготавливать",
       "preparar"
+    ],
+    [
+      "оставаться",
+      "quedarse"
     ],
     [
       "подарок",
@@ -103,14 +147,22 @@ window.RIO_COURSES.A2.lessons[3] = {
       "sorpresa"
     ],
     [
+      "поздравительная открытка ко дню рождения",
+      "tarjeta de cumpleaños"
+    ],
+    [
       "торт (Арг.)",
       "torta"
+    ],
+    [
+      "видео",
+      "video"
     ]
   ],
   "vocabularyOrdered": true,
   "etymology": {
     "celebrar": "англ. <button type=\"button\" class=\"es\" lang=\"es-AR\">celebrate</button> — праздновать",
-    "cumpleaños": "исп. <button type=\"button\" class=\"es\" lang=\"es-AR\">cumplir años</button> — исполняться (о возрасте)",
+    "cumpleaños": "лат. <i>complere</i> — завершать",
     "decorar": "рус. декор",
     "fiesta": "англ. <button type=\"button\" class=\"es\" lang=\"es-AR\">fiesta</button> — праздник, фестиваль",
     "invitación": "англ. <button type=\"button\" class=\"es\" lang=\"es-AR\">invitation</button> — приглашение",
