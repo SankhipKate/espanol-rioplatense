@@ -144,6 +144,7 @@ function openPracticeRule(event,index){
   const viewportOffset=$('row'+index).getBoundingClientRect().top;
   ruleReturn={index,start:field.selectionStart,end:field.selectionEnd,viewportOffset};
   tab=0;
+  writeCourseAddress(true);
   render();
   const target=$('rule-'+code);
   if(target){
@@ -156,6 +157,7 @@ function returnToRuleExercise(){
   const {index,start,end,viewportOffset}=ruleReturn;
   ruleReturn=null;
   tab=1;
+  writeCourseAddress(true);
   render();
   const row=$('row'+index),field=$('field'+index);
   if(!row||row.hidden||!field)return;
@@ -166,7 +168,51 @@ function returnToRuleExercise(){
     if(start!==null&&end!==null)field.setSelectionRange(start,end);
   }
 }
-function switchTab(i){savePractice();ruleReturn=null;tab=i;render();scrollTo(0,0)}function go(i){savePractice();ruleReturn=null;practiceKey=null;unit=i;tab=0;step=0;count=1;revealed=[];render();scrollTo(0,0)}function render(){endSession();lesson=isAbout()?window.RIO_ABOUT:(currentCourse().lessons[unit]||null);
+const routeTabs=['lesson','practice','joke'];
+let courseRoutesReady=false, appliedCourseHash=null;
+function courseHash(){
+  const level=$('level').value.toLowerCase();
+  if(level==='about')return '';
+  if(!unit)return '#'+level;
+  return '#'+level+'-'+String(unit).padStart(2,'0')+'/'+(routeTabs[tab]||routeTabs[0]);
+}
+function writeCourseAddress(replace=false){
+  const hash=courseHash();
+  if(location.hash!==hash){
+    const url=new URL(location.href);
+    url.hash=hash;
+    if(replace)history.replaceState(history.state,'',url);
+    else history.pushState(history.state,'',url);
+  }
+  appliedCourseHash=hash;
+}
+function readCourseAddress(){
+  const match=/^#([a-c][12])(?:-(\d+)(?:\/(lesson|practice|joke))?)?$/i.exec(location.hash);
+  if(!match)return {level:'about',id:0,tab:0};
+  const level=match[1].toUpperCase();
+  if(![...$('level').options].some(option=>option.value===level))return {level:'about',id:0,tab:0};
+  const course=window.RIO_COURSES[level];
+  const ids=Object.keys(course?.titles||{}).map(Number).sort((a,b)=>a-b);
+  const id=match[2]?Number(match[2]):ids[0]??0;
+  if(match[2]&&!ids.includes(id))return {level:'about',id:0,tab:0};
+  const requested=routeTabs.indexOf(match[3]?.toLowerCase()||routeTabs[0]);
+  const selected=course?.lessons[id];
+  return {level,id,tab:requested>=0&&requested<(selected?.tabs?.length||0)?requested:0};
+}
+function restoreCourseAddress(){
+  if(!courseRoutesReady||location.hash===appliedCourseHash)return;
+  const next=readCourseAddress();
+  savePractice();
+  $('level').value=next.level;
+  ruleReturn=null;practiceKey=null;unit=next.id;tab=next.tab;step=0;count=1;revealed=[];
+  writeCourseAddress(true);
+  render();scrollTo(0,0);
+}
+window.addEventListener('popstate',restoreCourseAddress);
+window.addEventListener('hashchange',restoreCourseAddress);
+function switchTab(i){savePractice();ruleReturn=null;tab=i;writeCourseAddress();render();scrollTo(0,0)}
+function go(i){savePractice();ruleReturn=null;practiceKey=null;unit=i;tab=0;step=0;count=1;revealed=[];writeCourseAddress();render();scrollTo(0,0)}
+function render(){endSession();lesson=isAbout()?window.RIO_ABOUT:(currentCourse().lessons[unit]||null);
 const ready=!!lesson;
 updateMenu();
 const heading=$('heading'), title=currentCourse().titles[unit];
@@ -525,8 +571,8 @@ async function startCourses(){
   }
   await Promise.all(jobs);
   $('level').disabled=false;
-  unit=lessonIds()[0]??0;
-  render();
+  courseRoutesReady=true;
+  restoreCourseAddress();
 }
 startCourses();
 
