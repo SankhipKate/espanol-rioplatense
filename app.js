@@ -331,7 +331,7 @@ function practice(){
   let previousTitle='';
   const rows=lesson.tasks.map((t,i)=>{
     const fill=t.type==='fill', long=longAnswer(t);
-    const control=' class="answer-field" id="field'+i+'" lang="es-AR" aria-label="Ответ '+(i+1)+'" onfocus="activate('+i+')" oninput="edited('+i+')" onkeydown="answerEnter(event,'+i+')" onscroll="syncAnswerScroll('+i+')"';
+    const control=' class="answer-field" id="field'+i+'" lang="es-AR" aria-label="Ответ '+(i+1)+'" onfocus="activate('+i+')" oninput="edited('+i+')" onpointerup="moveDictationCursor('+i+')" onkeyup="moveDictationOnKey(event,'+i+')" onkeydown="answerEnter(event,'+i+')" onscroll="syncAnswerScroll('+i+')"';
     const input='<span class="answer-wrap'+(long?' answer-wrap-long':'')+'"><span class="answer-overlay" aria-hidden="true"></span>'+(long?'<textarea rows="1"'+control+'></textarea>':'<input'+control+'>')+'</span>';
     const title=t.title && t.title!==previousTitle?'<h3>'+t.title+'</h3>':'';
     if(t.title)previousTitle=t.title;
@@ -399,7 +399,7 @@ function showTask(i){
   $('row'+active).hidden=false;
   activate(active);
   if($('task-help'))renderTaskHelp();
-  $('field'+active).focus();savePractice();
+  $('field'+active).focus();listen();savePractice();
 }
 function previousTask(){if(active>0)showTask(active-1)}
 function nextTask(){if(active+1<lesson.tasks.length)showTask(active+1)}
@@ -412,16 +412,17 @@ function activate(i){
   $('action').textContent=answers[i]?'Далее':'Проверить';
   $('action').disabled=false;
   $('action').classList.toggle('ready',!!answers[i]||!!$('field'+i).value.trim());
-  if(session && !answers[i])listen();
 }
-function edited(i){
+function edited(i, fromDictation=false){
   if(i!==active||practiceCompleted)return;
+  if(session&&!fromDictation)detach();
   resizeAnswer($('field'+i));
   answers[i]=false;
   $('action').textContent='Проверить';
   $('action').disabled=false;
   $('action').classList.toggle('ready',!!$('field'+i).value.trim());
   $('note'+i).textContent=''; clearAnswerColors(i);savePractice();
+  if(session&&!fromDictation)listen();
 }
 function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\p{P}]/gu,'').trim().replace(/\s+/g,' ')}
 function matchesPlace(value,prefixes){
@@ -437,7 +438,8 @@ function verify(i){
   const t=lesson.tasks[i], value=norm($('field'+i).value);
   const ok=t.placePrefixes ? matchesPlace(value,t.placePrefixes) : t.numeric ? /^[0-9]{3,10}$/.test(value) : t.prefix ? value.startsWith(norm(t.prefix)) && value.length>norm(t.prefix).length : t.free ? value.length>0 : [t.answer,...(t.accepted||[])].some(v=>norm(v)===value);
   $('note'+i).textContent=ok?'Верно':'Попробуй ещё раз'; colorAnswer(i,t,ok);
-  if(ok){detach();answers[i]=true;$('action').classList.add('ready');$('action').textContent='Далее';$('action').disabled=false}savePractice();
+  if(ok){answers[i]=true;$('action').classList.add('ready');$('action').textContent='Далее';$('action').disabled=false}
+  detach();listen();savePractice();
 }
 function completePractice(moveFocus=false){
   endSession();
@@ -487,35 +489,68 @@ function restartPractice(){
   $('field0').focus();savePractice();
 }
 function example(i){clearAnswerColors(i);$('note'+i).textContent=lesson.tasks[i].answer;$('field'+i).focus();savePractice()}
+let cancelDictation=null, dictationRange=null;
 function detach(){
-  if(!recognizer)return;
-  recognizer.onresult=recognizer.onend=recognizer.onerror=null;
-  recognizer.abort();recognizer=null;
+  cancelDictation?.();
 }
 function endSession(){
   session=false;detach();
   if($('mic')) $('mic').textContent='Голосовой ввод';
 }
+function moveDictationCursor(i){
+  const field=$('field'+i);
+  if(!session||i!==active||!dictationRange||!field)return;
+  if(field.selectionStart===dictationRange.cursor&&field.selectionEnd===dictationRange.cursor)return;
+  detach();listen();
+}
+function moveDictationOnKey(event,i){
+  if(/^(Arrow|Home$|End$|PageUp$|PageDown$)/.test(event.key)||(event.key.toLowerCase()==='a'&&(event.metaKey||event.ctrlKey)))moveDictationCursor(i);
+}
 function listen(){
-  detach();
+  const i=active, field=$('field'+i);
+  if(!session||recognizer||practiceCompleted||answers[i]||!field)return;
   const r=recognizer=new (window.SpeechRecognition||window.webkitSpeechRecognition)();
-  const i=active, field=$('field'+i), base=field.value.trim();
-  let startTimer=setTimeout(()=>{if(recognizer===r){endSession();$('voice').textContent='Ожидание доступа к микрофону превысило 15 секунд. Проверь разрешение для сайта в настройках браузера.'}},15000);
+  let stopping=false, range=null;
+  const release=()=>{
+    if(recognizer!==r)return false;
+    clearTimeout(startTimer);
+    recognizer=null;cancelDictation=null;dictationRange=null;
+    return true;
+  };
+  let startTimer=setTimeout(()=>{if(recognizer===r&&!stopping){endSession();$('voice').textContent='Ожидание доступа к микрофону превысило 15 секунд. Проверь разрешение для сайта в настройках браузера.'}},15000);
+  cancelDictation=()=>{
+    if(stopping)return;
+    stopping=true;dictationRange=null;
+    clearTimeout(startTimer);
+    try{r.abort()}catch{release()}
+  };
   r.lang='es-AR';r.continuous=true;r.interimResults=true;
   r.onstart=()=>clearTimeout(startTimer);
   r.onresult=e=>{
-    if(answers[i] || active!==i || recognizer!==r)return;
-    field.value=[base,...Array.from(e.results,x=>x[0].transcript.trim())].filter(Boolean).join(' ');
-    edited(i);
+    if(stopping||answers[i]||active!==i||recognizer!==r||$('field'+i)!==field)return;
+    const spoken=Array.from(e.results,x=>x[0].transcript.trim()).filter(Boolean).join(' ');
+    if(!range){
+      if(!spoken)return;
+      const start=field.selectionStart??field.value.length, end=field.selectionEnd??start;
+      range={before:field.value.slice(0,start), selected:field.value.slice(start,end), after:field.value.slice(end)};
+    }
+    const left=spoken&&/[\p{L}\p{N}]$/u.test(range.before)&&/^[\p{L}\p{N}¿¡]/u.test(spoken)?' ':'';
+    const right=spoken&&/[\p{L}\p{N}]$/u.test(spoken)&&/^[\p{L}\p{N}¿¡]/u.test(range.after)?' ':'';
+    const center=spoken?left+spoken+right:range.selected;
+    const cursor=range.before.length+center.length;
+    field.value=range.before+center+range.after;
+    field.setSelectionRange(cursor,cursor);
+    dictationRange={cursor};
+    edited(i,true);
   };
-  r.onend=()=>{recognizer=null;if(session)listen()};
+  r.onend=()=>{if(release())listen()};
   r.onerror=e=>{
     clearTimeout(startTimer);
-    if(e.error==='no-speech')return;
+    if(stopping||recognizer!==r||e.error==='no-speech')return;
     endSession();
     $('voice').textContent=e.error==='not-allowed'||e.error==='service-not-allowed'?'Браузер не разрешил доступ к микрофону. Разреши микрофон для этого сайта в настройках браузера, затем включи диктовку снова.':'Диктовка остановлена. Можно продолжить вводить ответы с клавиатуры.';
   };
-  try{r.start()}catch{endSession();$('voice').textContent='Не удалось включить микрофон.'}
+  try{r.start()}catch{release();endSession();$('voice').textContent='Не удалось включить микрофон.'}
 }
 function toggleSession(){
   if(session){endSession();return}
