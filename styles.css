@@ -405,3 +405,6 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 #content article .a203-dictionary col:nth-child(2){width:32%}
 #content article .a203-dictionary col:nth-child(3){width:34%}
 #content article .a203-dictionary :is(td:nth-child(2),td:nth-child(2) .es){overflow-wrap:normal;word-break:normal;hyphens:none;white-space:normal}
+
+/* A1-10: короткие номера заданий внутри ячеек с числами. */
+.a110-number-table .a110-number-mark{display:inline-block;margin-left:.35em;color:#6b7280;font-size:.67em;line-height:1;vertical-align:super;font-weight:400;}
