@@ -31,8 +31,13 @@ function openReport(data,trigger){
  const dialog=$('report-dialog'),form=$('report-form'),comment=$('report-comment'),status=$('report-status'),send=$('report-send');
  form.reset();status.textContent='';send.disabled=false;$('report-context').textContent=data.lesson+' · '+data.block+' · '+data.element_id;
  dialog.showModal();comment.focus();
+ comment.onkeydown=e=>{
+  if(e.key!=='Enter'||e.shiftKey||e.isComposing||e.keyCode===229)return;
+  e.preventDefault();
+  if(!e.repeat&&!send.disabled)form.requestSubmit(send);
+ };
  form.onsubmit=async e=>{
-  e.preventDefault();if(!comment.value.trim()){comment.focus();return;}
+  e.preventDefault();if(send.disabled)return;if(!comment.value.trim()){comment.focus();return;}
   send.disabled=true;status.textContent='Отправка…';
   try{
    const response=await fetch(reportEndpoint,{method:'POST',body:new URLSearchParams({...data,comment:comment.value.trim(),submitted_at:new Date().toISOString()}),signal:AbortSignal.timeout(20000)});

@@ -164,7 +164,7 @@ window.RIO_COURSES.A2.lessons[3] = {
     "celebrar": "англ. <button type=\"button\" class=\"es\" lang=\"es-AR\">celebrate</button> — праздновать",
     "cumpleaños": "лат. <i>complere</i> — завершать",
     "decorar": "рус. декор",
-    "fiesta": "англ. <button type=\"button\" class=\"es\" lang=\"es-AR\">fiesta</button> — праздник, фестиваль",
+    "fiesta": "рус. фестиваль",
     "invitación": "англ. <button type=\"button\" class=\"es\" lang=\"es-AR\">invitation</button> — приглашение",
     "preparar": "англ. <button type=\"button\" class=\"es\" lang=\"es-AR\">prepare</button> — готовить",
     "salón": "рус. салон"
@@ -177,8 +177,16 @@ window.RIO_COURSES.A2.lessons[3] = {
           "cumpleaños"
         ],
         [
+          "для кого?",
+          "¿para quién?"
+        ],
+        [
           "полдник",
           "merienda"
+        ],
+        [
+          "полдник в честь дня рождения",
+          "merienda de cumpleaños"
         ],
         [
           "приглашение",
@@ -188,6 +196,14 @@ window.RIO_COURSES.A2.lessons[3] = {
     },
     "A2-03-02": {
       "words": [
+        [
+          "быть",
+          "ser"
+        ],
+        [
+          "от кого?",
+          "¿de quién?"
+        ],
         [
           "подарок",
           "regalo"
@@ -205,13 +221,29 @@ window.RIO_COURSES.A2.lessons[3] = {
           "llamar"
         ],
         [
+          "кому?",
+          "¿a quién?"
+        ],
+        [
+          "собираться что-то сделать",
+          "ir a + инфинитив"
+        ],
+        [
           "уточнять, подтверждать",
           "confirmar"
+        ],
+        [
+          "чтобы",
+          "para"
         ]
       ]
     },
     "A2-03-04": {
       "words": [
+        [
+          "на кого?",
+          "¿en quién?"
+        ],
         [
           "организовывать",
           "organizar"
@@ -221,12 +253,20 @@ window.RIO_COURSES.A2.lessons[3] = {
           "fiesta"
         ],
         [
+          "праздник-сюрприз",
+          "fiesta sorpresa"
+        ],
+        [
           "рассчитывать на",
           "confiar en"
         ],
         [
           "сюрприз",
           "sorpresa"
+        ],
+        [
+          "чтобы",
+          "para"
         ]
       ]
     },
@@ -295,7 +335,7 @@ window.RIO_COURSES.A2.lessons[3] = {
     {
       "rule": "A2-03-01",
       "title": "Шаг 1. Короткие ответы",
-      "prompt": "<button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para quién es la invitación a la merienda de cumpleaños?</button><br><span class=\"ru\">Для кого приглашение на полдник в честь дня рождения?</span>",
+      "prompt": "<button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para quién es la invitación a la merienda de cumpleaños?</button>",
       "promptLang": "ru",
       "instruction": "Ответь одному человеку, к которому обращаешься на <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button>: «Для вас».",
       "answer": "Para usted.",
@@ -306,7 +346,7 @@ window.RIO_COURSES.A2.lessons[3] = {
     {
       "rule": "A2-03-02",
       "title": "Шаг 1. Короткие ответы",
-      "prompt": "<button type=\"button\" class=\"es\" lang=\"es-AR\">¿De quién es el regalo?</button><br><span class=\"ru\">От кого подарок?</span>",
+      "prompt": "<button type=\"button\" class=\"es\" lang=\"es-AR\">¿De quién es el regalo?</button>",
       "promptLang": "ru",
       "instruction": "Подарок от твоей мамы. Ответь: «От неё».",
       "answer": "De ella.",
@@ -317,7 +357,7 @@ window.RIO_COURSES.A2.lessons[3] = {
     {
       "rule": "A2-03-03",
       "title": "Шаг 1. Короткие ответы",
-      "prompt": "<button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién vas a llamar para confirmar la hora de la fiesta?</button><br><span class=\"ru\">Кому ты позвонишь, чтобы уточнить время праздника?</span>",
+      "prompt": "<button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién vas a llamar para confirmar la hora de la fiesta?</button>",
       "promptLang": "ru",
       "instruction": "Ответь собеседнику: «Тебе».",
       "answer": "A vos.",
@@ -326,7 +366,7 @@ window.RIO_COURSES.A2.lessons[3] = {
     {
       "rule": "A2-03-04",
       "title": "Шаг 1. Короткие ответы",
-      "prompt": "<button type=\"button\" class=\"es\" lang=\"es-AR\">¿En quién confiás para organizar la fiesta sorpresa?</button><br><span class=\"ru\">На кого ты рассчитываешь, чтобы устроить праздник-сюрприз?</span>",
+      "prompt": "<button type=\"button\" class=\"es\" lang=\"es-AR\">¿En quién confiás para organizar la fiesta sorpresa?</button>",
       "promptLang": "ru",
       "instruction": "Речь о твоих родителях. Ответь: «На них».",
       "answer": "En ellos.",
