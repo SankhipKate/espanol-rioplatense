@@ -407,4 +407,13 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 #content article .a203-dictionary :is(td:nth-child(2),td:nth-child(2) .es){overflow-wrap:normal;word-break:normal;hyphens:none;white-space:normal}
 
 /* A1-10: короткие номера заданий внутри ячеек с числами. */
-.a110-number-table .a110-number-mark{display:inline-block;margin-left:.35em;color:#6b7280;font-size:.67em;line-height:1;vertical-align:super;font-weight:400;}
+.a110-number-table .a110-number-mark{display:inline-block;margin-left:.35em;color:#aeb3bd;font-size:.67em;line-height:1;vertical-align:super;font-weight:400;}
+
+/* The exercise hint stays docked to the right while its left edge moves. */
+#task-help-resize{display:none}
+@media(min-width:700px){
+  #task-help{width:var(--task-help-width,min(30rem,43vw))}
+  #task-help:not([hidden]) + #task-help-resize{display:block;position:fixed;top:var(--course-header-height,80px);bottom:0;right:calc(var(--task-help-width,min(30rem,43vw)) - 5px);width:10px;z-index:10;cursor:ew-resize;touch-action:none;border-radius:5px;outline-offset:-2px}
+  #task-help-resize::after{content:"";position:absolute;left:4px;top:calc(50% - 1.25rem);height:2.5rem;width:3px;border-radius:2px;background:#a8b9af}
+  #task-help-resize:hover::after,#task-help-resize:focus-visible::after,#task-help-resize.is-resizing::after{background:#197545}
+}

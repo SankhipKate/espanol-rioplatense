@@ -52,96 +52,84 @@ window.RIO_LESSONS[10] = {
     },
     {
       "title": "Как строятся числа",
-      "html": "<p>Цифры от 0 до 9 уже знакомы по уроку 9.</p><h4>От 10 до 19</h4><p>Формы от 10 до 15 нужно запомнить.</p><p>От 16 до 19 пишем число одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">dieci-</button> + цифра.</p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>10</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diez</button></td><td>15</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">quince</button></td></tr><tr><td>11<small class=\"a110-number-mark\" aria-label=\"Задание 7\">07</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">once</button></td><td>16<small class=\"a110-number-mark\" aria-label=\"Задание 9\">09</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dieciséis</button></td></tr><tr><td>12</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">doce</button></td><td>17<small class=\"a110-number-mark\" aria-label=\"Задание 10\">10</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diecisiete</button></td></tr><tr><td>13</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trece</button></td><td>18<small class=\"a110-number-mark\" aria-label=\"Задание 11\">11</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dieciocho</button></td></tr><tr><td>14<small class=\"a110-number-mark\" aria-label=\"Задание 8\">08</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">catorce</button></td><td>19<small class=\"a110-number-mark\" aria-label=\"Задание 12\">12</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diecinueve</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene dieciséis años y yo tengo diecisiete.</button><br><span class=\"ru\">Моему брату шестнадцать лет, а мне семнадцать.</span></p><h4>От 20 до 29</h4><p>От 21 до 29 пишем одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">veinti-</button> + цифра.</p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>20<small class=\"a110-number-mark\" aria-label=\"Задание 13\">13</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinte</button></td><td>25</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinticinco</button></td></tr><tr><td>21<small class=\"a110-number-mark\" aria-label=\"Задание 21\">21</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiuno</button></td><td>26</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiséis</button></td></tr><tr><td>22<small class=\"a110-number-mark\" aria-label=\"Задание 14\">14</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintidós</button></td><td>27</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintisiete</button></td></tr><tr><td>23</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintitrés</button></td><td>28</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiocho</button></td></tr><tr><td>24</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinticuatro</button></td><td>29</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintinueve</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene veinte años y mi hermano tiene veintidós.</button><br><span class=\"ru\">Моей сестре двадцать лет, а брату двадцать два.</span></p><h4>От 30 до 100</h4><p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>. Если число круглое, <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> не нужно.</p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>30</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">treinta</button></td><td>70<small class=\"a110-number-mark\" aria-label=\"Задание 18\">18</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">setenta</button></td></tr><tr><td>40<small class=\"a110-number-mark\" aria-label=\"Задание 15\">15</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuarenta</button></td><td>80<small class=\"a110-number-mark\" aria-label=\"Задание 19\">19</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ochenta</button></td></tr><tr><td>50<small class=\"a110-number-mark\" aria-label=\"Задание 16\">16</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cincuenta</button></td><td>90<small class=\"a110-number-mark\" aria-label=\"Задание 20\">20</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">noventa</button></td></tr><tr><td>60<small class=\"a110-number-mark\" aria-label=\"Задание 17\">17</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">sesenta</button></td><td>100<small class=\"a110-number-mark\" aria-label=\"Задание 23\">23</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cien</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi mamá tiene cuarenta y cuatro años.</button><br><span class=\"ru\">Моей маме сорок четыре года.</span></p><h4>Числа, которые заканчиваются на 1</h4><p>Перед <button type=\"button\" class=\"es\" lang=\"es-AR\">año</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button> форма <button type=\"button\" class=\"es\" lang=\"es-AR\">uno</button> сокращается до <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Un año.</button><br><span class=\"ru\">Один год.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene veintiún años.</button><br><span class=\"ru\">Ему / ей двадцать один год.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene veintiuno.</button><br><span class=\"ru\">Ему / ей двадцать один.</span></p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>Перед años</th></tr></thead><tbody><tr><td>31<small class=\"a110-number-mark\" aria-label=\"Задание 22\">22</small></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">treinta y un años</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene treinta y un años.</button><br><span class=\"ru\">Ему / ей тридцать один год.</span></p><h4>Ровно 100</h4><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi abuelo tiene cien años.</button><br><span class=\"ru\">Моему дедушке сто лет.</span></p>"
+      "html": "<p>Цифры от 0 до 9 уже знакомы по уроку 9.</p><h4>От 10 до 19</h4><p>Формы от 10 до 15 нужно запомнить.</p><p>От 16 до 19 пишем число одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">dieci-</button> + цифра.</p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>10</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diez</button></td><td>15</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">quince</button></td></tr><tr><td>11</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">once</button><small class=\"a110-number-mark\" aria-label=\"Задание 7\">07</small></td><td>16</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dieciséis</button><small class=\"a110-number-mark\" aria-label=\"Задание 9\">09</small></td></tr><tr><td>12</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">doce</button></td><td>17</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diecisiete</button><small class=\"a110-number-mark\" aria-label=\"Задание 10\">10</small></td></tr><tr><td>13</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trece</button></td><td>18</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dieciocho</button><small class=\"a110-number-mark\" aria-label=\"Задание 11\">11</small></td></tr><tr><td>14</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">catorce</button><small class=\"a110-number-mark\" aria-label=\"Задание 8\">08</small></td><td>19</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diecinueve</button><small class=\"a110-number-mark\" aria-label=\"Задание 12\">12</small></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene dieciséis años y yo tengo diecisiete.</button><br><span class=\"ru\">Моему брату шестнадцать лет, а мне семнадцать.</span></p><h4>От 20 до 29</h4><p>От 21 до 29 пишем одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">veinti-</button> + цифра.</p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>20</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinte</button><small class=\"a110-number-mark\" aria-label=\"Задание 13\">13</small></td><td>25</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinticinco</button></td></tr><tr><td>21</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiuno</button><small class=\"a110-number-mark\" aria-label=\"Задание 21\">21</small></td><td>26</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiséis</button></td></tr><tr><td>22</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintidós</button><small class=\"a110-number-mark\" aria-label=\"Задание 14\">14</small></td><td>27</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintisiete</button></td></tr><tr><td>23</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintitrés</button></td><td>28</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiocho</button></td></tr><tr><td>24</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinticuatro</button></td><td>29</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintinueve</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene veinte años y mi hermano tiene veintidós.</button><br><span class=\"ru\">Моей сестре двадцать лет, а брату двадцать два.</span></p><h4>От 30 до 100</h4><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>30</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">treinta</button></td><td>70</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">setenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 18\">18</small></td></tr><tr><td>40</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuarenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 15\">15</small></td><td>80</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ochenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 19\">19</small></td></tr><tr><td>50</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cincuenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 16\">16</small></td><td>90</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">noventa</button><small class=\"a110-number-mark\" aria-label=\"Задание 20\">20</small></td></tr><tr><td>60</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">sesenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 17\">17</small></td><td>100</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cien</button><small class=\"a110-number-mark\" aria-label=\"Задание 23\">23</small></td></tr></tbody></table><p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi mamá tiene cuarenta y cuatro años.</button><br><span class=\"ru\">Моей маме сорок четыре года.</span></p><h4>Числа, которые заканчиваются на 1</h4><p>Перед <button type=\"button\" class=\"es\" lang=\"es-AR\">año</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button> форма <button type=\"button\" class=\"es\" lang=\"es-AR\">uno</button> сокращается до <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Un año.</button><br><span class=\"ru\">Один год.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene veintiún años.</button><br><span class=\"ru\">Ему / ей двадцать один год.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene veintiuno.</button><br><span class=\"ru\">Ему / ей двадцать один.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene treinta y un años.</button><br><span class=\"ru\">Ему / ей тридцать один год.</span></p><h4>Ровно 100</h4><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi abuelo tiene cien años.</button><br><span class=\"ru\">Моему дедушке сто лет.</span></p>"
     }
   ],
   "vocabulary": [
     [
-      "десять",
+      "10",
       "diez"
     ],
     [
-      "одиннадцать",
+      "11",
       "once"
     ],
     [
-      "двенадцать",
+      "12",
       "doce"
     ],
     [
-      "тринадцать",
+      "13",
       "trece"
     ],
     [
-      "четырнадцать",
+      "14",
       "catorce"
     ],
     [
-      "пятнадцать",
+      "15",
       "quince"
     ],
     [
-      "шестнадцать",
+      "16",
       "dieciséis"
     ],
     [
-      "семнадцать",
+      "17",
       "diecisiete"
     ],
     [
-      "восемнадцать",
+      "18",
       "dieciocho"
     ],
     [
-      "девятнадцать",
+      "19",
       "diecinueve"
     ],
     [
-      "двадцать",
+      "20",
       "veinte"
     ],
     [
-      "двадцать один",
-      "veintiuno / veintiún"
-    ],
-    [
-      "двадцать два",
-      "veintidós"
-    ],
-    [
-      "тридцать",
+      "30",
       "treinta"
     ],
     [
-      "тридцать один",
-      "treinta y uno / treinta y un"
-    ],
-    [
-      "сорок",
+      "40",
       "cuarenta"
     ],
     [
-      "пятьдесят",
+      "50",
       "cincuenta"
     ],
     [
-      "шестьдесят",
+      "60",
       "sesenta"
     ],
     [
-      "семьдесят",
+      "70",
       "setenta"
     ],
     [
-      "восемьдесят",
+      "80",
       "ochenta"
     ],
     [
-      "девяносто",
+      "90",
       "noventa"
     ],
     [
-      "сто",
+      "100",
       "cien"
     ],
     [
@@ -153,7 +141,7 @@ window.RIO_LESSONS[10] = {
       "tener"
     ],
     [
-      "кому-то … лет",
+      "иметь … лет",
       "tener … años"
     ],
     [
@@ -419,7 +407,7 @@ window.RIO_LESSONS[10] = {
           "cuarenta"
         ]
       ],
-      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>. Если число круглое, <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> не нужно.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
+      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
     "A1-10-16": {
       "words": [
@@ -436,7 +424,7 @@ window.RIO_LESSONS[10] = {
           "cincuenta"
         ]
       ],
-      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>. Если число круглое, <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> не нужно.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
+      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
     "A1-10-17": {
       "words": [
@@ -453,7 +441,7 @@ window.RIO_LESSONS[10] = {
           "sesenta"
         ]
       ],
-      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>. Если число круглое, <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> не нужно.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
+      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
     "A1-10-18": {
       "words": [
@@ -470,7 +458,7 @@ window.RIO_LESSONS[10] = {
           "setenta"
         ]
       ],
-      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>. Если число круглое, <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> не нужно.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
+      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
     "A1-10-19": {
       "words": [
@@ -487,7 +475,7 @@ window.RIO_LESSONS[10] = {
           "tener"
         ]
       ],
-      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>. Если число круглое, <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> не нужно.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
+      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
     "A1-10-20": {
       "words": [
@@ -504,7 +492,7 @@ window.RIO_LESSONS[10] = {
           "foto"
         ]
       ],
-      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>. Если число круглое, <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> не нужно.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
+      "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
     "A1-10-21": {
       "words": [

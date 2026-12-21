@@ -347,7 +347,7 @@ function practice(){
   const translated=conjugationRows.some(row=>row[2]);
   const conjugation='<table class="reference-table"><tr><th>Местоимение</th>'+(translated?'<th>Перевод</th>':'')+'<th>Форма</th></tr>'+conjugationRows.map(([p,v,ru])=>'<tr><td>'+p+'</td>'+(translated?'<td><span class="ru">'+(ru||'')+'</span></td>':'')+'<td>'+es(v)+'</td></tr>').join('')+'</table>';
   const helpButton='<button type="button" id="task-help-toggle" aria-controls="task-help" aria-expanded="false" onclick="toggleTaskHelp()">Подсказка</button>';
-  const helpPanel='<aside id="task-help" aria-labelledby="task-help-title" hidden><div class="task-help-head"><h3 id="task-help-title">Подсказка</h3><button type="button" id="task-help-close" aria-label="Закрыть подсказку" onclick="toggleTaskHelp(false,true)">×</button></div><div id="task-help-body"></div></aside>';
+  const helpPanel='<aside id="task-help" aria-labelledby="task-help-title" hidden><div class="task-help-head"><h3 id="task-help-title">Подсказка</h3><button type="button" id="task-help-close" aria-label="Закрыть подсказку" onclick="toggleTaskHelp(false,true)">×</button></div><div id="task-help-body"></div></aside><div id="task-help-resize" role="separator" aria-orientation="vertical" aria-label="Ширина подсказки" aria-controls="task-help" tabindex="0"></div>';
   return (pilot?'<div class="practice-pilot">':'')+'<article><h2>Практика</h2>'+(lesson.practiceIntro?'<p class="practice-intro">'+lesson.practiceIntro+'</p>':'')+'<p class="practice-enter-hint">Enter — проверить ответ / перейти дальше.</p>'+(!pilot&&lesson.tasks.some(t=>t.rule)?'<p class="practice-enter-hint practice-rule-hint">Нажми на номер справа, чтобы открыть правило.</p>':'')+rows+'<div class="dock" id="practice-dock"><button id="back" type="button" onclick="previousTask()" disabled>Назад</button><button id="next-task" type="button" onclick="nextTask()">Далее</button><span id="current">1 / '+lesson.tasks.length+'</span><button id="practice-joke" class="primary" type="button" onclick="switchTab(2)" hidden>Перейти к анекдоту</button><button id="action" onclick="verify(active)">Проверить</button>'+(pilot?helpButton:'<button id="unknown" onclick="example(active)">Я не знаю</button>')+'<button id="mic" onclick="toggleSession()">Голосовой ввод</button>'+(pilot?'':'<button id="help-toggle" aria-controls="help" aria-expanded="false" onclick="toggleHelp()">Подсказка урока</button>')+'<span id="voice"></span></div>'+(pilot?'':'<aside id="help" class="help-panel" aria-label="Подсказка к уроку" hidden><div class="help-head"><button type="button" class="help-close" aria-label="Закрыть подсказку" onclick="toggleHelp(false)">×</button></div><h2>Словарь</h2>'+dictionary(lesson.practiceVocabulary||lesson.addressWords||lesson.vocabulary||[],!!lesson.vocabularyOrdered)+(lesson.practiceHints?'<h2>Фразы практики</h2>'+dictionary(lesson.practiceHints,true):'')+(lesson.reference?'<h2>'+lesson.reference.title+'</h2>'+lesson.reference.html:conjugationRows.length?'<h2>'+(lesson.conjugationTitle||'Спряжение')+'</h2>'+conjugation:'')+'</aside>')+'</article>'+(pilot?helpPanel+'</div>':'')+'<p id="practice-joke-link" class="practice-anecdote-link"'+(lesson.joke?'':' hidden')+'><button class="primary" onclick="switchTab(2)">Перейти к анекдоту</button></p>';
 }
 function renderTaskHelp(){
@@ -559,7 +559,47 @@ function toggleSession(){
   $('field'+active).focus();session=true;$('voice').textContent='';$('mic').textContent='Остановить диктовку';listen();
 }
 var practiceObserver;
+const taskHelpWidthKey='rio-task-help-width';
+function setupTaskHelpResize(){
+  const handle=$('task-help-resize'), panel=$('task-help');
+  if(!handle||!panel)return;
+  const host=panel.parentElement;
+  let preference=null,drag=null;
+  try{const saved=Number(localStorage.getItem(taskHelpWidthKey));if(Number.isFinite(saved)&&saved>0)preference=saved;}catch{}
+  const limits=()=>[280,Math.min(720,Math.floor(window.innerWidth*.68))];
+  const apply=()=>{
+    const [min,max]=limits();
+    const standard=Math.min(480,Math.round(window.innerWidth*.43));
+    const width=Math.max(min,Math.min(max,preference??standard));
+    host.style.setProperty('--task-help-width',width+'px');
+    handle.setAttribute('aria-valuemin',String(min));
+    handle.setAttribute('aria-valuemax',String(max));
+    handle.setAttribute('aria-valuenow',String(width));
+  };
+  const set=(wanted,save=false)=>{
+    const [min,max]=limits();preference=Math.max(min,Math.min(max,Math.round(wanted)));apply();
+    if(save){try{localStorage.setItem(taskHelpWidthKey,String(preference));}catch{}}
+  };
+  handle.onpointerdown=e=>{
+    if(e.button!==0||drag)return;
+    e.preventDefault();handle.focus({preventScroll:true});handle.setPointerCapture(e.pointerId);
+    drag={id:e.pointerId,x:e.clientX,width:panel.getBoundingClientRect().width};
+    handle.classList.add('is-resizing');
+  };
+  handle.onpointermove=e=>{if(drag?.id===e.pointerId)set(drag.width+drag.x-e.clientX);};
+  const finish=e=>{if(drag?.id!==e.pointerId)return;drag=null;handle.classList.remove('is-resizing');if(preference!==null)set(preference,true);};
+  handle.onpointerup=finish;handle.onpointercancel=finish;handle.onlostpointercapture=finish;
+  handle.onkeydown=e=>{
+    const [min,max]=limits(),current=panel.getBoundingClientRect().width;
+    const target={ArrowLeft:current+16,ArrowRight:current-16,Home:min,End:max}[e.key];
+    if(typeof target==='number'){e.preventDefault();set(target,true);}
+  };
+  handle.onresizeapply=apply;
+  apply();
+}
+window.addEventListener('resize',()=>$('task-help-resize')?.onresizeapply?.());
 function setupPracticeHeight(){
+  setupTaskHelpResize();
   practiceObserver?.disconnect();
   const rows=[...document.querySelectorAll('.drill')];if(!rows.length)return;
   const host=rows[0].parentElement;
