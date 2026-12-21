@@ -360,7 +360,8 @@ function renderTaskHelp(){
   const title=rule?.querySelector('.study-heading');
   const example=rule?.querySelector('[data-task-example]');
   const words=lesson.taskHelp[task.rule]?.words||[];
-  body.innerHTML=(intro||example?'<section class="task-help-rule">'+
+  const customRule=lesson.taskHelp[task.rule]?.ruleHtml;
+  body.innerHTML=(customRule?'<section class="task-help-rule">'+customRule+'</section>':intro||example?'<section class="task-help-rule">'+
     (intro?'<h4>'+lesson.sections[0].title+'</h4>'+intro.outerHTML:'')+
     (title?'<h4>'+title.innerHTML+'</h4>':'')+(example?.outerHTML||'')+'</section>':'')
     +(words.length?'<section><h4>Слова</h4>'+dictionary(words)+'</section>':'')
