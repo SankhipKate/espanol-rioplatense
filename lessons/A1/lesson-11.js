@@ -201,7 +201,7 @@ window.RIO_LESSONS[11] = {
       "prompt": "",
       "promptLang": "ru",
       "instruction": "Собеседник спрашивает, где ты работаешь. Ответь: «Я работаю в офисе».",
-      "answer": "Ключ:",
+      "answer": "Trabajo en una oficina.",
       "accepted": [
         "Yo trabajo en una oficina."
       ]
@@ -212,7 +212,7 @@ window.RIO_LESSONS[11] = {
       "prompt": "",
       "promptLang": "ru",
       "instruction": "Спроси знакомого: «Ты изучаешь испанский в школе?»",
-      "answer": "Ключ:",
+      "answer": "¿Estudiás español en la escuela?",
       "accepted": [
         "¿Vos estudiás español en la escuela?",
         "¿Vos estudiás español en el colegio?",
@@ -235,7 +235,7 @@ window.RIO_LESSONS[11] = {
       "prompt": "",
       "promptLang": "ru",
       "instruction": "Спроси одного преподавателя на «вы»: «Вы пользуетесь компьютером на занятии?»",
-      "answer": "Ключ:",
+      "answer": "¿Usa la computadora en clase?",
       "accepted": [
         "¿Usa la computadora en clase?",
         "¿Usted usa la computadora en clase?",
@@ -273,7 +273,7 @@ window.RIO_LESSONS[11] = {
       "prompt": "",
       "promptLang": "ru",
       "instruction": "Расскажи: «Наша преподавательница готовит урок испанского».",
-      "answer": "Ключ:",
+      "answer": "Nuestra profesora prepara una clase de español.",
       "accepted": []
     },
     {
@@ -282,7 +282,7 @@ window.RIO_LESSONS[11] = {
       "prompt": "",
       "promptLang": "ru",
       "instruction": "Скажи о себе и другом человеке: «Мы практикуем испанский дома».",
-      "answer": "Ключ:",
+      "answer": "Practicamos español en casa.",
       "accepted": [
         "Nosotros practicamos español en casa.",
         "Nosotras practicamos español en casa.",
@@ -299,7 +299,7 @@ window.RIO_LESSONS[11] = {
       "prompt": "",
       "promptLang": "ru",
       "instruction": "Скажи: «Мои сёстры заканчивают домашнее задание».",
-      "answer": "Ключ:",
+      "answer": "Mis hermanas terminan la tarea.",
       "accepted": [
         "Mis hermanas terminan su tarea."
       ]
@@ -310,7 +310,7 @@ window.RIO_LESSONS[11] = {
       "prompt": "",
       "promptLang": "ru",
       "instruction": "Спроси двух человек: «Вы работаете в центре?»",
-      "answer": "Ключ:",
+      "answer": "¿Trabajan en el centro?",
       "accepted": [
         "¿Ustedes trabajan en el centro?",
         "¿Trabajan ustedes en el centro?",
