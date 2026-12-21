@@ -101,20 +101,44 @@ window.RIO_COURSES.A2.lessons[1] = {
       "hacer las compras"
     ]
   ],
-  "afterVocabulary": "<p><i lang=\"es-AR\">De lunes a viernes</i> — с понедельника по пятницу. <i lang=\"es-AR\">De</i> указывает на начало периода, <i lang=\"es-AR\">a</i> — на его конец.</p>",
   "etymology": {
     "finde": "fin de semana → finde",
     "por lo general": "in general — в общем",
-    "pasado mañana": "Сначала наступает завтра (mañana), потом оно проходит (pasar) и наступает pasado mañana."
+    "pasado mañana": "Сначала наступает завтра (mañana), потом оно проходит (pasar) и наступает pasado mañana.",
+    "de lunes a viernes": "<i lang=\"es-AR\">de</i> — откуда, <i lang=\"es-AR\">a</i> — куда: от понедельника до пятницы"
   },
   "practiceHints": [
+    [
+      "гулять",
+      "caminar"
+    ],
+    [
+      "гулять по парку",
+      "caminar por el parque"
+    ],
+    [
+      "делать",
+      "hacer"
+    ],
+    [
+      "когда?",
+      "¿cuándo?"
+    ],
     [
       "навестить сестру",
       "visitar a mi hermana"
     ],
     [
-      "гулять по парку",
-      "caminar por el parque"
+      "работать",
+      "trabajar"
+    ],
+    [
+      "сейчас",
+      "ahora"
+    ],
+    [
+      "что?",
+      "¿qué?"
     ]
   ],
   "joke": {

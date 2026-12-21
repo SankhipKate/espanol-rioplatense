@@ -722,7 +722,7 @@ window.RIO_LESSONS[10] = {
       "title": "Возраст мамы: 52",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Тебя спрашивают про маму. Ответь: «Моей маме пятьдесят два лет».",
+      "instruction": "Скажи: «Моей маме пятьдесят два года».",
       "answer": "Mi mamá tiene cincuenta y dos años.",
       "accepted": [
         "Mi madre tiene cincuenta y dos años."
@@ -733,7 +733,7 @@ window.RIO_LESSONS[10] = {
       "title": "Возраст папы: 63",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Моему папе шестьдесят три лет».",
+      "instruction": "Скажи: «Моему папе шестьдесят три года».",
       "answer": "Mi papá tiene sesenta y tres años.",
       "accepted": [
         "Mi padre tiene sesenta y tres años."
@@ -797,7 +797,7 @@ window.RIO_LESSONS[10] = {
       "title": "Возраст бабушки: 100",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "На семейном празднике тебя спрашивают про возраст бабушки. Ответь: «Моей бабушке сто лет».",
+      "instruction": "Ответь: «Моей бабушке сто лет».",
       "answer": "Mi abuela tiene cien años.",
       "accepted": [
         "Tiene cien años.",

@@ -521,7 +521,13 @@ window.RIO_COURSES.A2.lessons[2] = {
         "¿Vas a pagar en efectivo o con tarjeta?",
         "¿Vos con qué vas a pagar, en efectivo o con tarjeta?",
         "¿Con qué pagás, en efectivo o con tarjeta?",
-        "¿Cómo pagás, en efectivo o con tarjeta?"
+        "¿Cómo pagás, en efectivo o con tarjeta?",
+        "¿Con qué vas a pagar, con tarjeta o en efectivo?",
+        "¿Cómo vas a pagar: con tarjeta o en efectivo?",
+        "¿Vas a pagar con tarjeta o en efectivo?",
+        "¿Vos con qué vas a pagar, con tarjeta o en efectivo?",
+        "¿Con qué pagás, con tarjeta o en efectivo?",
+        "¿Cómo pagás, con tarjeta o en efectivo?"
       ]
     },
     {
@@ -607,7 +613,7 @@ window.RIO_COURSES.A2.lessons[2] = {
     {
       "rule": "A2-02-13",
       "prompt": "",
-      "instruction": "Спроси: «До скольких можно отменить бронь?»",
+      "instruction": "Спроси: «До какого времени можно отменить бронь?»",
       "answer": "¿Hasta qué hora puedo cancelar la reserva?",
       "accepted": [
         "¿Hasta qué hora puedo anular la reserva?",
@@ -618,7 +624,7 @@ window.RIO_COURSES.A2.lessons[2] = {
     {
       "rule": "A2-02-14",
       "prompt": "",
-      "instruction": "Спроси: «На сколько человек рассчитан свободный столик?»",
+      "instruction": "Спроси: «На сколько человек свободный столик?»",
       "answer": "¿Para cuántas personas es la mesa disponible?",
       "accepted": [
         "¿Para cuántas personas es la mesa que está libre?",
