@@ -47,7 +47,7 @@ window.RIO_LESSONS[7] = {
           "title": "Подойдёт любая вещь",
           "text": "Если нужна какая-то вещь и подойдёт любая из этой категории, ставь неопределённый артикль.",
           "example": [
-            "Busco una birome.",
+            "Busco una lapicera.",
             "Я ищу шариковую ручку (подойдёт любая)."
           ]
         },
@@ -89,7 +89,7 @@ window.RIO_LESSONS[7] = {
           "title": "Тот самый предмет",
           "text": "Ставь el или la, когда собеседник понимает, о каком предмете речь, даже без слова «этот».",
           "example": [
-            "Busco la birome.",
+            "Busco la lapicera.",
             "Я ищу ручку, о которой мы говорили."
           ]
         },
@@ -133,7 +133,7 @@ window.RIO_LESSONS[7] = {
     },
     {
       "title": "Без артикля",
-      "html": "<!-- study-points:1-5 --><div class=\"future-notes article-determiners-note\"><p><b>Когда артикль не нужен</b></p><p>Указательное слово перед существительным заменяет артикль: <button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button> — «эта фотография». См. <a href=\"https://github.com/SankhipKate/espanol-rioplatense/blob/main/%D0%9F%D0%BB%D0%B0%D0%BD%20A1.md#L45\" target=\"_blank\" rel=\"noopener\" onclick=\"if(window.RIO_COURSES.A1.lessons[23])openLessonSection(event,23,&quot;&quot;)\">A1‑23 «Указательные слова»</a>.</p><p>Когда просто называешь количество, артикль не нужен: <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги». См. <a href=\"https://github.com/SankhipKate/espanol-rioplatense/blob/main/%D0%9F%D0%BB%D0%B0%D0%BD%20A1.md#L21\" target=\"_blank\" rel=\"noopener\" onclick=\"if(window.RIO_COURSES.A1.lessons[10])openLessonSection(event,10,&quot;&quot;)\">A1‑10 «Глагол tener, числительные»</a>.</p><p><b>Сравни:</b> <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги»; <button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button> — «обе книги», о которых уже известно.</p></div>",
+      "html": "<!-- study-points:1-5 --><div class=\"future-notes article-determiners-note\"><p><b>Когда артикль не нужен</b></p><p>Указательное слово перед существительным заменяет артикль: <button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button> — «эта фотография». См. <a href=\"https://github.com/SankhipKate/espanol-rioplatense/blob/main/%D0%9F%D0%BB%D0%B0%D0%BD%20A1.md#L47\" target=\"_blank\" rel=\"noopener\" onclick=\"if(window.RIO_COURSES.A1.lessons[24])openLessonSection(event,24,&quot;&quot;)\">A1‑24 «Указательные слова»</a>.</p><p>Когда просто называешь количество, артикль не нужен: <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги». См. <a href=\"https://github.com/SankhipKate/espanol-rioplatense/blob/main/%D0%9F%D0%BB%D0%B0%D0%BD%20A1.md#L21\" target=\"_blank\" rel=\"noopener\" onclick=\"if(window.RIO_COURSES.A1.lessons[10])openLessonSection(event,10,&quot;&quot;)\">A1‑10 «Глагол tener, числительные»</a>.</p><p><b>Сравни:</b> <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги»; <button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button> — «обе книги», о которых уже известно.</p></div>",
       "studyPoints": [
         {
           "id": "A1-07-10",
@@ -290,7 +290,7 @@ window.RIO_LESSONS[7] = {
     ],
     [
       "шариковая ручка (Арг.)",
-      "birome"
+      "lapicera"
     ],
     [
       "эмпанада",
@@ -521,7 +521,7 @@ window.RIO_LESSONS[7] = {
   ],
   "taskHelp": {
     "A1-07-01": {
-      "ruleHtml": "<h4>Подойдёт любая вещь</h4><p class=\"study-explanation\">Если нужна какая-то вещь и подойдёт любая из этой категории, ставь неопределённый артикль.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Busco una birome.</button><br><span class=\"ru\">Я ищу шариковую ручку (подойдёт любая).</span></p>",
+      "ruleHtml": "<h4>Подойдёт любая вещь</h4><p class=\"study-explanation\">Если нужна какая-то вещь и подойдёт любая из этой категории, ставь неопределённый артикль.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Busco una lapicera.</button><br><span class=\"ru\">Я ищу шариковую ручку (подойдёт любая).</span></p>",
       "words": [
         [
           "карандаш",
@@ -561,7 +561,7 @@ window.RIO_LESSONS[7] = {
       ]
     },
     "A1-07-05": {
-      "ruleHtml": "<h4>Тот самый предмет</h4><p class=\"study-explanation\">Ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">la</button>, когда собеседник понимает, о каком предмете речь, даже без слова «этот».</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Busco la birome.</button><br><span class=\"ru\">Я ищу ручку, о которой мы говорили.</span></p>",
+      "ruleHtml": "<h4>Тот самый предмет</h4><p class=\"study-explanation\">Ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">la</button>, когда собеседник понимает, о каком предмете речь, даже без слова «этот».</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Busco la lapicera.</button><br><span class=\"ru\">Я ищу ручку, о которой мы говорили.</span></p>",
       "words": [
         [
           "фотография",
