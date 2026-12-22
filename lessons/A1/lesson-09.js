@@ -113,3 +113,150 @@ window.RIO_LESSONS[9] = {
     ['ремень','cinturón']
   ]
 };
+
+// Связь с подсказками отдельных заданий (v127).
+(function(lesson){
+  lesson.tasks.forEach((task,i)=>{task.rule='A1-09-'+String(i+1).padStart(2,'0')});
+  lesson.taskHelp = {
+  "A1-09-01": {
+    "ruleHtml": "<h4>Цифры от 0 до 9</h4><table class=\"reference-table lesson07-digits\"><tbody><tr><td>0</td><td><button class=\"es\" lang=\"es-AR\">cero</button></td></tr><tr><td>1</td><td><button class=\"es\" lang=\"es-AR\">uno</button></td></tr><tr><td>2</td><td><button class=\"es\" lang=\"es-AR\">dos</button></td></tr><tr><td>3</td><td><button class=\"es\" lang=\"es-AR\">tres</button></td></tr><tr><td>4</td><td><button class=\"es\" lang=\"es-AR\">cuatro</button></td></tr></tbody></table>",
+    "words": []
+  },
+  "A1-09-02": {
+    "ruleHtml": "<h4>Цифры от 0 до 9</h4><table class=\"reference-table lesson07-digits\"><tbody><tr><td>5</td><td><button class=\"es\" lang=\"es-AR\">cinco</button></td></tr><tr><td>6</td><td><button class=\"es\" lang=\"es-AR\">seis</button></td></tr><tr><td>7</td><td><button class=\"es\" lang=\"es-AR\">siete</button></td></tr><tr><td>8</td><td><button class=\"es\" lang=\"es-AR\">ocho</button></td></tr><tr><td>9</td><td><button class=\"es\" lang=\"es-AR\">nueve</button></td></tr></tbody></table>",
+    "words": []
+  },
+  "A1-09-03": {
+    "ruleHtml": "<h4>Электронная почта и документы</h4><p>Знак <button class=\"es\" lang=\"es-AR\">@</button> в адресе электронной почты называется <button class=\"es\" lang=\"es-AR\">arroba</button>; точка — <button class=\"es\" lang=\"es-AR\">punto</button>. Например:</p><p><button class=\"es\" lang=\"es-AR\">lola.rios@gmail.com</button><br><button class=\"es\" lang=\"es-AR\">lola, punto, rios, arroba, gmail, punto, com</button></p><h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">mi número</button></td><td><button class=\"es\" lang=\"es-AR\">mis documentos</button></td></tr></tbody></table>",
+    "words": [
+      [
+        "адрес электронной почты",
+        "correo electrónico"
+      ],
+      [
+        "точка",
+        "punto"
+      ],
+      [
+        "знак @",
+        "arroba"
+      ]
+    ]
+  },
+  "A1-09-04": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">mi número</button></td><td><button class=\"es\" lang=\"es-AR\">mis documentos</button></td></tr></tbody></table>",
+    "words": [
+      [
+        "паспорт",
+        "pasaporte"
+      ]
+    ]
+  },
+  "A1-09-05": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">mi número</button></td><td><button class=\"es\" lang=\"es-AR\">mis documentos</button></td></tr></tbody></table>",
+    "words": [
+      [
+        "документ",
+        "documento"
+      ]
+    ]
+  },
+  "A1-09-06": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">tu número</button></td><td><button class=\"es\" lang=\"es-AR\">tus documentos</button></td></tr></tbody></table>",
+    "words": [
+      [
+        "мобильный (сотовый) телефон",
+        "celular"
+      ]
+    ]
+  },
+  "A1-09-07": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">tu número</button></td><td><button class=\"es\" lang=\"es-AR\">tus documentos</button></td></tr></tbody></table>",
+    "words": [
+      [
+        "телефон",
+        "teléfono"
+      ]
+    ]
+  },
+  "A1-09-08": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">su número</button></td><td><button class=\"es\" lang=\"es-AR\">sus documentos</button></td></tr></tbody></table><p>Формы <button class=\"es\" lang=\"es-AR\">su</button> и <button class=\"es\" lang=\"es-AR\">sus</button> могут относиться к нему, к ней, к Вам, к ним или к вам. Кто именно владелец, понятно из контекста. Форма также зависит от числа предметов: <button class=\"es\" lang=\"es-AR\">su número</button> — один номер, <button class=\"es\" lang=\"es-AR\">sus documentos</button> — несколько документов. С несколькими владельцами используются формы <button class=\"es\" lang=\"es-AR\">nuestro</button>, <button class=\"es\" lang=\"es-AR\">nuestra</button>, <button class=\"es\" lang=\"es-AR\">nuestros</button> и <button class=\"es\" lang=\"es-AR\">nuestras</button>; они согласуются с предметом по роду и числу.</p>",
+    "words": [
+      [
+        "номер",
+        "número"
+      ]
+    ]
+  },
+  "A1-09-09": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">su número</button></td><td><button class=\"es\" lang=\"es-AR\">sus documentos</button></td></tr></tbody></table><p>Формы <button class=\"es\" lang=\"es-AR\">su</button> и <button class=\"es\" lang=\"es-AR\">sus</button> могут относиться к нему, к ней, к Вам, к ним или к вам. Кто именно владелец, понятно из контекста. Форма также зависит от числа предметов: <button class=\"es\" lang=\"es-AR\">su número</button> — один номер, <button class=\"es\" lang=\"es-AR\">sus documentos</button> — несколько документов. С несколькими владельцами используются формы <button class=\"es\" lang=\"es-AR\">nuestro</button>, <button class=\"es\" lang=\"es-AR\">nuestra</button>, <button class=\"es\" lang=\"es-AR\">nuestros</button> и <button class=\"es\" lang=\"es-AR\">nuestras</button>; они согласуются с предметом по роду и числу.</p>",
+    "words": [
+      [
+        "документ",
+        "documento"
+      ]
+    ]
+  },
+  "A1-09-10": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">nuestro número</button><br><button class=\"es\" lang=\"es-AR\">nuestra dirección</button></td><td><button class=\"es\" lang=\"es-AR\">nuestros documentos</button><br><button class=\"es\" lang=\"es-AR\">nuestras direcciones</button></td></tr></tbody></table><p>Формы <button class=\"es\" lang=\"es-AR\">su</button> и <button class=\"es\" lang=\"es-AR\">sus</button> могут относиться к нему, к ней, к Вам, к ним или к вам. Кто именно владелец, понятно из контекста. Форма также зависит от числа предметов: <button class=\"es\" lang=\"es-AR\">su número</button> — один номер, <button class=\"es\" lang=\"es-AR\">sus documentos</button> — несколько документов. С несколькими владельцами используются формы <button class=\"es\" lang=\"es-AR\">nuestro</button>, <button class=\"es\" lang=\"es-AR\">nuestra</button>, <button class=\"es\" lang=\"es-AR\">nuestros</button> и <button class=\"es\" lang=\"es-AR\">nuestras</button>; они согласуются с предметом по роду и числу.</p>",
+    "words": [
+      [
+        "адрес электронной почты",
+        "correo electrónico"
+      ]
+    ]
+  },
+  "A1-09-11": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">nuestro número</button><br><button class=\"es\" lang=\"es-AR\">nuestra dirección</button></td><td><button class=\"es\" lang=\"es-AR\">nuestros documentos</button><br><button class=\"es\" lang=\"es-AR\">nuestras direcciones</button></td></tr></tbody></table><p>Формы <button class=\"es\" lang=\"es-AR\">su</button> и <button class=\"es\" lang=\"es-AR\">sus</button> могут относиться к нему, к ней, к Вам, к ним или к вам. Кто именно владелец, понятно из контекста. Форма также зависит от числа предметов: <button class=\"es\" lang=\"es-AR\">su número</button> — один номер, <button class=\"es\" lang=\"es-AR\">sus documentos</button> — несколько документов. С несколькими владельцами используются формы <button class=\"es\" lang=\"es-AR\">nuestro</button>, <button class=\"es\" lang=\"es-AR\">nuestra</button>, <button class=\"es\" lang=\"es-AR\">nuestros</button> и <button class=\"es\" lang=\"es-AR\">nuestras</button>; они согласуются с предметом по роду и числу.</p>",
+    "words": [
+      [
+        "адрес",
+        "dirección"
+      ]
+    ]
+  },
+  "A1-09-12": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">nuestro número</button><br><button class=\"es\" lang=\"es-AR\">nuestra dirección</button></td><td><button class=\"es\" lang=\"es-AR\">nuestros documentos</button><br><button class=\"es\" lang=\"es-AR\">nuestras direcciones</button></td></tr></tbody></table><p>Формы <button class=\"es\" lang=\"es-AR\">su</button> и <button class=\"es\" lang=\"es-AR\">sus</button> могут относиться к нему, к ней, к Вам, к ним или к вам. Кто именно владелец, понятно из контекста. Форма также зависит от числа предметов: <button class=\"es\" lang=\"es-AR\">su número</button> — один номер, <button class=\"es\" lang=\"es-AR\">sus documentos</button> — несколько документов. С несколькими владельцами используются формы <button class=\"es\" lang=\"es-AR\">nuestro</button>, <button class=\"es\" lang=\"es-AR\">nuestra</button>, <button class=\"es\" lang=\"es-AR\">nuestros</button> и <button class=\"es\" lang=\"es-AR\">nuestras</button>; они согласуются с предметом по роду и числу.</p>",
+    "words": [
+      [
+        "паспорт",
+        "pasaporte"
+      ]
+    ]
+  },
+  "A1-09-13": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">nuestro número</button><br><button class=\"es\" lang=\"es-AR\">nuestra dirección</button></td><td><button class=\"es\" lang=\"es-AR\">nuestros documentos</button><br><button class=\"es\" lang=\"es-AR\">nuestras direcciones</button></td></tr></tbody></table><p>Формы <button class=\"es\" lang=\"es-AR\">su</button> и <button class=\"es\" lang=\"es-AR\">sus</button> могут относиться к нему, к ней, к Вам, к ним или к вам. Кто именно владелец, понятно из контекста. Форма также зависит от числа предметов: <button class=\"es\" lang=\"es-AR\">su número</button> — один номер, <button class=\"es\" lang=\"es-AR\">sus documentos</button> — несколько документов. С несколькими владельцами используются формы <button class=\"es\" lang=\"es-AR\">nuestro</button>, <button class=\"es\" lang=\"es-AR\">nuestra</button>, <button class=\"es\" lang=\"es-AR\">nuestros</button> и <button class=\"es\" lang=\"es-AR\">nuestras</button>; они согласуются с предметом по роду и числу.</p>",
+    "words": [
+      [
+        "адрес",
+        "dirección"
+      ]
+    ]
+  },
+  "A1-09-14": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">su número</button></td><td><button class=\"es\" lang=\"es-AR\">sus documentos</button></td></tr></tbody></table><p>Формы <button class=\"es\" lang=\"es-AR\">su</button> и <button class=\"es\" lang=\"es-AR\">sus</button> могут относиться к нему, к ней, к Вам, к ним или к вам. Кто именно владелец, понятно из контекста. Форма также зависит от числа предметов: <button class=\"es\" lang=\"es-AR\">su número</button> — один номер, <button class=\"es\" lang=\"es-AR\">sus documentos</button> — несколько документов. С несколькими владельцами используются формы <button class=\"es\" lang=\"es-AR\">nuestro</button>, <button class=\"es\" lang=\"es-AR\">nuestra</button>, <button class=\"es\" lang=\"es-AR\">nuestros</button> и <button class=\"es\" lang=\"es-AR\">nuestras</button>; они согласуются с предметом по роду и числу.</p>",
+    "words": [
+      [
+        "номер",
+        "número"
+      ]
+    ]
+  },
+  "A1-09-15": {
+    "ruleHtml": "<h4>Притяжательные слова</h4><p>Притяжательное слово ставится перед существительным: <button class=\"es\" lang=\"es-AR\">mi número</button> — «мой номер», <button class=\"es\" lang=\"es-AR\">mis documentos</button> — «мои документы». Оно указывает, кому принадлежит предмет.</p><table class=\"reference-table\"><thead><tr><th>Владелец</th><th>Один предмет</th><th>Несколько предметов</th></tr></thead><tbody><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">su número</button></td><td><button class=\"es\" lang=\"es-AR\">sus documentos</button></td></tr></tbody></table><p>Формы <button class=\"es\" lang=\"es-AR\">su</button> и <button class=\"es\" lang=\"es-AR\">sus</button> могут относиться к нему, к ней, к Вам, к ним или к вам. Кто именно владелец, понятно из контекста. Форма также зависит от числа предметов: <button class=\"es\" lang=\"es-AR\">su número</button> — один номер, <button class=\"es\" lang=\"es-AR\">sus documentos</button> — несколько документов. С несколькими владельцами используются формы <button class=\"es\" lang=\"es-AR\">nuestro</button>, <button class=\"es\" lang=\"es-AR\">nuestra</button>, <button class=\"es\" lang=\"es-AR\">nuestros</button> и <button class=\"es\" lang=\"es-AR\">nuestras</button>; они согласуются с предметом по роду и числу.</p>",
+    "words": [
+      [
+        "документ",
+        "documento"
+      ]
+    ]
+  }
+};
+  lesson.sections[0].html=lesson.sections[0].html.replace("<tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">mi número</button></td><td><button class=\"es\" lang=\"es-AR\">mis documentos</button></td></tr>","<tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">mi número</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-04\">04</small></td><td><button class=\"es\" lang=\"es-AR\">mis documentos</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-05\">05</small></td></tr>");
+  lesson.sections[0].html=lesson.sections[0].html.replace("<tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">tu número</button></td><td><button class=\"es\" lang=\"es-AR\">tus documentos</button></td></tr>","<tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">tu número</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-06\">06</small></td><td><button class=\"es\" lang=\"es-AR\">tus documentos</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-07\">07</small></td></tr>");
+  lesson.sections[0].html=lesson.sections[0].html.replace("<tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">su número</button></td><td><button class=\"es\" lang=\"es-AR\">sus documentos</button></td></tr>","<tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">su número</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-08\">08</small></td><td><button class=\"es\" lang=\"es-AR\">sus documentos</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-09\">09</small></td></tr>");
+  lesson.sections[0].html=lesson.sections[0].html.replace("<tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">nuestro número</button><br><button class=\"es\" lang=\"es-AR\">nuestra dirección</button></td><td><button class=\"es\" lang=\"es-AR\">nuestros documentos</button><br><button class=\"es\" lang=\"es-AR\">nuestras direcciones</button></td></tr>","<tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">nuestro número</button><br><button class=\"es\" lang=\"es-AR\">nuestra dirección</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-10\">10</small> <small class=\"conjugation-mark\" aria-label=\"A1-09-11\">11</small></td><td><button class=\"es\" lang=\"es-AR\">nuestros documentos</button><br><button class=\"es\" lang=\"es-AR\">nuestras direcciones</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-12\">12</small> <small class=\"conjugation-mark\" aria-label=\"A1-09-13\">13</small></td></tr>");
+  lesson.sections[0].html=lesson.sections[0].html.replace("<tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">su número</button></td><td><button class=\"es\" lang=\"es-AR\">sus documentos</button></td></tr>","<tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">su número</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-14\">14</small></td><td><button class=\"es\" lang=\"es-AR\">sus documentos</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-15\">15</small></td></tr>");
+  lesson.sections[1].html=lesson.sections[1].html.replace("<tr><td>0</td><td><button class=\"es\" lang=\"es-AR\">cero</button></td><td>5</td><td><button class=\"es\" lang=\"es-AR\">cinco</button></td></tr>","<tr><td>0</td><td><button class=\"es\" lang=\"es-AR\">cero</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-01\">01</small></td><td>5</td><td><button class=\"es\" lang=\"es-AR\">cinco</button> <small class=\"conjugation-mark\" aria-label=\"A1-09-02\">02</small></td></tr>");
+  lesson.sections[2].html=lesson.sections[2].html.replace("<p>Знак <button class=\"es\" lang=\"es-AR\">@</button> в адресе электронной почты называется <button class=\"es\" lang=\"es-AR\">arroba</button>; точка — <button class=\"es\" lang=\"es-AR\">punto</button>. Например:</p>","<div class=\"study-mark\"><span>A1-09-03</span></div><p>Знак <button class=\"es\" lang=\"es-AR\">@</button> в адресе электронной почты называется <button class=\"es\" lang=\"es-AR\">arroba</button>; точка — <button class=\"es\" lang=\"es-AR\">punto</button>. Например:</p>");
+})(window.RIO_LESSONS[9]);

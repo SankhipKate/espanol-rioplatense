@@ -130,3 +130,61 @@ window.RIO_LESSONS[2].footnotes={"dialogue":[[16,"Возвратные глаг�
 
 
 window.RIO_LESSONS[2].tasks[9].accepted = [...(window.RIO_LESSONS[2].tasks[9].accepted || []), "Es un nombre."];
+
+// Unified per-task hints: original theory, task prompts and answer keys preserved.
+{
+  const lessonNo=2,l=window.RIO_LESSONS[lessonNo];
+
+  const es=text=>'<button class="es" lang="es-AR">'+text+'</button>';
+  const id=n=>'A1-'+String(lessonNo).padStart(2,'0')+'-'+String(n).padStart(2,'0');
+  const hints={};
+  const fromVocab=(...keys)=>keys.map(key=>{
+    const row=available.find(w=>w[1]===key);
+    if(!row)throw Error('Unknown hint word: '+key);
+    return row.slice(0,2);
+  });
+  const add=(n,ruleHtml,words=[])=>{
+    const code=id(n);l.tasks[n-1].rule=code;hints[code]={...(ruleHtml?{ruleHtml}:{}),words};
+  };
+  const ex=([sp,ru])=>'<p class="study-example">'+es(sp)+'<br><span class="ru">'+ru+'</span></p>';
+  const dialog=n=>ex(l.dialogue[n].slice(1));
+  const example=n=>ex(l.examples[n]);
+  const ids=(...ns)=>ns.map(id);
+  const mark=(...ns)=>'<small class="conjugation-mark" aria-label="'+ids(...ns).join(', ')+'">'+ns.map(n=>String(n).padStart(2,'0')).join(' · ')+'</small>';
+  l.taskHelp=hints;
+
+  const available=[...l.practiceVocabulary,...l.practiceHints,['как тебя зовут?','¿Cómo te llamás?'],['меня зовут…','Me llamo…']];
+  const alphabet=(...letters)=>'<table class="reference-table alphabet-table"><tr><th>Буква</th><th>Название</th></tr>'+alphabet02.filter(([letter])=>letters.includes(letter)).map(([letter,name,variants])=>'<tr><td>'+letter02(letter,name)+'</td><td>'+names02(name,variants)+'</td></tr>').join('')+'</table>';
+  add(1,'',fromVocab('¿Cómo te llamás?','Me llamo…'));
+  add(2,dialog(0),fromVocab('Me llamo…'));
+  add(3,example(0),fromVocab('¿Cómo se escribe?','nombre'));
+  add(4,example(1)+alphabet('l','o','a'),fromVocab('Se escribe…'));
+  add(5,dialog(3),fromVocab('apellido'));
+  add(6,example(2),fromVocab('apellido'));
+  add(7,example(0),fromVocab('¿Cómo se escribe?','apellido'));
+  add(8,example(1)+alphabet('p','e','ñ','a'),fromVocab('Se escribe…'));
+  add(9,dialog(0),fromVocab('Me llamo…'));
+  add(10,'',fromVocab('nombre','apellido'));
+  add(11,example(1)+alphabet('h','u','g','o'),fromVocab('Se escribe…'));
+  add(12,example(1)+alphabet('j','u','g','o'),fromVocab('palabra','Se escribe…'));
+  add(13,alphabet('u','v','w'));
+  add(14,alphabet('v','w','x'));
+  add(15,alphabet('x','y','z'));
+  add(16,alphabet('x','y','z'));
+  add(17,alphabet('x','y','z'));
+  add(18,'',fromVocab('escuchar','leer'));
+  add(19,'',fromVocab('leer','escuchar'));
+  add(20,'',fromVocab('escribir','leer'));
+  add(21,example(3),fromVocab('tilde'));
+  l.hintStudyMarks={
+    dialogueRows:{0:ids(1,2,9),1:ids(3),2:ids(4),3:ids(5),4:ids(8)},
+    exampleRows:{0:ids(7),1:ids(11,12),2:ids(6),3:ids(21)},
+    vocabularyRows:{'nombre':ids(10),'escuchar':ids(18),'leer':ids(19),'escribir':ids(20)}
+  };
+  const lettersMarked={v:13,w:14,x:15,y:16,z:17};
+  // Preserve table, names, variants and pronunciation buttons; mark only the letters whose names are trained.
+  l.sections[0].html=l.sections[0].html.replace(/<tr><td><button class="es" lang="es-AR" data-say="[^"]+">([a-zñ])<\/button><\/td><td>[\s\S]*?<\/td><\/tr>/g,(row,letter)=>{
+    const n=lettersMarked[letter];return n?row.replace('</td></tr>',mark(n)+'</td></tr>'):row;
+  });
+
+}

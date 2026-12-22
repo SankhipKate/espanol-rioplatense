@@ -88,3 +88,47 @@ window.RIO_LESSONS[1].history = {
 };
 
 window.RIO_LESSONS[1].tasks[14].accepted = [...(window.RIO_LESSONS[1].tasks[14].accepted || []), "Chao."];
+
+// Unified per-task hints: original theory, task prompts and answer keys preserved.
+{
+  const lessonNo=1,l=window.RIO_LESSONS[lessonNo];
+
+  const es=text=>'<button class="es" lang="es-AR">'+text+'</button>';
+  const id=n=>'A1-'+String(lessonNo).padStart(2,'0')+'-'+String(n).padStart(2,'0');
+  const hints={};
+  const fromVocab=(...keys)=>keys.map(key=>{
+    const row=available.find(w=>w[1]===key);
+    if(!row)throw Error('Unknown hint word: '+key);
+    return row.slice(0,2);
+  });
+  const add=(n,ruleHtml,words=[])=>{
+    const code=id(n);l.tasks[n-1].rule=code;hints[code]={...(ruleHtml?{ruleHtml}:{}),words};
+  };
+  const ex=([sp,ru])=>'<p class="study-example">'+es(sp)+'<br><span class="ru">'+ru+'</span></p>';
+  const dialog=n=>ex(l.dialogue[n].slice(1));
+  const example=n=>ex(l.examples[n]);
+  const ids=(...ns)=>ns.map(id);
+  const mark=(...ns)=>'<small class="conjugation-mark" aria-label="'+ids(...ns).join(', ')+'">'+ns.map(n=>String(n).padStart(2,'0')).join(' · ')+'</small>';
+  l.taskHelp=hints;
+
+  const available=l.practiceVocabulary;
+  const conjugation='<table class="reference-table"><tr><th>Местоимение</th><th>Форма</th></tr>'+l.sections[0].conjugation.map(([p,v])=>'<tr><td>'+p+'</td><td>'+es(v)+'</td></tr>').join('')+'</table>';
+  for(let n=1;n<=8;n++)add(n,conjugation);
+  add(9,'',fromVocab('buen día / buenos días','hola'));
+  add(10,'',fromVocab('hola','buen día / buenos días'));
+  add(11,'',fromVocab('mucho gusto','igualmente'));
+  add(12,'',fromVocab('igualmente','mucho gusto'));
+  add(13,'',fromVocab('buenas tardes','buen día / buenos días','buenas noches'));
+  add(14,'',fromVocab('buenas noches','buenas tardes'));
+  add(15,'',fromVocab('chau','adiós'));
+  add(16,'',fromVocab('adiós','chau'));
+  add(17,'',fromVocab('hasta mañana','hasta el lunes'));
+  add(18,'',fromVocab('hasta el lunes','hasta mañana'));
+  add(19,'',fromVocab('¿Cómo te llamás?','Me llamo…'));
+  add(20,'',fromVocab('Me llamo…'));
+  l.hintStudyMarks={
+    conjugationRows:{0:ids(1,6),1:ids(2),2:ids(3,7),3:ids(4,8),4:ids(5)},
+    vocabularyRows:{'buen día / buenos días':ids(9),'hola':ids(10),'mucho gusto':ids(11),'igualmente':ids(12),'buenas tardes':ids(13),'buenas noches':ids(14),'chau':ids(15),'adiós':ids(16),'hasta mañana':ids(17),'hasta el lunes':ids(18),'¿Cómo te llamás?':ids(19),'Me llamo…':ids(20)}
+  };
+
+}

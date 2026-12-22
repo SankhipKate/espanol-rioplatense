@@ -184,7 +184,8 @@ window.RIO_COURSES.A2.lessons[1] = {
       "accepted": [
         "¿Cuándo trabajás vos?",
         "¿Vos cuándo trabajás?"
-      ]
+      ],
+      "rule": "A2-01-01"
     },
     {
       "prompt": "¿Cuándo trabajás?",
@@ -195,7 +196,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "Yo trabajo de lunes a viernes.",
         "De lunes a viernes trabajo.",
         "De lunes a viernes yo trabajo."
-      ]
+      ],
+      "rule": "A2-01-02"
     },
     {
       "prompt": "",
@@ -210,7 +212,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "Por lo general, ¿qué hacés a esta hora?",
         "¿Por lo general qué hacés a esta hora?",
         "Por lo general, ¿qué hacés vos a esta hora?"
-      ]
+      ],
+      "rule": "A2-01-03"
     },
     {
       "prompt": "¿Qué hacés por lo general a esta hora?",
@@ -229,7 +232,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "A esta hora por lo general trabajo, pero hoy tengo un día libre.",
         "Por lo general trabajo a esta hora, pero hoy tengo un día libre.",
         "Normalmente trabajo a esta hora, pero hoy tengo un día libre."
-      ]
+      ],
+      "rule": "A2-01-04"
     },
     {
       "prompt": "",
@@ -241,7 +245,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "¿Qué estás haciendo en este momento?",
         "¿Qué hacés ahora?",
         "¿Qué estás haciendo ahora mismo?"
-      ]
+      ],
+      "rule": "A2-01-05"
     },
     {
       "prompt": "¿Qué estás haciendo ahora?",
@@ -252,7 +257,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "Ahora estoy haciendo un trámite.",
         "Yo estoy haciendo un trámite.",
         "Estoy haciendo un trámite ahora."
-      ]
+      ],
+      "rule": "A2-01-06"
     },
     {
       "prompt": "",
@@ -263,7 +269,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "¿Ahora estás haciendo las compras?",
         "¿Estás haciendo las compras en este momento?",
         "¿Vos estás haciendo las compras ahora?"
-      ]
+      ],
+      "rule": "A2-01-07"
     },
     {
       "prompt": "¿Estás haciendo las compras ahora?",
@@ -276,7 +283,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "No, voy a hacer las compras después de almorzar.",
         "No, después de almorzar voy a hacer las compras.",
         "No, voy a hacer las compras después del almuerzo."
-      ]
+      ],
+      "rule": "A2-01-08"
     },
     {
       "prompt": "",
@@ -286,7 +294,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "¿Qué vas a hacer vos pasado mañana?",
         "¿Qué vas a hacer pasado mañana vos?",
         "¿Pasado mañana qué vas a hacer?"
-      ]
+      ],
+      "rule": "A2-01-09"
     },
     {
       "prompt": "¿Qué vas a hacer pasado mañana?",
@@ -297,7 +306,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "Yo voy a visitar a mi hermana.",
         "Pasado mañana voy a visitar a mi hermana.",
         "Voy a visitar a mi hermana pasado mañana."
-      ]
+      ],
+      "rule": "A2-01-10"
     },
     {
       "prompt": "",
@@ -336,7 +346,8 @@ window.RIO_COURSES.A2.lessons[1] = {
         "¿El fin de semana van a pasear por el parque?",
         "¿El finde van a pasear en el parque?",
         "¿El fin de semana van a pasear en el parque?"
-      ]
+      ],
+      "rule": "A2-01-11"
     },
     {
       "prompt": "¿Van a caminar por el parque el finde?",
@@ -349,13 +360,14 @@ window.RIO_COURSES.A2.lessons[1] = {
         "Sí, vamos a pasear el sábado a las cuatro.",
         "Sí, vamos a caminar por el parque el sábado a las cuatro.",
         "Sí, el sábado vamos a caminar a las cuatro."
-      ]
+      ],
+      "rule": "A2-01-12"
     }
   ],
   "sections": [
     {
       "title": "Как выбрать форму",
-      "html": "<h3>Обычно так бывает → настоящее время</h3><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p><h3>Действие происходит прямо сейчас → estar + герундий</h3><p><button class=\"es\" lang=\"es-AR\">Estoy haciendo las compras.</button><br><span class=\"ru\">Я сейчас делаю покупки.</span></p><h3>Действие ещё впереди, но уже есть план → ir a + инфинитив</h3><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\" data-verb-paradigm><thead><tr><th>Кто</th><th>Обычно</th><th>В процессе</th><th>План</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td><td><i>estar</i> + герундий</td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button class=\"es\" lang=\"es-AR\">estoy trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button class=\"es\" lang=\"es-AR\">estás trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button class=\"es\" lang=\"es-AR\">está trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button class=\"es\" lang=\"es-AR\">estamos trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button class=\"es\" lang=\"es-AR\">están trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table><p>Сравни:</p><ul><li><button class=\"es\" lang=\"es-AR\">los sábados</button> — <span class=\"ru\">«по субботам»</span></li><li><button class=\"es\" lang=\"es-AR\">el sábado</button> — <span class=\"ru\">«в субботу», про один день</span></li></ul><p>Слово времени помогает, но не решает за тебя:</p><ul><li><button class=\"es\" lang=\"es-AR\">Ahora estoy trabajando.</button> — <span class=\"ru\">«Я сейчас работаю».</span></li><li><button class=\"es\" lang=\"es-AR\">Ahora voy a trabajar.</button> — <span class=\"ru\">«Сейчас начну работать».</span></li></ul>"
+      "html": "<div class=\"study-point\" tabindex=\"-1\"><div class=\"study-mark\"><span><span id=\"rule-A2-01-01\" hidden></span><span id=\"rule-A2-01-02\" hidden></span><span id=\"rule-A2-01-03\" hidden></span><span id=\"rule-A2-01-04\" hidden></span>01–04</span></div><div data-task-example class=\"study-lead\"><h3>Обычно так бывает → настоящее время</h3><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\"><div class=\"study-mark\"><span><span id=\"rule-A2-01-05\" hidden></span><span id=\"rule-A2-01-06\" hidden></span><span id=\"rule-A2-01-07\" hidden></span>05–07</span></div><div data-task-example class=\"study-lead\"><h3>Действие происходит прямо сейчас → estar + герундий</h3><p><button class=\"es\" lang=\"es-AR\">Estoy haciendo las compras.</button><br><span class=\"ru\">Я сейчас делаю покупки.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\"><div class=\"study-mark\"><span><span id=\"rule-A2-01-08\" hidden></span><span id=\"rule-A2-01-09\" hidden></span><span id=\"rule-A2-01-10\" hidden></span><span id=\"rule-A2-01-11\" hidden></span><span id=\"rule-A2-01-12\" hidden></span>08–12</span></div><div data-task-example class=\"study-lead\"><h3>Действие ещё впереди, но уже есть план → ir a + инфинитив</h3><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p></div></div><table class=\"reference-table\" data-verb-paradigm><thead><tr><th>Кто</th><th>Обычно</th><th>В процессе</th><th>План</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td><td><i>estar</i> + герундий</td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button class=\"es\" lang=\"es-AR\">estoy trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button class=\"es\" lang=\"es-AR\">estás trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button class=\"es\" lang=\"es-AR\">está trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button class=\"es\" lang=\"es-AR\">estamos trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button class=\"es\" lang=\"es-AR\">están trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table><p>Сравни:</p><ul><li><button class=\"es\" lang=\"es-AR\">los sábados</button> — <span class=\"ru\">«по субботам»</span></li><li><button class=\"es\" lang=\"es-AR\">el sábado</button> — <span class=\"ru\">«в субботу», про один день</span></li></ul><p>Слово времени помогает, но не решает за тебя:</p><ul><li><button class=\"es\" lang=\"es-AR\">Ahora estoy trabajando.</button> — <span class=\"ru\">«Я сейчас работаю».</span></li><li><button class=\"es\" lang=\"es-AR\">Ahora voy a trabajar.</button> — <span class=\"ru\">«Сейчас начну работать».</span></li></ul>"
     }
   ],
   "reference": {
@@ -395,7 +407,189 @@ window.RIO_COURSES.A2.lessons[1] = {
       "ходить за покупками",
       "hacer las compras"
     ]
-  ]
+  ],
+  "taskHelp": {
+    "A2-01-01": {
+      "ruleHtml": "<h4>Обычно так бывает → настоящее время</h4><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Обычно</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td></tr></tbody></table>",
+      "words": [
+        [
+          "когда?",
+          "¿cuándo?"
+        ],
+        [
+          "работать",
+          "trabajar"
+        ]
+      ]
+    },
+    "A2-01-02": {
+      "ruleHtml": "<h4>Обычно так бывает → настоящее время</h4><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Обычно</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td></tr></tbody></table>",
+      "words": [
+        [
+          "работать",
+          "trabajar"
+        ],
+        [
+          "с понедельника по пятницу",
+          "de lunes a viernes"
+        ]
+      ]
+    },
+    "A2-01-03": {
+      "ruleHtml": "<h4>Обычно так бывает → настоящее время</h4><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Обычно</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td></tr></tbody></table>",
+      "words": [
+        [
+          "что?",
+          "¿qué?"
+        ],
+        [
+          "делать",
+          "hacer"
+        ],
+        [
+          "как правило, обычно",
+          "por lo general"
+        ],
+        [
+          "в это время",
+          "a esta hora"
+        ]
+      ]
+    },
+    "A2-01-04": {
+      "ruleHtml": "<h4>Обычно так бывает → настоящее время</h4><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Обычно</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td></tr></tbody></table>",
+      "words": [
+        [
+          "как правило, обычно",
+          "por lo general"
+        ],
+        [
+          "в это время",
+          "a esta hora"
+        ],
+        [
+          "работать",
+          "trabajar"
+        ],
+        [
+          "сегодня",
+          "hoy"
+        ],
+        [
+          "выходной день",
+          "día libre"
+        ]
+      ]
+    },
+    "A2-01-05": {
+      "ruleHtml": "<h4>Действие происходит прямо сейчас → estar + герундий</h4><p><button class=\"es\" lang=\"es-AR\">Estoy haciendo las compras.</button><br><span class=\"ru\">Я сейчас делаю покупки.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>В процессе</th></tr></thead><tbody><tr><td></td><td><i>estar</i> + герундий</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">estoy trabajando</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">estás trabajando</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">está trabajando</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">estamos trabajando</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">están trabajando</button></td></tr></tbody></table><ul><li><button class=\"es\" lang=\"es-AR\">hacer</button> → <button class=\"es\" lang=\"es-AR\">haciendo</button></li></ul>",
+      "words": [
+        [
+          "что?",
+          "¿qué?"
+        ],
+        [
+          "делать",
+          "hacer"
+        ],
+        [
+          "сейчас",
+          "ahora"
+        ]
+      ]
+    },
+    "A2-01-06": {
+      "ruleHtml": "<h4>Действие происходит прямо сейчас → estar + герундий</h4><p><button class=\"es\" lang=\"es-AR\">Estoy haciendo las compras.</button><br><span class=\"ru\">Я сейчас делаю покупки.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>В процессе</th></tr></thead><tbody><tr><td></td><td><i>estar</i> + герундий</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">estoy trabajando</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">estás trabajando</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">está trabajando</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">estamos trabajando</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">están trabajando</button></td></tr></tbody></table><ul><li><button class=\"es\" lang=\"es-AR\">hacer</button> → <button class=\"es\" lang=\"es-AR\">haciendo</button></li></ul>",
+      "words": [
+        [
+          "оформлять документы, заниматься формальностями",
+          "hacer un trámite"
+        ]
+      ]
+    },
+    "A2-01-07": {
+      "ruleHtml": "<h4>Действие происходит прямо сейчас → estar + герундий</h4><p><button class=\"es\" lang=\"es-AR\">Estoy haciendo las compras.</button><br><span class=\"ru\">Я сейчас делаю покупки.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>В процессе</th></tr></thead><tbody><tr><td></td><td><i>estar</i> + герундий</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">estoy trabajando</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">estás trabajando</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">está trabajando</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">estamos trabajando</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">están trabajando</button></td></tr></tbody></table><ul><li><button class=\"es\" lang=\"es-AR\">hacer</button> → <button class=\"es\" lang=\"es-AR\">haciendo</button></li></ul>",
+      "words": [
+        [
+          "ходить за покупками",
+          "hacer las compras"
+        ],
+        [
+          "сейчас",
+          "ahora"
+        ]
+      ]
+    },
+    "A2-01-08": {
+      "ruleHtml": "<h4>Действие ещё впереди, но уже есть план → ir a + инфинитив</h4><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>План</th></tr></thead><tbody><tr><td></td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table>",
+      "words": [
+        [
+          "ходить за покупками",
+          "hacer las compras"
+        ],
+        [
+          "после обеда",
+          "a la tarde"
+        ]
+      ]
+    },
+    "A2-01-09": {
+      "ruleHtml": "<h4>Действие ещё впереди, но уже есть план → ir a + инфинитив</h4><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>План</th></tr></thead><tbody><tr><td></td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table>",
+      "words": [
+        [
+          "что?",
+          "¿qué?"
+        ],
+        [
+          "делать",
+          "hacer"
+        ],
+        [
+          "послезавтра",
+          "pasado mañana"
+        ]
+      ]
+    },
+    "A2-01-10": {
+      "ruleHtml": "<h4>Действие ещё впереди, но уже есть план → ir a + инфинитив</h4><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>План</th></tr></thead><tbody><tr><td></td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table>",
+      "words": [
+        [
+          "навестить сестру",
+          "visitar a mi hermana"
+        ]
+      ]
+    },
+    "A2-01-11": {
+      "ruleHtml": "<h4>Действие ещё впереди, но уже есть план → ir a + инфинитив</h4><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>План</th></tr></thead><tbody><tr><td></td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table>",
+      "words": [
+        [
+          "гулять по парку",
+          "caminar por el parque"
+        ],
+        [
+          "выходные (разг.)",
+          "finde"
+        ]
+      ]
+    },
+    "A2-01-12": {
+      "ruleHtml": "<h4>Действие ещё впереди, но уже есть план → ir a + инфинитив</h4><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>План</th></tr></thead><tbody><tr><td></td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table><p>Сравни:</p><ul><li><button class=\"es\" lang=\"es-AR\">los sábados</button> — <span class=\"ru\">«по субботам»</span></li><li><button class=\"es\" lang=\"es-AR\">el sábado</button> — <span class=\"ru\">«в субботу», про один день</span></li></ul>",
+      "words": [
+        [
+          "гулять",
+          "caminar"
+        ],
+        [
+          "в субботу",
+          "el sábado"
+        ],
+        [
+          "в четыре",
+          "a las cuatro"
+        ]
+      ]
+    }
+  }
 };
 
 // Present forms and gerunds used in the lesson tab. The main conjugation table is excluded from the section list.

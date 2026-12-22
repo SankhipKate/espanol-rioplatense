@@ -50,11 +50,11 @@ window.RIO_LESSONS[5] = {
     },
     {
       "title": "Родственные связи",
-      "html": "<p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>.</p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es la madre de Leo.</button></td><td><span class=\"ru\">Это мать Лео.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son las hijas de Pablo.</button></td><td><span class=\"ru\">Это дочери Пабло.</span></td></tr></table>"
+      "html": "<p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>. <small class=\"conjugation-mark\" aria-label=\"A1-05-02, A1-05-03, A1-05-04, A1-05-05, A1-05-06, A1-05-07, A1-05-08, A1-05-09\">02–09</small></p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es la madre de Leo.</button></td><td><span class=\"ru\">Это мать Лео.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son las hijas de Pablo.</button></td><td><span class=\"ru\">Это дочери Пабло.</span></td></tr></table>"
     },
     {
       "title": "Семейное положение",
-      "html": "<p>В анкетах семейное положение обозначается <button class=\"es\" lang=\"es-AR\">estado civil</button>.</p><table class=\"l5-table l5-status\" data-gender-tint><thead><tr><th scope=\"col\">Мужчина</th><th scope=\"col\">Женщина</th><th scope=\"col\">Перевод</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">soltero</button></td><td><button class=\"es\" lang=\"es-AR\">soltera</button></td><td><span class=\"ru\">холост / не замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">casado</button></td><td><button class=\"es\" lang=\"es-AR\">casada</button></td><td><span class=\"ru\">женат / замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">separado</button></td><td><button class=\"es\" lang=\"es-AR\">separada</button></td><td><span class=\"ru\">живут раздельно</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">divorciado</button></td><td><button class=\"es\" lang=\"es-AR\">divorciada</button></td><td><span class=\"ru\">в разводе</span></td></tr></tbody></table>"
+      "html": "<p>В анкетах семейное положение обозначается <button class=\"es\" lang=\"es-AR\">estado civil</button>. <small class=\"conjugation-mark\" aria-label=\"A1-05-10\">10</small></p><table class=\"l5-table l5-status\" data-gender-tint><thead><tr><th scope=\"col\">Мужчина</th><th scope=\"col\">Женщина</th><th scope=\"col\">Перевод</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">soltero</button></td><td><button class=\"es\" lang=\"es-AR\">soltera</button> <small class=\"conjugation-mark\" aria-label=\"A1-05-11\">11</small></td><td><span class=\"ru\">холост / не замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">casado</button> <small class=\"conjugation-mark\" aria-label=\"A1-05-12\">12</small></td><td><button class=\"es\" lang=\"es-AR\">casada</button></td><td><span class=\"ru\">женат / замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">separado</button> <small class=\"conjugation-mark\" aria-label=\"A1-05-14\">14</small></td><td><button class=\"es\" lang=\"es-AR\">separada</button></td><td><span class=\"ru\">живут раздельно</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">divorciado</button></td><td><button class=\"es\" lang=\"es-AR\">divorciada</button> <small class=\"conjugation-mark\" aria-label=\"A1-05-13\">13</small></td><td><span class=\"ru\">в разводе</span></td></tr></tbody></table>"
     }
   ],
   "examples": [
@@ -270,7 +270,8 @@ window.RIO_LESSONS[5] = {
       "accepted": [
         "¿Quién es este?",
         "¿Quién es esta?"
-      ]
+      ],
+      "rule": "A1-05-01"
     },
     {
       "prompt": "¿Quién es?",
@@ -279,7 +280,8 @@ window.RIO_LESSONS[5] = {
       "accepted": [
         "Él es el padre de Marta",
         "Este es el padre de Marta"
-      ]
+      ],
+      "rule": "A1-05-02"
     },
     {
       "prompt": "¿Quién es?",
@@ -288,7 +290,8 @@ window.RIO_LESSONS[5] = {
       "accepted": [
         "Ella es la madre de Leo",
         "Esta es la madre de Leo"
-      ]
+      ],
+      "rule": "A1-05-03"
     },
     {
       "prompt": "¿Quién es?",
@@ -297,7 +300,8 @@ window.RIO_LESSONS[5] = {
       "accepted": [
         "Él es el hijo de Pablo",
         "Este es el hijo de Pablo"
-      ]
+      ],
+      "rule": "A1-05-04"
     },
     {
       "prompt": "¿Quién es?",
@@ -306,7 +310,8 @@ window.RIO_LESSONS[5] = {
       "accepted": [
         "Ella es la hija de Lola",
         "Esta es la hija de Lola"
-      ]
+      ],
+      "rule": "A1-05-05"
     },
     {
       "prompt": "¿Quién es?",
@@ -315,7 +320,8 @@ window.RIO_LESSONS[5] = {
       "accepted": [
         "Él es el abuelo de Marta",
         "Este es el abuelo de Marta"
-      ]
+      ],
+      "rule": "A1-05-06"
     },
     {
       "prompt": "¿Quién es?",
@@ -324,7 +330,8 @@ window.RIO_LESSONS[5] = {
       "accepted": [
         "Ella es la abuela de Pablo",
         "Esta es la abuela de Pablo"
-      ]
+      ],
+      "rule": "A1-05-07"
     },
     {
       "prompt": "¿Quiénes son?",
@@ -334,43 +341,50 @@ window.RIO_LESSONS[5] = {
         "Son la familia de Marta",
         "Ellos son la familia de Marta",
         "Esta es la familia de Marta"
-      ]
+      ],
+      "rule": "A1-05-08"
     },
     {
       "prompt": "Рассказ о семье",
       "instruction": "Скажи: «Брат Пабло живёт в центре». Артикли: el, el.",
       "answer": "El hermano de Pablo vive en el centro",
-      "accepted": []
+      "accepted": [],
+      "rule": "A1-05-09"
     },
     {
       "prompt": "Анкета",
       "instruction": "Напиши название поля «Семейное положение».",
       "answer": "estado civil",
-      "accepted": []
+      "accepted": [],
+      "rule": "A1-05-10"
     },
     {
       "prompt": "Estado civil",
       "instruction": "Заполни поле анкеты: женщина не замужем.",
       "answer": "soltera",
-      "accepted": []
+      "accepted": [],
+      "rule": "A1-05-11"
     },
     {
       "prompt": "Estado civil",
       "instruction": "Заполни поле анкеты: мужчина женат.",
       "answer": "casado",
-      "accepted": []
+      "accepted": [],
+      "rule": "A1-05-12"
     },
     {
       "prompt": "Estado civil",
       "instruction": "Заполни поле анкеты: женщина в разводе.",
       "answer": "divorciada",
-      "accepted": []
+      "accepted": [],
+      "rule": "A1-05-13"
     },
     {
       "prompt": "Estado civil",
       "instruction": "Заполни поле анкеты: мужчина живёт отдельно от супруги.",
       "answer": "separado",
-      "accepted": []
+      "accepted": [],
+      "rule": "A1-05-14"
     }
   ],
   "etymology": {
@@ -430,5 +444,119 @@ window.RIO_LESSONS[5] = {
       ]
     ]
   },
-  "practiceRevision": "gender-v98"
+  "practiceRevision": "gender-v98",
+  "taskHelp": {
+    "A1-05-01": {
+      "ruleHtml": "<p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿Quién es?</button><br><span class=\"ru\">Кто это?</span></p>",
+      "words": [
+        [
+          "кто",
+          "quién"
+        ]
+      ]
+    },
+    "A1-05-02": {
+      "ruleHtml": "<h4>Родственные связи</h4><p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>.</p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr></table>",
+      "words": [
+        [
+          "отец",
+          "padre"
+        ]
+      ]
+    },
+    "A1-05-03": {
+      "ruleHtml": "<h4>Родственные связи</h4><p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>.</p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr></table>",
+      "words": [
+        [
+          "мать",
+          "madre"
+        ]
+      ]
+    },
+    "A1-05-04": {
+      "ruleHtml": "<h4>Родственные связи</h4><p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>.</p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr></table>",
+      "words": [
+        [
+          "сын",
+          "hijo"
+        ]
+      ]
+    },
+    "A1-05-05": {
+      "ruleHtml": "<h4>Родственные связи</h4><p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>.</p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr></table>",
+      "words": [
+        [
+          "дочь",
+          "hija"
+        ]
+      ]
+    },
+    "A1-05-06": {
+      "ruleHtml": "<h4>Родственные связи</h4><p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>.</p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr></table>",
+      "words": [
+        [
+          "дедушка",
+          "abuelo"
+        ]
+      ]
+    },
+    "A1-05-07": {
+      "ruleHtml": "<h4>Родственные связи</h4><p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>.</p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr></table>",
+      "words": [
+        [
+          "бабушка",
+          "abuela"
+        ]
+      ]
+    },
+    "A1-05-08": {
+      "ruleHtml": "<h4>Родственные связи</h4><p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>.</p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr></table>",
+      "words": [
+        [
+          "семья",
+          "familia"
+        ]
+      ]
+    },
+    "A1-05-09": {
+      "ruleHtml": "<h4>Родственные связи</h4><p>Чтобы сказать, кем один человек приходится другому, используем предлог <button class=\"es\" lang=\"es-AR\">de</button>.</p><table class=\"reference-table\"><tr><td><button class=\"es\" lang=\"es-AR\">Es el hijo de Marta.</button></td><td><span class=\"ru\">Это сын Марты.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Son los abuelos de Lola.</button></td><td><span class=\"ru\">Это бабушка и дедушка Лолы.</span></td></tr></table>",
+      "words": [
+        [
+          "брат",
+          "hermano"
+        ],
+        [
+          "центр",
+          "centro"
+        ]
+      ]
+    },
+    "A1-05-10": {
+      "ruleHtml": "<h4>Семейное положение</h4><p>В анкетах семейное положение обозначается <button class=\"es\" lang=\"es-AR\">estado civil</button>.</p>",
+      "words": []
+    },
+    "A1-05-11": {
+      "ruleHtml": "<h4>Семейное положение</h4><p>В анкетах семейное положение обозначается <button class=\"es\" lang=\"es-AR\">estado civil</button>.</p><table class=\"l5-table l5-status\" data-gender-tint><thead><tr><th scope=\"col\">Мужчина</th><th scope=\"col\">Женщина</th><th scope=\"col\">Перевод</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">soltero</button></td><td><button class=\"es\" lang=\"es-AR\">soltera</button></td><td><span class=\"ru\">холост / не замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">casado</button></td><td><button class=\"es\" lang=\"es-AR\">casada</button></td><td><span class=\"ru\">женат / замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">separado</button></td><td><button class=\"es\" lang=\"es-AR\">separada</button></td><td><span class=\"ru\">живут раздельно</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">divorciado</button></td><td><button class=\"es\" lang=\"es-AR\">divorciada</button></td><td><span class=\"ru\">в разводе</span></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-05-12": {
+      "ruleHtml": "<h4>Семейное положение</h4><p>В анкетах семейное положение обозначается <button class=\"es\" lang=\"es-AR\">estado civil</button>.</p><table class=\"l5-table l5-status\" data-gender-tint><thead><tr><th scope=\"col\">Мужчина</th><th scope=\"col\">Женщина</th><th scope=\"col\">Перевод</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">soltero</button></td><td><button class=\"es\" lang=\"es-AR\">soltera</button></td><td><span class=\"ru\">холост / не замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">casado</button></td><td><button class=\"es\" lang=\"es-AR\">casada</button></td><td><span class=\"ru\">женат / замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">separado</button></td><td><button class=\"es\" lang=\"es-AR\">separada</button></td><td><span class=\"ru\">живут раздельно</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">divorciado</button></td><td><button class=\"es\" lang=\"es-AR\">divorciada</button></td><td><span class=\"ru\">в разводе</span></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-05-13": {
+      "ruleHtml": "<h4>Семейное положение</h4><p>В анкетах семейное положение обозначается <button class=\"es\" lang=\"es-AR\">estado civil</button>.</p><table class=\"l5-table l5-status\" data-gender-tint><thead><tr><th scope=\"col\">Мужчина</th><th scope=\"col\">Женщина</th><th scope=\"col\">Перевод</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">soltero</button></td><td><button class=\"es\" lang=\"es-AR\">soltera</button></td><td><span class=\"ru\">холост / не замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">casado</button></td><td><button class=\"es\" lang=\"es-AR\">casada</button></td><td><span class=\"ru\">женат / замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">separado</button></td><td><button class=\"es\" lang=\"es-AR\">separada</button></td><td><span class=\"ru\">живут раздельно</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">divorciado</button></td><td><button class=\"es\" lang=\"es-AR\">divorciada</button></td><td><span class=\"ru\">в разводе</span></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-05-14": {
+      "ruleHtml": "<h4>Семейное положение</h4><p>В анкетах семейное положение обозначается <button class=\"es\" lang=\"es-AR\">estado civil</button>.</p><table class=\"l5-table l5-status\" data-gender-tint><thead><tr><th scope=\"col\">Мужчина</th><th scope=\"col\">Женщина</th><th scope=\"col\">Перевод</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">soltero</button></td><td><button class=\"es\" lang=\"es-AR\">soltera</button></td><td><span class=\"ru\">холост / не замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">casado</button></td><td><button class=\"es\" lang=\"es-AR\">casada</button></td><td><span class=\"ru\">женат / замужем</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">separado</button></td><td><button class=\"es\" lang=\"es-AR\">separada</button></td><td><span class=\"ru\">живут раздельно</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">divorciado</button></td><td><button class=\"es\" lang=\"es-AR\">divorciada</button></td><td><span class=\"ru\">в разводе</span></td></tr></tbody></table>",
+      "words": []
+    }
+  },
+  "hintStudyMarks": {
+    "dialogueRows": {
+      "0": [
+        "A1-05-01"
+      ]
+    }
+  }
 };

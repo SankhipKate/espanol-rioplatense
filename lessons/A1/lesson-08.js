@@ -46,27 +46,27 @@ window.RIO_LESSONS[8] = {
   "sections": [
     {
       "title": "Отрицание",
-      "html": "<p>Чтобы сделать предложение отрицательным, поставь <button class=\"es\" lang=\"es-AR\">no</button> перед глаголом.</p><table class=\"reference-table l6-compact\"><thead><tr><th>Утверждение</th><th>Отрицание</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">Soy argentino.</button><br><span class=\"ru\">Я аргентинец.</span></td><td><button class=\"es\" lang=\"es-AR\">No soy argentino.</button><br><span class=\"ru\">Я не аргентинец.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Vivo en el centro.</button><br><span class=\"ru\">Я живу в центре.</span></td><td><button class=\"es\" lang=\"es-AR\">No vivo en el centro.</button><br><span class=\"ru\">Я не живу в центре.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Leo.</button><br><span class=\"ru\">Я читаю.</span></td><td><button class=\"es\" lang=\"es-AR\">No leo.</button><br><span class=\"ru\">Я не читаю.</span></td></tr></tbody></table><p>В ответе на вопрос первое no означает «нет», второе — «не».</p><p><button class=\"es\" lang=\"es-AR\">— ¿Sos de Argentina?</button><br><span class=\"ru\">Ты из Аргентины?</span></p><p><button class=\"es\" lang=\"es-AR\">— No, no soy de Argentina.</button><br><span class=\"ru\">Нет, я не из Аргентины.</span></p>"
+      "html": "<div class=\"study-mark\"><span>A1-08-02</span><span>A1-08-03</span><span>A1-08-06</span><span>A1-08-12</span></div><p>Чтобы сделать предложение отрицательным, поставь <button class=\"es\" lang=\"es-AR\">no</button> перед глаголом.</p><table class=\"reference-table l6-compact\"><thead><tr><th>Утверждение</th><th>Отрицание</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">Soy argentino.</button><br><span class=\"ru\">Я аргентинец.</span></td><td><button class=\"es\" lang=\"es-AR\">No soy argentino.</button><br><span class=\"ru\">Я не аргентинец.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Vivo en el centro.</button><br><span class=\"ru\">Я живу в центре.</span></td><td><button class=\"es\" lang=\"es-AR\">No vivo en el centro.</button><br><span class=\"ru\">Я не живу в центре.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Leo.</button><br><span class=\"ru\">Я читаю.</span></td><td><button class=\"es\" lang=\"es-AR\">No leo.</button><br><span class=\"ru\">Я не читаю.</span></td></tr></tbody></table><div class=\"study-mark\"><span>A1-08-01</span></div><p>В ответе на вопрос первое no означает «нет», второе — «не».</p><p><button class=\"es\" lang=\"es-AR\">— ¿Sos de Argentina?</button><br><span class=\"ru\">Ты из Аргентины?</span></p><p><button class=\"es\" lang=\"es-AR\">— No, no soy de Argentina.</button><br><span class=\"ru\">Нет, я не из Аргентины.</span></p>"
     },
     {
       "title": "También и tampoco",
-      "html": "<p>Когда сказанное собеседником относится и к нам, используем también в ответ на утверждение и tampoco в ответ на отрицание.</p><h3>También — тоже</h3><p><button class=\"es\" lang=\"es-AR\">— Vivo en Argentina.</button><br><span class=\"ru\">Я живу в Аргентине.</span></p><p><button class=\"es\" lang=\"es-AR\">— Yo también.</button><br><span class=\"ru\">Я тоже.</span></p><h3>Tampoco — тоже не</h3><p><button class=\"es\" lang=\"es-AR\">— No vivo en Argentina.</button><br><span class=\"ru\">Я не живу в Аргентине.</span></p><p><button class=\"es\" lang=\"es-AR\">— Yo tampoco.</button><br><span class=\"ru\">Я тоже не живу.</span></p><p>Если tampoco стоит перед глаголом, дополнительное no не требуется.</p><p><button class=\"es\" lang=\"es-AR\">Yo tampoco entiendo.</button><br><span class=\"ru\">Я тоже не понимаю.</span></p><p>Если tampoco стоит после глагола, перед глаголом ставим no.</p><p><button class=\"es\" lang=\"es-AR\">Yo no entiendo tampoco.</button><br><span class=\"ru\">Я тоже не понимаю.</span></p>"
+      "html": "<p>Когда сказанное собеседником относится и к нам, используем también в ответ на утверждение и tampoco в ответ на отрицание.</p><div class=\"study-mark\"><span>A1-08-04</span></div><h3>También — тоже</h3><p><button class=\"es\" lang=\"es-AR\">— Vivo en Argentina.</button><br><span class=\"ru\">Я живу в Аргентине.</span></p><p><button class=\"es\" lang=\"es-AR\">— Yo también.</button><br><span class=\"ru\">Я тоже.</span></p><div class=\"study-mark\"><span>A1-08-05</span></div><h3>Tampoco — тоже не</h3><p><button class=\"es\" lang=\"es-AR\">— No vivo en Argentina.</button><br><span class=\"ru\">Я не живу в Аргентине.</span></p><p><button class=\"es\" lang=\"es-AR\">— Yo tampoco.</button><br><span class=\"ru\">Я тоже не живу.</span></p><div class=\"study-mark\"><span>A1-08-22</span></div><p>Если tampoco стоит перед глаголом, дополнительное no не требуется.</p><p><button class=\"es\" lang=\"es-AR\">Yo tampoco entiendo.</button><br><span class=\"ru\">Я тоже не понимаю.</span></p><p>Если tampoco стоит после глагола, перед глаголом ставим no.</p><p><button class=\"es\" lang=\"es-AR\">Yo no entiendo tampoco.</button><br><span class=\"ru\">Я тоже не понимаю.</span></p>"
     },
     {
       "title": "Как переспросить собеседника",
-      "html": "<p>Для уточнения значения слова и переспроса пригодятся:</p><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Qué significa…?</button></td><td><span class=\"ru\">Что означает…?</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">¿Cómo?</button></td><td><span class=\"ru\">Что? / Как? (при переспросе)</span></td></tr></tbody></table>"
+      "html": "<p>Для уточнения значения слова и переспроса пригодятся:</p><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Qué significa…?</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-10\">10</small></td><td><span class=\"ru\">Что означает…?</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">¿Cómo?</button></td><td><span class=\"ru\">Что? / Как? (при переспросе)</span></td></tr></tbody></table>"
     },
     {
       "title": "Когда плохо видно или слышно",
-      "html": "<table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">No veo bien.</button></td><td><span class=\"ru\">Мне плохо видно.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Veo mal.</button></td><td><span class=\"ru\">Я плохо вижу.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">No escucho bien.</button></td><td><span class=\"ru\">Мне плохо слышно.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Escucho mal.</button></td><td><span class=\"ru\">Я плохо слышу.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">No te veo.</button></td><td><span class=\"ru\">Я тебя не вижу.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">No te escucho.</button></td><td><span class=\"ru\">Я тебя не слышу.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">No entiendo bien.</button></td><td><span class=\"ru\">Я не очень хорошо понимаю.</span></td></tr></tbody></table>"
+      "html": "<table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">No veo bien.</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-23\">23</small></td><td><span class=\"ru\">Мне плохо видно.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Veo mal.</button></td><td><span class=\"ru\">Я плохо вижу.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">No escucho bien.</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-24\">24</small></td><td><span class=\"ru\">Мне плохо слышно.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Escucho mal.</button></td><td><span class=\"ru\">Я плохо слышу.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">No te veo.</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-25\">25</small></td><td><span class=\"ru\">Я тебя не вижу.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">No te escucho.</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-26\">26</small></td><td><span class=\"ru\">Я тебя не слышу.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">No entiendo bien.</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-27\">27</small></td><td><span class=\"ru\">Я не очень хорошо понимаю.</span></td></tr></tbody></table>"
     },
     {
       "title": "Вежливое обращение",
-      "html": "<table class=\"reference-table l6-compact\"><thead><tr><th>На «ты» — vos</th><th>На «Вы» — usted</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Podés repetir?</button><br><span class=\"ru\">Можешь повторить?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Puede repetir?</button><br><span class=\"ru\">Можете повторить?</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">¿Me escuchás?</button><br><span class=\"ru\">Ты меня слышишь?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Me escucha?</button><br><span class=\"ru\">Вы меня слышите?</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">¿Entendés?</button><br><span class=\"ru\">Понимаешь?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Entiende?</button><br><span class=\"ru\">Понимаете?</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">¿Ves la palabra?</button><br><span class=\"ru\">Видишь слово?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Ve la palabra?</button><br><span class=\"ru\">Видите слово?</span></td></tr></tbody></table><p>Эти формы пока запоминаем целиком.</p>"
+      "html": "<table class=\"reference-table l6-compact\"><thead><tr><th>На «ты» — vos</th><th>На «Вы» — usted</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Podés repetir?</button><br><span class=\"ru\">Можешь повторить?</span> <small class=\"conjugation-mark\" aria-label=\"A1-08-07\">07</small> <small class=\"conjugation-mark\" aria-label=\"A1-08-08\">08</small></td><td><button class=\"es\" lang=\"es-AR\">¿Puede repetir?</button><br><span class=\"ru\">Можете повторить?</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">¿Me escuchás?</button><br><span class=\"ru\">Ты меня слышишь?</span> <small class=\"conjugation-mark\" aria-label=\"A1-08-13\">13</small> <small class=\"conjugation-mark\" aria-label=\"A1-08-21\">21</small></td><td><button class=\"es\" lang=\"es-AR\">¿Me escucha?</button><br><span class=\"ru\">Вы меня слышите?</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">¿Entendés?</button><br><span class=\"ru\">Понимаешь?</span> <small class=\"conjugation-mark\" aria-label=\"A1-08-19\">19</small></td><td><button class=\"es\" lang=\"es-AR\">¿Entiende?</button><br><span class=\"ru\">Понимаете?</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">¿Ves la palabra?</button><br><span class=\"ru\">Видишь слово?</span> <small class=\"conjugation-mark\" aria-label=\"A1-08-11\">11</small> <small class=\"conjugation-mark\" aria-label=\"A1-08-20\">20</small></td><td><button class=\"es\" lang=\"es-AR\">¿Ve la palabra?</button><br><span class=\"ru\">Видите слово?</span></td></tr></tbody></table><p>Эти формы пока запоминаем целиком.</p>"
     },
     {
       "title": "Короткие инструкции",
-      "html": "<p>В Аргентине при обращении на vos часто услышишь:</p><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">mirá</button></td><td><span class=\"ru\">посмотри</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">escuchá</button></td><td><span class=\"ru\">послушай</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">repetí</button></td><td><span class=\"ru\">повтори</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">che</button></td><td><span class=\"ru\">слушай, эй (Арг., неформальное обращение)</span></td></tr></tbody></table>"
+      "html": "<p>В Аргентине при обращении на vos часто услышишь:</p><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">mirá</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-15\">15</small></td><td><span class=\"ru\">посмотри</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">escuchá</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-16\">16</small></td><td><span class=\"ru\">послушай</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">repetí</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-17\">17</small></td><td><span class=\"ru\">повтори</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">che</button> <small class=\"conjugation-mark\" aria-label=\"A1-08-18\">18</small></td><td><span class=\"ru\">слушай, эй (Арг., неформальное обращение)</span></td></tr></tbody></table>"
     }
   ],
   "examples": [
@@ -176,7 +176,8 @@ window.RIO_LESSONS[8] = {
         "No, yo no soy de España",
         "No soy de España",
         "Yo no soy de España"
-      ]
+      ],
+      "rule": "A1-08-01"
     },
     {
       "prompt": "¿Pablo es argentino?",
@@ -188,7 +189,8 @@ window.RIO_LESSONS[8] = {
         "No, no es argentino",
         "No, él no es argentino",
         "No, Pablo no es argentino"
-      ]
+      ],
+      "rule": "A1-08-02"
     },
     {
       "prompt": "¿Viven en el centro?",
@@ -200,7 +202,8 @@ window.RIO_LESSONS[8] = {
         "No, no vivimos en el centro",
         "No, nosotros no vivimos en el centro",
         "No, nosotras no vivimos en el centro"
-      ]
+      ],
+      "rule": "A1-08-03"
     },
     {
       "prompt": "Soy de Rusia.",
@@ -209,7 +212,8 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "También"
       ],
-      "promptLang": "es"
+      "promptLang": "es",
+      "rule": "A1-08-04"
     },
     {
       "prompt": "No vivo en Buenos Aires.",
@@ -218,7 +222,8 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "Tampoco"
       ],
-      "promptLang": "es"
+      "promptLang": "es",
+      "rule": "A1-08-05"
     },
     {
       "prompt": "На уроке",
@@ -226,7 +231,8 @@ window.RIO_LESSONS[8] = {
       "answer": "No entiendo",
       "accepted": [
         "Yo no entiendo"
-      ]
+      ],
+      "rule": "A1-08-06"
     },
     {
       "prompt": "Разговор со знакомым",
@@ -237,8 +243,13 @@ window.RIO_LESSONS[8] = {
         "¿Podés repetir, por favor?",
         "¿Por favor, podés repetir?",
         "¿Podés repetirlo?",
-        "¿Me podés repetir?"
-      ]
+        "¿Me podés repetir?",
+        "Podés repetir vos",
+        "Vos podés repetir por favor",
+        "Me podés repetir por favor",
+        "¿Me lo podés repetir, por favor?"
+      ],
+      "rule": "A1-08-07"
     },
     {
       "prompt": "Разговор с незнакомым человеком",
@@ -250,8 +261,11 @@ window.RIO_LESSONS[8] = {
         "¿Puede repetir, por favor?",
         "¿Por favor, puede repetir?",
         "¿Puede repetirlo?",
-        "¿Me puede repetir?"
-      ]
+        "¿Me puede repetir?",
+        "Usted puede repetir por favor",
+        "Me puede repetir por favor"
+      ],
+      "rule": "A1-08-08"
     },
     {
       "prompt": "Собеседник говорит быстро",
@@ -261,7 +275,8 @@ window.RIO_LESSONS[8] = {
         "Por favor, más despacio",
         "Más lentamente, por favor",
         "Por favor, más lentamente"
-      ]
+      ],
+      "rule": "A1-08-09"
     },
     {
       "prompt": "Незнакомое слово",
@@ -269,15 +284,18 @@ window.RIO_LESSONS[8] = {
       "answer": "¿Qué significa hermano?",
       "accepted": [
         "¿Qué significa la palabra hermano?"
-      ]
+      ],
+      "rule": "A1-08-10"
     },
     {
       "prompt": "Видеозвонок со знакомым",
       "instruction": "Спроси, видит ли он экран (на «ты»).",
       "answer": "¿Ves la pantalla?",
       "accepted": [
-        "¿Vos ves la pantalla?"
-      ]
+        "¿Vos ves la pantalla?",
+        "Ves la pantalla vos"
+      ],
+      "rule": "A1-08-11"
     },
     {
       "prompt": "На экране мелкий текст",
@@ -285,7 +303,8 @@ window.RIO_LESSONS[8] = {
       "answer": "No veo la palabra",
       "accepted": [
         "Yo no veo la palabra"
-      ]
+      ],
+      "rule": "A1-08-12"
     },
     {
       "prompt": "Видеозвонок со знакомым",
@@ -294,8 +313,11 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "¿Vos me escuchás?",
         "¿Me oís?",
-        "¿Vos me oís?"
-      ]
+        "¿Vos me oís?",
+        "Me escuchás vos",
+        "Me oís vos"
+      ],
+      "rule": "A1-08-13"
     },
     {
       "prompt": "Знакомый проверяет звук",
@@ -305,7 +327,8 @@ window.RIO_LESSONS[8] = {
         "Sí, yo te escucho",
         "Sí, te oigo",
         "Sí, yo te oigo"
-      ]
+      ],
+      "rule": "A1-08-14"
     },
     {
       "prompt": "Разговор со знакомым",
@@ -314,7 +337,8 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "Mirá por favor",
         "Por favor Mirá"
-      ]
+      ],
+      "rule": "A1-08-15"
     },
     {
       "prompt": "Разговор со знакомым",
@@ -323,7 +347,8 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "Escuchá por favor",
         "Por favor Escuchá"
-      ]
+      ],
+      "rule": "A1-08-16"
     },
     {
       "prompt": "Разговор со знакомым",
@@ -332,13 +357,15 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "Repetí por favor",
         "Por favor Repetí"
-      ]
+      ],
+      "rule": "A1-08-17"
     },
     {
       "prompt": "Разговор со знакомым",
       "instruction": "Привлеки его внимание характерным аргентинским обращением.",
       "answer": "Che",
-      "accepted": []
+      "accepted": [],
+      "rule": "A1-08-18"
     },
     {
       "prompt": "Разговор с незнакомым человеком",
@@ -347,7 +374,8 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "¿Usted entiende?",
         "¿Entiende usted?"
-      ]
+      ],
+      "rule": "A1-08-19"
     },
     {
       "prompt": "Видеозвонок с незнакомым человеком",
@@ -356,7 +384,8 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "¿Usted ve la palabra?",
         "¿Ve usted la palabra?"
-      ]
+      ],
+      "rule": "A1-08-20"
     },
     {
       "prompt": "Видеозвонок с незнакомым человеком",
@@ -365,8 +394,11 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "¿Usted me escucha?",
         "¿Me escucha usted?",
-        "¿Me oye?"
-      ]
+        "¿Me oye?",
+        "Usted me oye",
+        "Me oye usted"
+      ],
+      "rule": "A1-08-21"
     },
     {
       "prompt": "No entiendo.",
@@ -377,15 +409,19 @@ window.RIO_LESSONS[8] = {
         "Yo no entiendo tampoco",
         "No entiendo tampoco"
       ],
-      "promptLang": "es"
+      "promptLang": "es",
+      "rule": "A1-08-22"
     },
     {
       "prompt": "Разговор с собеседником",
       "instruction": "Скажи: «Мне плохо видно».",
       "answer": "No veo bien",
       "accepted": [
-        "Yo no veo bien"
-      ]
+        "Yo no veo bien",
+        "Veo mal",
+        "Yo veo mal"
+      ],
+      "rule": "A1-08-23"
     },
     {
       "prompt": "Разговор с собеседником",
@@ -394,8 +430,13 @@ window.RIO_LESSONS[8] = {
       "accepted": [
         "Yo no escucho bien",
         "No oigo bien",
-        "Yo no oigo bien"
-      ]
+        "Yo no oigo bien",
+        "Escucho mal",
+        "Yo escucho mal",
+        "Oigo mal",
+        "Yo oigo mal"
+      ],
+      "rule": "A1-08-24"
     },
     {
       "prompt": "Разговор с собеседником",
@@ -403,7 +444,8 @@ window.RIO_LESSONS[8] = {
       "answer": "No te veo",
       "accepted": [
         "Yo no te veo"
-      ]
+      ],
+      "rule": "A1-08-25"
     },
     {
       "prompt": "Разговор с собеседником",
@@ -413,7 +455,8 @@ window.RIO_LESSONS[8] = {
         "Yo no te escucho",
         "No te oigo",
         "Yo no te oigo"
-      ]
+      ],
+      "rule": "A1-08-26"
     },
     {
       "prompt": "Разговор с собеседником",
@@ -421,7 +464,8 @@ window.RIO_LESSONS[8] = {
       "answer": "No entiendo bien",
       "accepted": [
         "Yo no entiendo bien"
-      ]
+      ],
+      "rule": "A1-08-27"
     }
   ],
   "practiceVocabulary": [
@@ -568,21 +612,517 @@ window.RIO_LESSONS[8] = {
       "папы",
       "papás"
     ]
-  ]
+  ],
+  "footnotes": {
+    "dialogue": [
+      [
+        12,
+        "Спряжение глаголов на -er (общая модель)",
+        [
+          "Entendés"
+        ]
+      ],
+      [
+        13,
+        "Чередование e → ie в корне глагола",
+        [
+          "entiendo"
+        ]
+      ],
+      [
+        27,
+        "Спряжение poder",
+        [
+          "Podés"
+        ]
+      ],
+      [
+        22,
+        "Спряжение ver",
+        [
+          "Ves",
+          "veo"
+        ]
+      ],
+      [
+        28,
+        "Местоимения прямого дополнения",
+        [
+          "Me",
+          "te"
+        ]
+      ],
+      [
+        11,
+        "Спряжение глаголов на -ar",
+        [
+          "escuchás",
+          "escucho"
+        ]
+      ]
+    ],
+    "sections": {
+      "0": [
+        [
+          12,
+          "Спряжение глаголов на -er",
+          [
+            "Leo",
+            "leo"
+          ]
+        ]
+      ],
+      "1": [
+        [
+          13,
+          "Чередование e → ie в корне глагола",
+          [
+            "entiendo"
+          ]
+        ]
+      ],
+      "2": [
+        [
+          11,
+          "Спряжение глаголов на -ar",
+          [
+            "significa"
+          ]
+        ]
+      ],
+      "3": [
+        [
+          22,
+          "Спряжение ver",
+          [
+            "veo",
+            "Veo"
+          ]
+        ],
+        [
+          11,
+          "Спряжение глаголов на -ar",
+          [
+            "escucho",
+            "Escucho"
+          ]
+        ],
+        [
+          28,
+          "Местоимения прямого дополнения",
+          [
+            "te"
+          ]
+        ],
+        [
+          13,
+          "Чередование e → ie в корне глагола",
+          [
+            "entiendo"
+          ]
+        ]
+      ],
+      "4": [
+        [
+          27,
+          "Спряжение poder",
+          [
+            "Podés",
+            "Puede"
+          ]
+        ],
+        [
+          28,
+          "Местоимения прямого дополнения",
+          [
+            "Me"
+          ]
+        ],
+        [
+          11,
+          "Спряжение глаголов на -ar",
+          [
+            "escuchás",
+            "escucha"
+          ]
+        ],
+        [
+          12,
+          "Спряжение глаголов на -er (общая модель)",
+          [
+            "Entendés"
+          ]
+        ],
+        [
+          13,
+          "Чередование e → ie в корне глагола",
+          [
+            "Entiende"
+          ]
+        ],
+        [
+          22,
+          "Спряжение ver",
+          [
+            "Ves",
+            "Ve"
+          ]
+        ]
+      ],
+      "5": [
+        [
+          "A2",
+          "Повелительное наклонение",
+          [
+            "mirá",
+            "escuchá",
+            "repetí"
+          ]
+        ]
+      ]
+    },
+    "examples": [
+      [
+        11,
+        "Спряжение глаголов на -ar",
+        [
+          "significa"
+        ]
+      ],
+      [
+        27,
+        "Спряжение poder",
+        [
+          "Puede"
+        ]
+      ]
+    ]
+  },
+  "taskHelp": {
+    "A1-08-01": {
+      "ruleHtml": "<h4>Отрицание</h4><p>Чтобы сделать предложение отрицательным, поставь <button class=\"es\" lang=\"es-AR\">no</button> перед глаголом.</p><p>В ответе на вопрос первое no означает «нет», второе — «не».</p><p><button class=\"es\" lang=\"es-AR\">— ¿Sos de Argentina?</button><br><span class=\"ru\">Ты из Аргентины?</span></p><p><button class=\"es\" lang=\"es-AR\">— No, no soy de Argentina.</button><br><span class=\"ru\">Нет, я не из Аргентины.</span></p>",
+      "words": []
+    },
+    "A1-08-02": {
+      "ruleHtml": "<h4>Отрицание</h4><p>Чтобы сделать предложение отрицательным, поставь <button class=\"es\" lang=\"es-AR\">no</button> перед глаголом.</p><table class=\"reference-table l6-compact\"><thead><tr><th>Утверждение</th><th>Отрицание</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">Soy argentino.</button><br><span class=\"ru\">Я аргентинец.</span></td><td><button class=\"es\" lang=\"es-AR\">No soy argentino.</button><br><span class=\"ru\">Я не аргентинец.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Vivo en el centro.</button><br><span class=\"ru\">Я живу в центре.</span></td><td><button class=\"es\" lang=\"es-AR\">No vivo en el centro.</button><br><span class=\"ru\">Я не живу в центре.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Leo.</button><br><span class=\"ru\">Я читаю.</span></td><td><button class=\"es\" lang=\"es-AR\">No leo.</button><br><span class=\"ru\">Я не читаю.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "аргентинец / аргентинка",
+          "argentino / argentina"
+        ]
+      ]
+    },
+    "A1-08-03": {
+      "ruleHtml": "<h4>Отрицание</h4><p>Чтобы сделать предложение отрицательным, поставь <button class=\"es\" lang=\"es-AR\">no</button> перед глаголом.</p><table class=\"reference-table l6-compact\"><thead><tr><th>Утверждение</th><th>Отрицание</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">Soy argentino.</button><br><span class=\"ru\">Я аргентинец.</span></td><td><button class=\"es\" lang=\"es-AR\">No soy argentino.</button><br><span class=\"ru\">Я не аргентинец.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Vivo en el centro.</button><br><span class=\"ru\">Я живу в центре.</span></td><td><button class=\"es\" lang=\"es-AR\">No vivo en el centro.</button><br><span class=\"ru\">Я не живу в центре.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Leo.</button><br><span class=\"ru\">Я читаю.</span></td><td><button class=\"es\" lang=\"es-AR\">No leo.</button><br><span class=\"ru\">Я не читаю.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "жить",
+          "vivir"
+        ],
+        [
+          "центр",
+          "centro"
+        ]
+      ]
+    },
+    "A1-08-04": {
+      "ruleHtml": "<h4>También и tampoco</h4><p>Когда сказанное собеседником относится и к нам, используем también в ответ на утверждение и tampoco в ответ на отрицание.</p><h3>También — тоже</h3><p><button class=\"es\" lang=\"es-AR\">— Vivo en Argentina.</button><br><span class=\"ru\">Я живу в Аргентине.</span></p><p><button class=\"es\" lang=\"es-AR\">— Yo también.</button><br><span class=\"ru\">Я тоже.</span></p>",
+      "words": [
+        [
+          "тоже",
+          "también"
+        ]
+      ]
+    },
+    "A1-08-05": {
+      "ruleHtml": "<h4>También и tampoco</h4><p>Когда сказанное собеседником относится и к нам, используем también в ответ на утверждение и tampoco в ответ на отрицание.</p><h3>Tampoco — тоже не</h3><p><button class=\"es\" lang=\"es-AR\">— No vivo en Argentina.</button><br><span class=\"ru\">Я не живу в Аргентине.</span></p><p><button class=\"es\" lang=\"es-AR\">— Yo tampoco.</button><br><span class=\"ru\">Я тоже не живу.</span></p>",
+      "words": [
+        [
+          "тоже не",
+          "tampoco"
+        ]
+      ]
+    },
+    "A1-08-06": {
+      "ruleHtml": "<h4>Отрицание</h4><p>Чтобы сделать предложение отрицательным, поставь <button class=\"es\" lang=\"es-AR\">no</button> перед глаголом.</p><table class=\"reference-table l6-compact\"><thead><tr><th>Утверждение</th><th>Отрицание</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">Soy argentino.</button><br><span class=\"ru\">Я аргентинец.</span></td><td><button class=\"es\" lang=\"es-AR\">No soy argentino.</button><br><span class=\"ru\">Я не аргентинец.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Vivo en el centro.</button><br><span class=\"ru\">Я живу в центре.</span></td><td><button class=\"es\" lang=\"es-AR\">No vivo en el centro.</button><br><span class=\"ru\">Я не живу в центре.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Leo.</button><br><span class=\"ru\">Я читаю.</span></td><td><button class=\"es\" lang=\"es-AR\">No leo.</button><br><span class=\"ru\">Я не читаю.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "понимать",
+          "entender"
+        ]
+      ]
+    },
+    "A1-08-07": {
+      "ruleHtml": "<h4>Вежливое обращение</h4><table class=\"reference-table l6-compact\"><thead><tr><th>На «ты» — vos</th><th>На «Вы» — usted</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Podés repetir?</button><br><span class=\"ru\">Можешь повторить?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Puede repetir?</button><br><span class=\"ru\">Можете повторить?</span></td></tr></tbody></table><p>Эти формы пока запоминаем целиком.</p>",
+      "words": [
+        [
+          "мочь",
+          "poder"
+        ],
+        [
+          "повторять",
+          "repetir"
+        ],
+        [
+          "пожалуйста",
+          "por favor"
+        ]
+      ]
+    },
+    "A1-08-08": {
+      "ruleHtml": "<h4>Вежливое обращение</h4><table class=\"reference-table l6-compact\"><thead><tr><th>На «ты» — vos</th><th>На «Вы» — usted</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Podés repetir?</button><br><span class=\"ru\">Можешь повторить?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Puede repetir?</button><br><span class=\"ru\">Можете повторить?</span></td></tr></tbody></table><p>Эти формы пока запоминаем целиком.</p>",
+      "words": [
+        [
+          "мочь",
+          "poder"
+        ],
+        [
+          "повторять",
+          "repetir"
+        ],
+        [
+          "пожалуйста",
+          "por favor"
+        ]
+      ]
+    },
+    "A1-08-09": {
+      "ruleHtml": "<h4>Как переспросить собеседника</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">Más despacio, por favor.</button></td><td><span class=\"ru\">Помедленнее, пожалуйста.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "медленно",
+          "despacio"
+        ],
+        [
+          "пожалуйста",
+          "por favor"
+        ]
+      ]
+    },
+    "A1-08-10": {
+      "ruleHtml": "<h4>Как переспросить собеседника</h4><p>Для уточнения значения слова и переспроса пригодятся:</p><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Qué significa…?</button></td><td><span class=\"ru\">Что означает…?</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "означать",
+          "significar"
+        ],
+        [
+          "что",
+          "qué"
+        ]
+      ]
+    },
+    "A1-08-11": {
+      "ruleHtml": "<h4>Вежливое обращение</h4><table class=\"reference-table l6-compact\"><thead><tr><th>На «ты» — vos</th><th>На «Вы» — usted</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Ves la palabra?</button><br><span class=\"ru\">Видишь слово?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Ve la palabra?</button><br><span class=\"ru\">Видите слово?</span></td></tr></tbody></table><p>Эти формы пока запоминаем целиком.</p>",
+      "words": [
+        [
+          "видеть",
+          "ver"
+        ],
+        [
+          "экран",
+          "pantalla"
+        ]
+      ]
+    },
+    "A1-08-12": {
+      "ruleHtml": "<h4>Отрицание</h4><p>Чтобы сделать предложение отрицательным, поставь <button class=\"es\" lang=\"es-AR\">no</button> перед глаголом.</p><table class=\"reference-table l6-compact\"><thead><tr><th>Утверждение</th><th>Отрицание</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">Soy argentino.</button><br><span class=\"ru\">Я аргентинец.</span></td><td><button class=\"es\" lang=\"es-AR\">No soy argentino.</button><br><span class=\"ru\">Я не аргентинец.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Vivo en el centro.</button><br><span class=\"ru\">Я живу в центре.</span></td><td><button class=\"es\" lang=\"es-AR\">No vivo en el centro.</button><br><span class=\"ru\">Я не живу в центре.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Leo.</button><br><span class=\"ru\">Я читаю.</span></td><td><button class=\"es\" lang=\"es-AR\">No leo.</button><br><span class=\"ru\">Я не читаю.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "видеть",
+          "ver"
+        ],
+        [
+          "слово",
+          "palabra"
+        ]
+      ]
+    },
+    "A1-08-13": {
+      "ruleHtml": "<h4>Вежливое обращение</h4><table class=\"reference-table l6-compact\"><thead><tr><th>На «ты» — vos</th><th>На «Вы» — usted</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Me escuchás?</button><br><span class=\"ru\">Ты меня слышишь?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Me escucha?</button><br><span class=\"ru\">Вы меня слышите?</span></td></tr></tbody></table><p>Эти формы пока запоминаем целиком.</p>",
+      "words": [
+        [
+          "слышать, слушать",
+          "escuchar"
+        ],
+        [
+          "слышать",
+          "oír"
+        ]
+      ]
+    },
+    "A1-08-14": {
+      "ruleHtml": "<h4>Когда плохо видно или слышно</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">No te escucho.</button></td><td><span class=\"ru\">Я тебя не слышу.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "слышать, слушать",
+          "escuchar"
+        ],
+        [
+          "слышать",
+          "oír"
+        ]
+      ]
+    },
+    "A1-08-15": {
+      "ruleHtml": "<h4>Короткие инструкции</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">mirá</button></td><td><span class=\"ru\">посмотри</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "смотреть",
+          "mirar"
+        ]
+      ]
+    },
+    "A1-08-16": {
+      "ruleHtml": "<h4>Короткие инструкции</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">escuchá</button></td><td><span class=\"ru\">послушай</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "слышать, слушать",
+          "escuchar"
+        ]
+      ]
+    },
+    "A1-08-17": {
+      "ruleHtml": "<h4>Короткие инструкции</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">repetí</button></td><td><span class=\"ru\">повтори</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "повторять",
+          "repetir"
+        ]
+      ]
+    },
+    "A1-08-18": {
+      "ruleHtml": "<h4>Короткие инструкции</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">che</button></td><td><span class=\"ru\">слушай, эй (Арг., неформальное обращение)</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "слушай, эй (Арг.)",
+          "che"
+        ]
+      ]
+    },
+    "A1-08-19": {
+      "ruleHtml": "<h4>Вежливое обращение</h4><table class=\"reference-table l6-compact\"><thead><tr><th>На «ты» — vos</th><th>На «Вы» — usted</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Entendés?</button><br><span class=\"ru\">Понимаешь?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Entiende?</button><br><span class=\"ru\">Понимаете?</span></td></tr></tbody></table><p>Эти формы пока запоминаем целиком.</p>",
+      "words": [
+        [
+          "понимать",
+          "entender"
+        ]
+      ]
+    },
+    "A1-08-20": {
+      "ruleHtml": "<h4>Вежливое обращение</h4><table class=\"reference-table l6-compact\"><thead><tr><th>На «ты» — vos</th><th>На «Вы» — usted</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Ves la palabra?</button><br><span class=\"ru\">Видишь слово?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Ve la palabra?</button><br><span class=\"ru\">Видите слово?</span></td></tr></tbody></table><p>Эти формы пока запоминаем целиком.</p>",
+      "words": [
+        [
+          "видеть",
+          "ver"
+        ],
+        [
+          "слово",
+          "palabra"
+        ]
+      ]
+    },
+    "A1-08-21": {
+      "ruleHtml": "<h4>Вежливое обращение</h4><table class=\"reference-table l6-compact\"><thead><tr><th>На «ты» — vos</th><th>На «Вы» — usted</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">¿Me escuchás?</button><br><span class=\"ru\">Ты меня слышишь?</span></td><td><button class=\"es\" lang=\"es-AR\">¿Me escucha?</button><br><span class=\"ru\">Вы меня слышите?</span></td></tr></tbody></table><p>Эти формы пока запоминаем целиком.</p>",
+      "words": [
+        [
+          "слышать, слушать",
+          "escuchar"
+        ],
+        [
+          "слышать",
+          "oír"
+        ]
+      ]
+    },
+    "A1-08-22": {
+      "ruleHtml": "<h4>También и tampoco</h4><p>Когда сказанное собеседником относится и к нам, используем también в ответ на утверждение и tampoco в ответ на отрицание.</p><p>Если tampoco стоит перед глаголом, дополнительное no не требуется.</p><p><button class=\"es\" lang=\"es-AR\">Yo tampoco entiendo.</button><br><span class=\"ru\">Я тоже не понимаю.</span></p><p>Если tampoco стоит после глагола, перед глаголом ставим no.</p><p><button class=\"es\" lang=\"es-AR\">Yo no entiendo tampoco.</button><br><span class=\"ru\">Я тоже не понимаю.</span></p>",
+      "words": [
+        [
+          "тоже не",
+          "tampoco"
+        ],
+        [
+          "понимать",
+          "entender"
+        ]
+      ]
+    },
+    "A1-08-23": {
+      "ruleHtml": "<h4>Когда плохо видно или слышно</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">No veo bien.</button></td><td><span class=\"ru\">Мне плохо видно.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Veo mal.</button></td><td><span class=\"ru\">Я плохо вижу.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "видеть",
+          "ver"
+        ],
+        [
+          "хорошо",
+          "bien"
+        ],
+        [
+          "плохо",
+          "mal"
+        ]
+      ]
+    },
+    "A1-08-24": {
+      "ruleHtml": "<h4>Когда плохо видно или слышно</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">No escucho bien.</button></td><td><span class=\"ru\">Мне плохо слышно.</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">Escucho mal.</button></td><td><span class=\"ru\">Я плохо слышу.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "слышать, слушать",
+          "escuchar"
+        ],
+        [
+          "слышать",
+          "oír"
+        ],
+        [
+          "хорошо",
+          "bien"
+        ],
+        [
+          "плохо",
+          "mal"
+        ]
+      ]
+    },
+    "A1-08-25": {
+      "ruleHtml": "<h4>Когда плохо видно или слышно</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">No te veo.</button></td><td><span class=\"ru\">Я тебя не вижу.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "видеть",
+          "ver"
+        ]
+      ]
+    },
+    "A1-08-26": {
+      "ruleHtml": "<h4>Когда плохо видно или слышно</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">No te escucho.</button></td><td><span class=\"ru\">Я тебя не слышу.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "слышать, слушать",
+          "escuchar"
+        ],
+        [
+          "слышать",
+          "oír"
+        ]
+      ]
+    },
+    "A1-08-27": {
+      "ruleHtml": "<h4>Когда плохо видно или слышно</h4><table class=\"reference-table l6-compact\"><tbody><tr><td><button class=\"es\" lang=\"es-AR\">No entiendo bien.</button></td><td><span class=\"ru\">Я не очень хорошо понимаю.</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "понимать",
+          "entender"
+        ],
+        [
+          "хорошо",
+          "bien"
+        ]
+      ]
+    }
+  },
+  "dialogueNotes": {
+    "5": "<span class=\"study-mark\"><span>A1-08-09</span><span>A1-08-14</span></span>"
+  }
 };
-
-// Cross-references and additional valid answers.
-{ const l=window.RIO_LESSONS[8];
-l.tasks[6].accepted=[...new Set([...(l.tasks[6].accepted||[]),...["Podés repetir vos", "Vos podés repetir por favor", "Me podés repetir por favor"]])];
-l.tasks[7].accepted=[...new Set([...(l.tasks[7].accepted||[]),...["Usted puede repetir por favor", "Me puede repetir por favor"]])];
-l.tasks[10].accepted=[...new Set([...(l.tasks[10].accepted||[]),...["Ves la pantalla vos"]])];
-l.tasks[12].accepted=[...new Set([...(l.tasks[12].accepted||[]),...["Me escuchás vos", "Me oís vos"]])];
-l.tasks[20].accepted=[...new Set([...(l.tasks[20].accepted||[]),...["Usted me oye", "Me oye usted"]])];
-l.tasks[22].accepted=[...new Set([...(l.tasks[22].accepted||[]),...["Veo mal", "Yo veo mal"]])];
-l.tasks[23].accepted=[...new Set([...(l.tasks[23].accepted||[]),...["Escucho mal", "Yo escucho mal", "Oigo mal", "Yo oigo mal"]])];
-}
-
-window.RIO_LESSONS[8].footnotes={"dialogue":[[12,"Спряжение глаголов на -er (общая модель)",["Entendés"]],[13,"Чередование e → ie в корне глагола",["entiendo"]],[27,"Спряжение poder",["Podés"]],[22,"Спряжение ver",["Ves","veo"]],[28,"Местоимения прямого дополнения",["Me","te"]],[11,"Спряжение глаголов на -ar",["escuchás","escucho"]]],"sections":{"0":[[12,"Спряжение глаголов на -er",["Leo","leo"]]],"1":[[13,"Чередование e → ie в корне глагола",["entiendo"]]],"2":[[11,"Спряжение глаголов на -ar",["significa"]]],"3":[[22,"Спряжение ver",["veo","Veo"]],[11,"Спряжение глаголов на -ar",["escucho","Escucho"]],[28,"Местоимения прямого дополнения",["te"]],[13,"Чередование e → ie в корне глагола",["entiendo"]]],"4":[[27,"Спряжение poder",["Podés","Puede"]],[28,"Местоимения прямого дополнения",["Me"]],[11,"Спряжение глаголов на -ar",["escuchás","escucha"]],[12,"Спряжение глаголов на -er (общая модель)",["Entendés"]],[13,"Чередование e → ie в корне глагола",["Entiende"]],[22,"Спряжение ver",["Ves","Ve"]]],"5":[["A2","Повелительное наклонение",["mirá","escuchá","repetí"]]]},"examples":[[11,"Спряжение глаголов на -ar",["significa"]],[27,"Спряжение poder",["Puede"]]]};
-
-
-window.RIO_LESSONS[8].tasks[6].accepted = [...(window.RIO_LESSONS[8].tasks[6].accepted || []), "¿Me lo podés repetir, por favor?"];

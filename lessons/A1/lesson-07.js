@@ -518,5 +518,189 @@ window.RIO_LESSONS[7] = {
       "на углу",
       "en la esquina"
     ]
-  ]
+  ],
+  "taskHelp": {
+    "A1-07-01": {
+      "ruleHtml": "<h4>Подойдёт любая вещь</h4><p class=\"study-explanation\">Если нужна какая-то вещь и подойдёт любая из этой категории, ставь неопределённый артикль.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Busco una birome.</button><br><span class=\"ru\">Я ищу шариковую ручку (подойдёт любая).</span></p>",
+      "words": [
+        [
+          "карандаш",
+          "lápiz"
+        ]
+      ]
+    },
+    "A1-07-02": {
+      "ruleHtml": "<h4>Уточнение не всегда определяет предмет</h4><p class=\"study-explanation\">Если называешь подробность о предмете, но собеседник всё ещё не знает, какой именно предмет ты имеешь в виду, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">una</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo un mapa de Rusia.</button><br><span class=\"ru\">У меня есть карта России.</span></p>",
+      "words": [
+        [
+          "карта",
+          "mapa"
+        ],
+        [
+          "Аргентина",
+          "Argentina"
+        ]
+      ]
+    },
+    "A1-07-03": {
+      "ruleHtml": "<h4>Новый предмет в разговоре</h4><p class=\"study-explanation\">Если впервые говоришь о предмете и собеседник не знает, какой именно, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">una</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo una casa.</button><br><span class=\"ru\">У меня есть дом.</span></p>",
+      "words": [
+        [
+          "велосипед",
+          "bicicleta"
+        ]
+      ]
+    },
+    "A1-07-04": {
+      "ruleHtml": "<h4>Несколько вещей без точного числа</h4><p class=\"study-explanation\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Unos</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">unas</button> выделяет несколько предметов в группу, но не называет точное число.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo unas fotos para vos.</button><br><span class=\"ru\">У меня есть несколько фотографий для тебя.</span></p>",
+      "words": [
+        [
+          "книга",
+          "libro"
+        ]
+      ]
+    },
+    "A1-07-05": {
+      "ruleHtml": "<h4>Тот самый предмет</h4><p class=\"study-explanation\">Ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">la</button>, когда собеседник понимает, о каком предмете речь, даже без слова «этот».</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Busco la birome.</button><br><span class=\"ru\">Я ищу ручку, о которой мы говорили.</span></p>",
+      "words": [
+        [
+          "фотография",
+          "foto"
+        ]
+      ]
+    },
+    "A1-07-06": {
+      "ruleHtml": "<h4>Предметы уже упоминали</h4><p class=\"study-explanation\">Если вы уже говорили об этих предметах и собеседник понимает, о каких именно речь, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">los</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">las</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Busco las fotos.</button><br><span class=\"ru\">Я ищу фотографии, о которых мы говорили.</span></p>",
+      "words": [
+        [
+          "карта",
+          "mapa"
+        ]
+      ]
+    },
+    "A1-07-07": {
+      "ruleHtml": "<h4>Предметы видны обоим</h4><p class=\"study-explanation\">Определённый артикль нужен и при первом упоминании, если из ситуации понятно, о каких предметах речь. Например, вы оба их видите.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Los libros son para Marta.</button><br><span class=\"ru\">Книги для Марты. Оба собеседника видят книги.</span></p>",
+      "words": [
+        [
+          "эмпанада",
+          "empanada"
+        ]
+      ]
+    },
+    "A1-07-08": {
+      "ruleHtml": "<h4>Из самого уточнения ясно, о чём речь</h4><p class=\"study-explanation\">У каждой страны одна столица. Уточнение <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> + страна сразу показывает, какую столицу имеешь в виду.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Moscú es la capital de Rusia.</button><br><span class=\"ru\">Москва — столица России.</span></p>",
+      "words": [
+        [
+          "Аргентина",
+          "Argentina"
+        ],
+        [
+          "столица",
+          "capital"
+        ]
+      ]
+    },
+    "A1-07-09": {
+      "ruleHtml": "<h4>О категории в целом</h4><p class=\"study-explanation\">Если подлежащее обозначает целую категорию, а не конкретные предметы, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">los</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">las</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Las fotos son importantes para Marta.</button><br><span class=\"ru\">Фотографии важны для Марты. Речь о фотографиях вообще.</span></p>",
+      "words": [
+        [
+          "дорогой",
+          "caro"
+        ],
+        [
+          "книга",
+          "libro"
+        ]
+      ]
+    },
+    "A1-07-10": {
+      "ruleHtml": "<h4>Профессия после <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button></h4><p class=\"study-explanation\">Если после <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button> просто называешь профессию, не ставь артикль.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy médico.</button><br><span class=\"ru\">Я врач.</span></p>",
+      "words": [
+        [
+          "преподаватель / преподавательница",
+          "profesor / profesora"
+        ]
+      ]
+    },
+    "A1-07-11": {
+      "ruleHtml": "<h4>Вещество без уточнения</h4><p class=\"study-explanation\">Если просто называешь вещество, а не его порцию или конкретное количество, употребляй слово без артикля.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Querés agua?</button><br><span class=\"ru\">Хочешь воды?</span></p>",
+      "words": [
+        [
+          "вода",
+          "agua"
+        ]
+      ]
+    },
+    "A1-07-12": {
+      "ruleHtml": "<h4>Несколько предметов без уточнения</h4><p class=\"study-explanation\">Можно назвать вид предметов во множественном числе, не уточняя число и не выделяя конкретную группу.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo fotos.</button><br><span class=\"ru\">У меня есть фотографии.</span></p>",
+      "words": [
+        [
+          "фотография",
+          "foto"
+        ]
+      ]
+    },
+    "A1-07-13": {
+      "ruleHtml": "<h4>Название страны</h4><p class=\"study-explanation\">Перед большинством стран артикль не нужен. Так употребляются, например, <button type=\"button\" class=\"es\" lang=\"es-AR\">Argentina</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">Rusia</button>. У некоторых стран артикль входит в само название: <button type=\"button\" class=\"es\" lang=\"es-AR\">El Salvador</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy de Rusia.</button><br><span class=\"ru\">Я из России.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vivo en Rusia.</button><br><span class=\"ru\">Я живу в России.</span></p>",
+      "words": [
+        [
+          "Аргентина",
+          "Argentina"
+        ]
+      ]
+    },
+    "A1-07-14": {
+      "ruleHtml": "<h4>На каком языке говоришь</h4><p class=\"study-explanation\">После <button type=\"button\" class=\"es\" lang=\"es-AR\">hablar</button> назови язык без артикля, если сообщаешь только, на каком языке человек говорит.</p><p><strong>Сравни:</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Leo habla español.</button><br><span class=\"ru\">Лео говорит по-испански.</span> <span>Просто называем язык: артикля нет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El español es importante acá.</button><br><span class=\"ru\">Испанский здесь важен.</span> <span>Говорим о самом языке: <button type=\"button\" class=\"es\" lang=\"es-AR\">el español</button> — подлежащее.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Habla un español muy claro.</button><br><span class=\"ru\">Он говорит на очень понятном испанском.</span> <span>Описываем, какая у него речь: ставим <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button>.</span></p>",
+      "words": [
+        [
+          "русский / русская",
+          "ruso / rusa"
+        ],
+        [
+          "говоришь",
+          "hablás"
+        ]
+      ]
+    },
+    "A1-07-15": {
+      "ruleHtml": "<h4>Один целый предмет вместо вещества или порции</h4><p class=\"study-explanation\">Без артикля <button type=\"button\" class=\"es\" lang=\"es-AR\">pollo</button> может означать курицу как еду. <button type=\"button\" class=\"es\" lang=\"es-AR\">Un pollo</button> называет одну целую курицу.</p><p><strong>Сравни:</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiero pollo.</button><br><span class=\"ru\">Я хочу курицу.</span> <span>Речь о курице как о еде, без указания количества.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiero un pollo.</button><br><span class=\"ru\">Я хочу одну целую курицу.</span> <span>Речь об одной штуке.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiero el pollo.</button><br><span class=\"ru\">Я хочу ту курицу.</span> <span>Собеседник понимает, о какой именно речь.</span></p>",
+      "words": [
+        [
+          "курица",
+          "pollo"
+        ]
+      ]
+    },
+    "A1-07-16": {
+      "ruleHtml": "<h4>Предлог <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> с артиклем <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button></h4><p class=\"study-explanation\">Если после предлога <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> стоит артикль <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button>, они сливаются в <button type=\"button\" class=\"es\" lang=\"es-AR\">del</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Es el hijo del profesor.</button><br><span class=\"ru\">Это сын преподавателя.</span></p>",
+      "words": [
+        [
+          "семья",
+          "familia"
+        ],
+        [
+          "преподаватель / преподавательница",
+          "profesor / profesora"
+        ]
+      ]
+    },
+    "A1-07-17": {
+      "ruleHtml": "<h4>Предлог <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button> с артиклем <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button></h4><p class=\"study-explanation\">Если после предлога <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button> стоит определённый артикль <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button>, пиши <button type=\"button\" class=\"es\" lang=\"es-AR\">al</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vamos al centro.</button><br><span class=\"ru\">Мы идём в центр.</span></p>",
+      "words": [
+        [
+          "центр",
+          "centro"
+        ]
+      ]
+    },
+    "A1-07-18": {
+      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">El agua</button></h4><p class=\"study-explanation\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Agua</button> — женского рода, но перед ударным начальным <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button> в единственном числе ставится <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button>, а не <button type=\"button\" class=\"es\" lang=\"es-AR\">la</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El agua es para Marta.</button><br><span class=\"ru\">Вода для Марты.</span></p>",
+      "words": [
+        [
+          "вода",
+          "agua"
+        ]
+      ]
+    }
+  }
 };
