@@ -36,7 +36,7 @@ window.RIO_LESSONS[6] = {
   "sections": [
     {
       "title": "Множественное число",
-      "html": "<h3>Образование множественного числа</h3><table class=\"l5-table l5-rules l5-plural\"><thead><tr><th scope=\"col\">Окончание</th><th scope=\"col\">Правило</th><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div>Гласная</div></td><td><div><b>+ s</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano</button><span class=\"ru l5-translation\">брат</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano<b>s</b></button><span class=\"ru l5-translation\">братья</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">madre</button><span class=\"ru l5-translation\">мать</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">madre<b>s</b></button><span class=\"ru l5-translation\">матери</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">abuela</button><span class=\"ru l5-translation\">бабушка</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">abuela<b>s</b></button><span class=\"ru l5-translation\">бабушки</span></div></td></tr><tr><td><div>Согласная</div></td><td><div><b>+ es</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">mujer</button><span class=\"ru l5-translation\">женщина</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">mujer<b>es</b></button><span class=\"ru l5-translation\">женщины</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">ciudad</button><span class=\"ru l5-translation\">город</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">ciudad<b>es</b></button><span class=\"ru l5-translation\">города</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">flor</button><span class=\"ru l5-translation\">цветок</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">flor<b>es</b></button><span class=\"ru l5-translation\">цветы</span></div></td></tr><tr><td><div><b>-z</b></div></td><td><div><b>z → ces</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">luz</button><span class=\"ru l5-translation\">свет</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">lu<b>ces</b></button><span class=\"ru l5-translation\">огни</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">lápiz</button><span class=\"ru l5-translation\">карандаш</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">lápi<b>ces</b></button><span class=\"ru l5-translation\">карандаши</span></div></td></tr><tr><td><div>Безударное окончание на -s</div></td><td><div>Без изменения</div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>el</b> lunes</button><span class=\"ru l5-translation\">понедельник</span></div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>los</b> lunes</button><span class=\"ru l5-translation\">понедельники</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\"><b>el</b> virus</button><span class=\"ru l5-translation\">вирус</span></div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>los</b> virus</button><span class=\"ru l5-translation\">вирусы</span></div></td></tr></tbody></table><h3>Изменение письменного ударения</h3><p>При образовании множественного числа иногда появляется или исчезает знак ударения.</p><table class=\"l5-table l5-rules\"><thead><tr><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div><button class=\"es\" lang=\"es-AR\">canción</button><span class=\"ru l5-translation\">песня</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">canciones</button><span class=\"ru l5-translation\">песни</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">estación</button><span class=\"ru l5-translation\">станция</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">estaciones</button><span class=\"ru l5-translation\">станции</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">país</button><span class=\"ru l5-translation\">страна</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">países</button><span class=\"ru l5-translation\">страны</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">joven</button><span class=\"ru l5-translation\">молодой человек</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">jóvenes</button><span class=\"ru l5-translation\">молодые люди</span></div></td></tr></tbody></table><h3>Множественное число для обозначения группы людей</h3><p>Для смешанной группы обычно используется форма мужского рода.</p><table class=\"l5-table l5-pairs\"><thead><tr><th scope=\"col\">Члены семьи</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">padre + madre</button><span class=\"ru l5-translation\">отец + мать</span></td><td><button class=\"es\" lang=\"es-AR\">padres</button><span class=\"ru l5-translation\">родители</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hermano + hermana</button><span class=\"ru l5-translation\">брат + сестра</span></td><td><button class=\"es\" lang=\"es-AR\">hermanos</button><span class=\"ru l5-translation\">братья и сёстры</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hijo + hija</button><span class=\"ru l5-translation\">сын + дочь</span></td><td><button class=\"es\" lang=\"es-AR\">hijos</button><span class=\"ru l5-translation\">дети</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">abuelo + abuela</button><span class=\"ru l5-translation\">дедушка + бабушка</span></td><td><button class=\"es\" lang=\"es-AR\">abuelos</button><span class=\"ru l5-translation\">бабушка и дедушка</span></td></tr></tbody></table><p>Если в группе только женщины или девочки, используется форма женского рода.</p><table class=\"l5-table l5-rules\"><thead><tr><th scope=\"col\">Члены семьи</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div><button class=\"es\" lang=\"es-AR\">hermana + hermana</button></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermanas</button><span class=\"ru l5-translation\">сёстры</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">hija + hija</button></div></td><td><div><button class=\"es\" lang=\"es-AR\">hijas</button><span class=\"ru l5-translation\">дочери</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">abuela + abuela</button></div></td><td><div><button class=\"es\" lang=\"es-AR\">abuelas</button><span class=\"ru l5-translation\">бабушки</span></div></td></tr></tbody></table>"
+      "html": "<h3>Образование множественного числа</h3><table class=\"l5-table l5-rules l5-plural\"><thead><tr><th scope=\"col\">Окончание</th><th scope=\"col\">Правило</th><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div>Гласная <small class=\"conjugation-mark\" aria-label=\"A1-06-01, A1-06-02, A1-06-10\">01–02, 10</small></div></td><td><div><b>+ s</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano</button><span class=\"ru l5-translation\">брат</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano<b>s</b></button><span class=\"ru l5-translation\">братья</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">madre</button><span class=\"ru l5-translation\">мать</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">madre<b>s</b></button><span class=\"ru l5-translation\">матери</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">abuela</button><span class=\"ru l5-translation\">бабушка</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">abuela<b>s</b></button><span class=\"ru l5-translation\">бабушки</span></div></td></tr><tr><td><div>Согласная <small class=\"conjugation-mark\" aria-label=\"A1-06-03\">03</small></div></td><td><div><b>+ es</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">mujer</button><span class=\"ru l5-translation\">женщина</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">mujer<b>es</b></button><span class=\"ru l5-translation\">женщины</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">ciudad</button><span class=\"ru l5-translation\">город</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">ciudad<b>es</b></button><span class=\"ru l5-translation\">города</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">flor</button><span class=\"ru l5-translation\">цветок</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">flor<b>es</b></button><span class=\"ru l5-translation\">цветы</span></div></td></tr><tr><td><div><b>-z</b> <small class=\"conjugation-mark\" aria-label=\"A1-06-04\">04</small></div></td><td><div><b>z → ces</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">luz</button><span class=\"ru l5-translation\">свет</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">lu<b>ces</b></button><span class=\"ru l5-translation\">огни</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">lápiz</button><span class=\"ru l5-translation\">карандаш</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">lápi<b>ces</b></button><span class=\"ru l5-translation\">карандаши</span></div></td></tr><tr><td><div>Безударное окончание на -s <small class=\"conjugation-mark\" aria-label=\"A1-06-05, A1-06-06\">05–06</small></div></td><td><div>Без изменения</div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>el</b> lunes</button><span class=\"ru l5-translation\">понедельник</span></div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>los</b> lunes</button><span class=\"ru l5-translation\">понедельники</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\"><b>el</b> virus</button><span class=\"ru l5-translation\">вирус</span></div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>los</b> virus</button><span class=\"ru l5-translation\">вирусы</span></div></td></tr></tbody></table><h3>Изменение письменного ударения</h3><p>При образовании множественного числа иногда появляется или исчезает знак ударения.</p><table class=\"l5-table l5-rules\"><thead><tr><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div><button class=\"es\" lang=\"es-AR\">canción</button> <small class=\"conjugation-mark\" aria-label=\"A1-06-07\">07</small><span class=\"ru l5-translation\">песня</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">canciones</button><span class=\"ru l5-translation\">песни</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">estación</button><span class=\"ru l5-translation\">станция</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">estaciones</button><span class=\"ru l5-translation\">станции</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">país</button> <small class=\"conjugation-mark\" aria-label=\"A1-06-08\">08</small><span class=\"ru l5-translation\">страна</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">países</button><span class=\"ru l5-translation\">страны</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">joven</button> <small class=\"conjugation-mark\" aria-label=\"A1-06-09\">09</small><span class=\"ru l5-translation\">молодой человек</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">jóvenes</button><span class=\"ru l5-translation\">молодые люди</span></div></td></tr></tbody></table><h3>Множественное число для обозначения группы людей</h3><p>Для смешанной группы обычно используется форма мужского рода.</p><table class=\"l5-table l5-pairs\"><thead><tr><th scope=\"col\">Члены семьи</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">padre + madre</button><span class=\"ru l5-translation\">отец + мать</span></td><td><button class=\"es\" lang=\"es-AR\">padres</button> <small class=\"conjugation-mark\" aria-label=\"A1-06-11\">11</small><span class=\"ru l5-translation\">родители</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hermano + hermana</button><span class=\"ru l5-translation\">брат + сестра</span></td><td><button class=\"es\" lang=\"es-AR\">hermanos</button><span class=\"ru l5-translation\">братья и сёстры</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hijo + hija</button><span class=\"ru l5-translation\">сын + дочь</span></td><td><button class=\"es\" lang=\"es-AR\">hijos</button> <small class=\"conjugation-mark\" aria-label=\"A1-06-12\">12</small><span class=\"ru l5-translation\">дети</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">abuelo + abuela</button><span class=\"ru l5-translation\">дедушка + бабушка</span></td><td><button class=\"es\" lang=\"es-AR\">abuelos</button> <small class=\"conjugation-mark\" aria-label=\"A1-06-14\">14</small><span class=\"ru l5-translation\">бабушка и дедушка</span></td></tr></tbody></table><p>Если в группе только женщины или девочки, используется форма женского рода.</p><table class=\"l5-table l5-rules\"><thead><tr><th scope=\"col\">Члены семьи</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div><button class=\"es\" lang=\"es-AR\">hermana + hermana</button></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermanas</button> <small class=\"conjugation-mark\" aria-label=\"A1-06-13\">13</small><span class=\"ru l5-translation\">сёстры</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">hija + hija</button></div></td><td><div><button class=\"es\" lang=\"es-AR\">hijas</button><span class=\"ru l5-translation\">дочери</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">abuela + abuela</button></div></td><td><div><button class=\"es\" lang=\"es-AR\">abuelas</button><span class=\"ru l5-translation\">бабушки</span></div></td></tr></tbody></table>"
     }
   ],
   "examples": [
@@ -92,43 +92,53 @@ window.RIO_LESSONS[6] = {
   "tasks": [
     {
       "instruction": "Поставь día во множественное число.",
-      "answer": "días"
+      "answer": "días",
+      "rule": "A1-06-01"
     },
     {
       "instruction": "Поставь foto во множественное число.",
-      "answer": "fotos"
+      "answer": "fotos",
+      "rule": "A1-06-02"
     },
     {
       "instruction": "Поставь ciudad во множественное число.",
-      "answer": "ciudades"
+      "answer": "ciudades",
+      "rule": "A1-06-03"
     },
     {
       "instruction": "Поставь lápiz во множественное число.",
-      "answer": "lápices"
+      "answer": "lápices",
+      "rule": "A1-06-04"
     },
     {
       "instruction": "Поставь lunes во множественное число.",
-      "answer": "lunes"
+      "answer": "lunes",
+      "rule": "A1-06-05"
     },
     {
       "instruction": "Поставь virus во множественное число.",
-      "answer": "virus"
+      "answer": "virus",
+      "rule": "A1-06-06"
     },
     {
       "instruction": "Поставь canción во множественное число.",
-      "answer": "canciones"
+      "answer": "canciones",
+      "rule": "A1-06-07"
     },
     {
       "instruction": "Поставь país во множественное число.",
-      "answer": "países"
+      "answer": "países",
+      "rule": "A1-06-08"
     },
     {
       "instruction": "Поставь joven во множественное число.",
-      "answer": "jóvenes"
+      "answer": "jóvenes",
+      "rule": "A1-06-09"
     },
     {
       "instruction": "Поставь agua во множественное число.",
-      "answer": "aguas"
+      "answer": "aguas",
+      "rule": "A1-06-10"
     },
     {
       "prompt": "¿Quiénes son?",
@@ -137,7 +147,8 @@ window.RIO_LESSONS[6] = {
       "accepted": [
         "Ellos son los padres de Lola",
         "Estos son los padres de Lola"
-      ]
+      ],
+      "rule": "A1-06-11"
     },
     {
       "prompt": "¿Quiénes son?",
@@ -146,13 +157,15 @@ window.RIO_LESSONS[6] = {
       "accepted": [
         "Ellos son los hijos de Leo",
         "Estos son los hijos de Leo"
-      ]
+      ],
+      "rule": "A1-06-12"
     },
     {
       "prompt": "Рассказ о семье",
       "instruction": "Скажи: «Сёстры Лео живут в Аргентине». Артикль: las.",
       "answer": "Las hermanas de Leo viven en Argentina",
-      "accepted": []
+      "accepted": [],
+      "rule": "A1-06-13"
     },
     {
       "prompt": "Рассказ о семье",
@@ -161,7 +174,8 @@ window.RIO_LESSONS[6] = {
       "accepted": [
         "El abuelo y la abuela de Lola viven en la ciudad",
         "La abuela y el abuelo de Lola viven en la ciudad"
-      ]
+      ],
+      "rule": "A1-06-14"
     }
   ],
   "practiceRevision": "plural-v98",
@@ -340,5 +354,103 @@ window.RIO_LESSONS[6] = {
       "кактус",
       "cactus"
     ]
-  ]
+  ],
+  "taskHelp": {
+    "A1-06-01": {
+      "ruleHtml": "<h4>Образование множественного числа</h4><table class=\"l5-table l5-rules l5-plural\"><thead><tr><th scope=\"col\">Окончание</th><th scope=\"col\">Правило</th><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div>Гласная</div></td><td><div><b>+ s</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano</button><span class=\"ru l5-translation\">брат</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano<b>s</b></button><span class=\"ru l5-translation\">братья</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">madre</button><span class=\"ru l5-translation\">мать</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">madre<b>s</b></button><span class=\"ru l5-translation\">матери</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">abuela</button><span class=\"ru l5-translation\">бабушка</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">abuela<b>s</b></button><span class=\"ru l5-translation\">бабушки</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-02": {
+      "ruleHtml": "<h4>Образование множественного числа</h4><table class=\"l5-table l5-rules l5-plural\"><thead><tr><th scope=\"col\">Окончание</th><th scope=\"col\">Правило</th><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div>Гласная</div></td><td><div><b>+ s</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano</button><span class=\"ru l5-translation\">брат</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano<b>s</b></button><span class=\"ru l5-translation\">братья</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">madre</button><span class=\"ru l5-translation\">мать</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">madre<b>s</b></button><span class=\"ru l5-translation\">матери</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">abuela</button><span class=\"ru l5-translation\">бабушка</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">abuela<b>s</b></button><span class=\"ru l5-translation\">бабушки</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-03": {
+      "ruleHtml": "<h4>Образование множественного числа</h4><table class=\"l5-table l5-rules l5-plural\"><thead><tr><th scope=\"col\">Окончание</th><th scope=\"col\">Правило</th><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div>Согласная</div></td><td><div><b>+ es</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">mujer</button><span class=\"ru l5-translation\">женщина</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">mujer<b>es</b></button><span class=\"ru l5-translation\">женщины</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">ciudad</button><span class=\"ru l5-translation\">город</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">ciudad<b>es</b></button><span class=\"ru l5-translation\">города</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">flor</button><span class=\"ru l5-translation\">цветок</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">flor<b>es</b></button><span class=\"ru l5-translation\">цветы</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-04": {
+      "ruleHtml": "<h4>Образование множественного числа</h4><table class=\"l5-table l5-rules l5-plural\"><thead><tr><th scope=\"col\">Окончание</th><th scope=\"col\">Правило</th><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div><b>-z</b></div></td><td><div><b>z → ces</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">luz</button><span class=\"ru l5-translation\">свет</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">lu<b>ces</b></button><span class=\"ru l5-translation\">огни</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">lápiz</button><span class=\"ru l5-translation\">карандаш</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">lápi<b>ces</b></button><span class=\"ru l5-translation\">карандаши</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-05": {
+      "ruleHtml": "<h4>Образование множественного числа</h4><table class=\"l5-table l5-rules l5-plural\"><thead><tr><th scope=\"col\">Окончание</th><th scope=\"col\">Правило</th><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div>Безударное окончание на -s</div></td><td><div>Без изменения</div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>el</b> lunes</button><span class=\"ru l5-translation\">понедельник</span></div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>los</b> lunes</button><span class=\"ru l5-translation\">понедельники</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\"><b>el</b> virus</button><span class=\"ru l5-translation\">вирус</span></div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>los</b> virus</button><span class=\"ru l5-translation\">вирусы</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-06": {
+      "ruleHtml": "<h4>Образование множественного числа</h4><table class=\"l5-table l5-rules l5-plural\"><thead><tr><th scope=\"col\">Окончание</th><th scope=\"col\">Правило</th><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div>Безударное окончание на -s</div></td><td><div>Без изменения</div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>el</b> lunes</button><span class=\"ru l5-translation\">понедельник</span></div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>los</b> lunes</button><span class=\"ru l5-translation\">понедельники</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\"><b>el</b> virus</button><span class=\"ru l5-translation\">вирус</span></div></td><td><div><button class=\"es\" lang=\"es-AR\"><b>los</b> virus</button><span class=\"ru l5-translation\">вирусы</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-10": {
+      "ruleHtml": "<h4>Образование множественного числа</h4><table class=\"l5-table l5-rules l5-plural\"><thead><tr><th scope=\"col\">Окончание</th><th scope=\"col\">Правило</th><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div>Гласная</div></td><td><div><b>+ s</b></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano</button><span class=\"ru l5-translation\">брат</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermano<b>s</b></button><span class=\"ru l5-translation\">братья</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">madre</button><span class=\"ru l5-translation\">мать</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">madre<b>s</b></button><span class=\"ru l5-translation\">матери</span></div></td></tr><tr><td></td><td></td><td><div><button class=\"es\" lang=\"es-AR\">abuela</button><span class=\"ru l5-translation\">бабушка</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">abuela<b>s</b></button><span class=\"ru l5-translation\">бабушки</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-07": {
+      "ruleHtml": "<h4>Изменение письменного ударения</h4><p>При образовании множественного числа иногда появляется или исчезает знак ударения.</p><table class=\"l5-table l5-rules\"><thead><tr><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div><button class=\"es\" lang=\"es-AR\">canción</button><span class=\"ru l5-translation\">песня</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">canciones</button><span class=\"ru l5-translation\">песни</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">estación</button><span class=\"ru l5-translation\">станция</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">estaciones</button><span class=\"ru l5-translation\">станции</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">país</button><span class=\"ru l5-translation\">страна</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">países</button><span class=\"ru l5-translation\">страны</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">joven</button><span class=\"ru l5-translation\">молодой человек</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">jóvenes</button><span class=\"ru l5-translation\">молодые люди</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-08": {
+      "ruleHtml": "<h4>Изменение письменного ударения</h4><p>При образовании множественного числа иногда появляется или исчезает знак ударения.</p><table class=\"l5-table l5-rules\"><thead><tr><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div><button class=\"es\" lang=\"es-AR\">canción</button><span class=\"ru l5-translation\">песня</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">canciones</button><span class=\"ru l5-translation\">песни</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">estación</button><span class=\"ru l5-translation\">станция</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">estaciones</button><span class=\"ru l5-translation\">станции</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">país</button><span class=\"ru l5-translation\">страна</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">países</button><span class=\"ru l5-translation\">страны</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">joven</button><span class=\"ru l5-translation\">молодой человек</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">jóvenes</button><span class=\"ru l5-translation\">молодые люди</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-09": {
+      "ruleHtml": "<h4>Изменение письменного ударения</h4><p>При образовании множественного числа иногда появляется или исчезает знак ударения.</p><table class=\"l5-table l5-rules\"><thead><tr><th scope=\"col\">Единственное число</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div><button class=\"es\" lang=\"es-AR\">canción</button><span class=\"ru l5-translation\">песня</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">canciones</button><span class=\"ru l5-translation\">песни</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">estación</button><span class=\"ru l5-translation\">станция</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">estaciones</button><span class=\"ru l5-translation\">станции</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">país</button><span class=\"ru l5-translation\">страна</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">países</button><span class=\"ru l5-translation\">страны</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">joven</button><span class=\"ru l5-translation\">молодой человек</span></div></td><td><div><button class=\"es\" lang=\"es-AR\">jóvenes</button><span class=\"ru l5-translation\">молодые люди</span></div></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-06-11": {
+      "ruleHtml": "<h4>Множественное число для обозначения группы людей</h4><p>Для смешанной группы обычно используется форма мужского рода.</p><table class=\"l5-table l5-pairs\"><thead><tr><th scope=\"col\">Члены семьи</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">padre + madre</button><span class=\"ru l5-translation\">отец + мать</span></td><td><button class=\"es\" lang=\"es-AR\">padres</button><span class=\"ru l5-translation\">родители</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hermano + hermana</button><span class=\"ru l5-translation\">брат + сестра</span></td><td><button class=\"es\" lang=\"es-AR\">hermanos</button><span class=\"ru l5-translation\">братья и сёстры</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hijo + hija</button><span class=\"ru l5-translation\">сын + дочь</span></td><td><button class=\"es\" lang=\"es-AR\">hijos</button><span class=\"ru l5-translation\">дети</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">abuelo + abuela</button><span class=\"ru l5-translation\">дедушка + бабушка</span></td><td><button class=\"es\" lang=\"es-AR\">abuelos</button><span class=\"ru l5-translation\">бабушка и дедушка</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "отец",
+          "padre"
+        ],
+        [
+          "мать",
+          "madre"
+        ]
+      ]
+    },
+    "A1-06-12": {
+      "ruleHtml": "<h4>Множественное число для обозначения группы людей</h4><p>Для смешанной группы обычно используется форма мужского рода.</p><table class=\"l5-table l5-pairs\"><thead><tr><th scope=\"col\">Члены семьи</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">padre + madre</button><span class=\"ru l5-translation\">отец + мать</span></td><td><button class=\"es\" lang=\"es-AR\">padres</button><span class=\"ru l5-translation\">родители</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hermano + hermana</button><span class=\"ru l5-translation\">брат + сестра</span></td><td><button class=\"es\" lang=\"es-AR\">hermanos</button><span class=\"ru l5-translation\">братья и сёстры</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hijo + hija</button><span class=\"ru l5-translation\">сын + дочь</span></td><td><button class=\"es\" lang=\"es-AR\">hijos</button><span class=\"ru l5-translation\">дети</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">abuelo + abuela</button><span class=\"ru l5-translation\">дедушка + бабушка</span></td><td><button class=\"es\" lang=\"es-AR\">abuelos</button><span class=\"ru l5-translation\">бабушка и дедушка</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "сын",
+          "hijo"
+        ],
+        [
+          "дочь",
+          "hija"
+        ]
+      ]
+    },
+    "A1-06-13": {
+      "ruleHtml": "<h4>Множественное число для обозначения группы людей</h4><p>Если в группе только женщины или девочки, используется форма женского рода.</p><table class=\"l5-table l5-rules\"><thead><tr><th scope=\"col\">Члены семьи</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><div><button class=\"es\" lang=\"es-AR\">hermana + hermana</button></div></td><td><div><button class=\"es\" lang=\"es-AR\">hermanas</button><span class=\"ru l5-translation\">сёстры</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">hija + hija</button></div></td><td><div><button class=\"es\" lang=\"es-AR\">hijas</button><span class=\"ru l5-translation\">дочери</span></div></td></tr><tr><td><div><button class=\"es\" lang=\"es-AR\">abuela + abuela</button></div></td><td><div><button class=\"es\" lang=\"es-AR\">abuelas</button><span class=\"ru l5-translation\">бабушки</span></div></td></tr></tbody></table>",
+      "words": [
+        [
+          "сестра",
+          "hermana"
+        ],
+        [
+          "жить",
+          "vivir"
+        ]
+      ]
+    },
+    "A1-06-14": {
+      "ruleHtml": "<h4>Множественное число для обозначения группы людей</h4><p>Для смешанной группы обычно используется форма мужского рода.</p><table class=\"l5-table l5-pairs\"><thead><tr><th scope=\"col\">Члены семьи</th><th scope=\"col\">Множественное число</th></tr></thead><tbody><tr><td><button class=\"es\" lang=\"es-AR\">padre + madre</button><span class=\"ru l5-translation\">отец + мать</span></td><td><button class=\"es\" lang=\"es-AR\">padres</button><span class=\"ru l5-translation\">родители</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hermano + hermana</button><span class=\"ru l5-translation\">брат + сестра</span></td><td><button class=\"es\" lang=\"es-AR\">hermanos</button><span class=\"ru l5-translation\">братья и сёстры</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">hijo + hija</button><span class=\"ru l5-translation\">сын + дочь</span></td><td><button class=\"es\" lang=\"es-AR\">hijos</button><span class=\"ru l5-translation\">дети</span></td></tr><tr><td><button class=\"es\" lang=\"es-AR\">abuelo + abuela</button><span class=\"ru l5-translation\">дедушка + бабушка</span></td><td><button class=\"es\" lang=\"es-AR\">abuelos</button><span class=\"ru l5-translation\">бабушка и дедушка</span></td></tr></tbody></table>",
+      "words": [
+        [
+          "дедушка",
+          "abuelo"
+        ],
+        [
+          "бабушка",
+          "abuela"
+        ],
+        [
+          "жить",
+          "vivir"
+        ]
+      ]
+    }
+  }
 };

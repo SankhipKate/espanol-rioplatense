@@ -96,3 +96,53 @@ window.RIO_LESSONS[3].footnotes={"sections":{"0":[[20,"Согласование 
 
 
 window.RIO_LESSONS[3].tasks[3].accepted = [...(window.RIO_LESSONS[3].tasks[3].accepted || []), "Paula, ¿de dónde sos vos?"];
+
+// Unified per-task hints: original theory, task prompts and answer keys preserved.
+{
+  const lessonNo=3,l=window.RIO_LESSONS[lessonNo];
+
+  const es=text=>'<button class="es" lang="es-AR">'+text+'</button>';
+  const id=n=>'A1-'+String(lessonNo).padStart(2,'0')+'-'+String(n).padStart(2,'0');
+  const hints={};
+  const fromVocab=(...keys)=>keys.map(key=>{
+    const row=available.find(w=>w[1]===key);
+    if(!row)throw Error('Unknown hint word: '+key);
+    return row.slice(0,2);
+  });
+  const add=(n,ruleHtml,words=[])=>{
+    const code=id(n);l.tasks[n-1].rule=code;hints[code]={...(ruleHtml?{ruleHtml}:{}),words};
+  };
+  const ex=([sp,ru])=>'<p class="study-example">'+es(sp)+'<br><span class="ru">'+ru+'</span></p>';
+  const dialog=n=>ex(l.dialogue[n].slice(1));
+  const example=n=>ex(l.examples[n]);
+  const ids=(...ns)=>ns.map(id);
+  const mark=(...ns)=>'<small class="conjugation-mark" aria-label="'+ids(...ns).join(', ')+'">'+ns.map(n=>String(n).padStart(2,'0')).join(' · ')+'</small>';
+  l.taskHelp=hints;
+
+  const available=[...l.practiceVocabulary,...l.practiceHints];
+  const paras=l.sections[1].html.match(/<p>[\s\S]*?<\/p>/g);
+  const ruleCountry=paras[0]+paras[1],ruleNationality=paras[2];
+  const distinction=l.sections[0].html;
+  add(1,paras[1]);
+  add(2,ruleCountry,fromVocab('Rusia'));
+  add(3,ruleCountry,fromVocab('Argentina'));
+  add(4,paras[1]);
+  add(5,ruleNationality,fromVocab('Rusia'));
+  add(6,ruleNationality,fromVocab('argentino / argentina'));
+  add(7,ruleNationality,fromVocab('argentino / argentina'));
+  add(8,ruleNationality,fromVocab('ruso / rusa'));
+  add(9,ruleNationality,fromVocab('argentino / argentina'));
+  add(10,example(4));
+  add(11,example(5),fromVocab('Argentina'));
+  add(12,distinction,fromVocab('español'));
+  add(13,distinction,fromVocab('país'));
+  add(14,distinction,fromVocab('nacionalidad'));
+  add(15,distinction,fromVocab('idioma','hablás'));
+  l.hintStudyMarks={
+    dialogueRows:{0:ids(1),1:ids(2),2:ids(3),3:ids(6),4:ids(7)},
+    exampleRows:{1:ids(5),2:ids(8),3:ids(9),4:ids(10),5:ids(11)},
+    vocabularyRows:{'español':ids(12),'país':ids(13),'nacionalidad':ids(14),'idioma':ids(15)}
+  };
+  l.sections[1].html=l.sections[1].html.replace(paras[1],paras[1].replace('</p>',mark(4)+'</p>'));
+
+}

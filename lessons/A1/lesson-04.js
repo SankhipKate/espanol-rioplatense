@@ -172,35 +172,40 @@ window.RIO_LESSONS[4] = {
       "after": "en Rosario.",
       "translation": "Я живу в Росарио.",
       "answer": "vivo",
-      "title": "Вставь глагол vivir в правильной форме"
+      "title": "Вставь глагол vivir в правильной форме",
+      "rule": "A1-04-02"
     },
     {
       "type": "fill",
       "before": "Vos",
       "after": "en Buenos Aires.",
       "translation": "Ты живёшь в Буэнос-Айресе.",
-      "answer": "vivís"
+      "answer": "vivís",
+      "rule": "A1-04-03"
     },
     {
       "type": "fill",
       "before": "Ella",
       "after": "en Córdoba.",
       "translation": "Она живёт в Кордове.",
-      "answer": "vive"
+      "answer": "vive",
+      "rule": "A1-04-04"
     },
     {
       "type": "fill",
       "before": "Nosotras",
       "after": "en Montevideo.",
       "translation": "Мы живём в Монтевидео.",
-      "answer": "vivimos"
+      "answer": "vivimos",
+      "rule": "A1-04-05"
     },
     {
       "type": "fill",
       "before": "Ellos",
       "after": "en el centro.",
       "translation": "Они живут в центре.",
-      "answer": "viven"
+      "answer": "viven",
+      "rule": "A1-04-06"
     },
     {
       "dialogue": [
@@ -215,7 +220,8 @@ window.RIO_LESSONS[4] = {
       "placePrefixes": [
         "soy de",
         "yo soy de"
-      ]
+      ],
+      "rule": "A1-04-07"
     },
     {
       "dialogue": [
@@ -230,7 +236,8 @@ window.RIO_LESSONS[4] = {
       "placePrefixes": [
         "vivo en",
         "yo vivo en"
-      ]
+      ],
+      "rule": "A1-04-08"
     },
     {
       "dialogue": [
@@ -245,7 +252,8 @@ window.RIO_LESSONS[4] = {
       "accepted": [
         "Nosotros vivimos en un pueblo.",
         "Nosotras vivimos en un pueblo."
-      ]
+      ],
+      "rule": "A1-04-09"
     },
     {
       "dialogue": [
@@ -260,7 +268,8 @@ window.RIO_LESSONS[4] = {
       "accepted": [
         "Vive en el campo.",
         "Ella vive en el campo."
-      ]
+      ],
+      "rule": "A1-04-10"
     },
     {
       "dialogue": [
@@ -276,7 +285,8 @@ window.RIO_LESSONS[4] = {
         "viven en",
         "ellos viven en",
         "marta y luis viven en"
-      ]
+      ],
+      "rule": "A1-04-11"
     },
     {
       "dialogue": [
@@ -299,7 +309,8 @@ window.RIO_LESSONS[4] = {
         "Vivo en la calle Florida, número 240, piso 3, depto. B.",
         "Yo vivo en la calle Florida, número 240, piso 3, depto. B."
       ],
-      "context": "Лусия записывает адрес Нико для отправки письма."
+      "context": "Лусия записывает адрес Нико для отправки письма.",
+      "rule": "A1-04-12"
     },
     {
       "dialogue": [
@@ -316,7 +327,8 @@ window.RIO_LESSONS[4] = {
         "Código postal es 1005.",
         "1005.",
         "El código postal es el 1005"
-      ]
+      ],
+      "rule": "A1-04-13"
     },
     {
       "dialogue": [
@@ -330,7 +342,8 @@ window.RIO_LESSONS[4] = {
       "answer": "Vivo en el centro.",
       "accepted": [
         "Yo vivo en el centro."
-      ]
+      ],
+      "rule": "A1-04-14"
     },
     {
       "context": "Теперь Нико хочет отправить письмо Лусии.",
@@ -342,7 +355,8 @@ window.RIO_LESSONS[4] = {
         "¿Cuál es tu dirección?",
         "¿Tu dirección?",
         "Cuál es la dirección"
-      ]
+      ],
+      "rule": "A1-04-15"
     }
   ],
   "joke": {
@@ -429,11 +443,11 @@ window.RIO_LESSONS[4] = {
     },
     {
       "title": "Откуда ты и где ты живёшь?",
-      "html": "<p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p>"
+      "html": "<p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район. <small class=\"conjugation-mark\" aria-label=\"A1-04-07, A1-04-08, A1-04-09, A1-04-10, A1-04-11, A1-04-14\">07–11, 14</small></p>"
     },
     {
       "title": "Адрес",
-      "html": "<p><button class=\"es\" lang=\"es-AR\">Calle Florida, número 240, piso 3, departamento B.</button><br><span class=\"ru\">Улица Флорида, дом 240, этаж 3, квартира B.</span></p><p>В адресе сначала называют улицу и номер дома, затем этаж и квартиру. Почтовый индекс указывают отдельно.</p>"
+      "html": "<p><button class=\"es\" lang=\"es-AR\">Calle Florida, número 240, piso 3, departamento B.</button><br><span class=\"ru\">Улица Флорида, дом 240, этаж 3, квартира B.</span></p><p>В адресе сначала называют улицу и номер дома, затем этаж и квартиру. Почтовый индекс указывают отдельно. <small class=\"conjugation-mark\" aria-label=\"A1-04-12, A1-04-13\">12–13</small></p>"
     }
   ],
   "pronounNote": "<p>Местоимение обычно опускают, если собеседнику понятно, о ком речь: <button class=\"es\" lang=\"es-AR\">Vivo en Rosario.</button> — «Я живу в Росарио». Его произносят, чтобы выделить или противопоставить людей: <button class=\"es\" lang=\"es-AR\">Yo vivo en Rosario, pero vos vivís en Córdoba.</button> — «Я живу в Росарио, а ты — в Кордове».</p><p>Если по форме нельзя понять, кто именно имеется в виду, назови человека или добавь местоимение: <button class=\"es\" lang=\"es-AR\">Ella vive en Rosario, pero él vive en Córdoba.</button> — «Она живёт в Росарио, а он — в Кордове». Форма <button class=\"es\" lang=\"es-AR\">vive</button> подходит и для «он», и для «она», и для вежливого «Вы»; <button class=\"es\" lang=\"es-AR\">viven</button> — для «они» и «вы» (несколько человек). Если собеседники уже знают, о ком речь, местоимение и здесь можно опустить. В разговоре его добавляют для ясности, а не по обязательному правилу для третьего лица.</p>",
@@ -482,5 +496,133 @@ window.RIO_LESSONS[4] = {
       ]
     ]
   },
-  "practiceRevision": "conjugation-v125"
+  "practiceRevision": "conjugation-v125",
+  "taskHelp": {
+    "A1-04-01": {
+      "ruleHtml": "<h4>Спряжение глагола vivir</h4><p>У правильных глаголов на -ir в настоящем времени меняется окончание. У vivir основа viv-.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": []
+    },
+    "A1-04-02": {
+      "ruleHtml": "<h4>Спряжение глагола vivir</h4><p>У правильных глаголов на -ir в настоящем времени меняется окончание. У vivir основа viv-.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": []
+    },
+    "A1-04-03": {
+      "ruleHtml": "<h4>Спряжение глагола vivir</h4><p>У правильных глаголов на -ir в настоящем времени меняется окончание. У vivir основа viv-.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": []
+    },
+    "A1-04-04": {
+      "ruleHtml": "<h4>Спряжение глагола vivir</h4><p>У правильных глаголов на -ir в настоящем времени меняется окончание. У vivir основа viv-.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": []
+    },
+    "A1-04-05": {
+      "ruleHtml": "<h4>Спряжение глагола vivir</h4><p>У правильных глаголов на -ir в настоящем времени меняется окончание. У vivir основа viv-.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": []
+    },
+    "A1-04-06": {
+      "ruleHtml": "<h4>Спряжение глагола vivir</h4><p>У правильных глаголов на -ir в настоящем времени меняется окончание. У vivir основа viv-.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": []
+    },
+    "A1-04-07": {
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении.</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">Soy de Rosario.</button><br><span class=\"ru\">Я из Росарио.</span></p>",
+      "words": []
+    },
+    "A1-04-08": {
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": []
+    },
+    "A1-04-09": {
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": [
+        [
+          "посёлок",
+          "pueblo"
+        ]
+      ]
+    },
+    "A1-04-10": {
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": [
+        [
+          "за городом, сельская местность",
+          "campo"
+        ]
+      ]
+    },
+    "A1-04-11": {
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": []
+    },
+    "A1-04-14": {
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "words": [
+        [
+          "центр",
+          "centro"
+        ]
+      ]
+    },
+    "A1-04-12": {
+      "ruleHtml": "<h4>Адрес</h4><p>В адресе сначала называют улицу и номер дома, затем этаж и квартиру. Почтовый индекс указывают отдельно.</p>",
+      "words": [
+        [
+          "улица",
+          "calle"
+        ],
+        [
+          "номер",
+          "número"
+        ],
+        [
+          "этаж",
+          "piso"
+        ],
+        [
+          "квартира",
+          "departamento"
+        ]
+      ]
+    },
+    "A1-04-13": {
+      "ruleHtml": "<h4>Адрес</h4><p>В адресе сначала называют улицу и номер дома, затем этаж и квартиру. Почтовый индекс указывают отдельно.</p>",
+      "words": [
+        [
+          "почтовый индекс",
+          "código postal"
+        ]
+      ]
+    },
+    "A1-04-15": {
+      "ruleHtml": "<h4>Адрес</h4><p>В адресе сначала называют улицу и номер дома, затем этаж и квартиру. Почтовый индекс указывают отдельно.</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿Dirección?</button><br><span class=\"ru\">Адрес?</span></p>",
+      "words": [
+        [
+          "адрес",
+          "dirección"
+        ]
+      ]
+    }
+  },
+  "hintStudyMarks": {
+    "dialogueRows": {
+      "4": [
+        "A1-04-15"
+      ]
+    },
+    "conjugationRows": {
+      "0": [
+        "A1-04-02"
+      ],
+      "1": [
+        "A1-04-03"
+      ],
+      "2": [
+        "A1-04-04"
+      ],
+      "3": [
+        "A1-04-05"
+      ],
+      "4": [
+        "A1-04-06"
+      ]
+    }
+  }
 };

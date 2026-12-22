@@ -49,6 +49,13 @@ function alignGenderTables(){
   }
   for(const [i,width] of widths.entries())group.style.setProperty('--gender-'+i,width+'px');
 }
+// Compact developer references, outside the voiced Spanish text.
+function hintStudyMark(group,key){
+  const codes=lesson?.hintStudyMarks?.[group]?.[key];
+  if(!Array.isArray(codes))return '';
+  const valid=codes.filter(code=>/^[AB][1-2]-\d{2}-\d{2}$/.test(code));
+  return valid.length?' <small class="conjugation-mark" aria-label="'+valid.join(', ')+'">'+valid.map(code=>code.slice(-2)).join(' · ')+'</small>':'';
+}
 function theory(){
   const goal=lesson.objective?card('Цель урока','<p>'+lesson.objective+'</p>'+(lesson.estimatedDuration?'<p class="usage-note">Примерное время: '+lesson.estimatedDuration+'.</p>':'')):'';
   const seenTopics=new Set();
@@ -87,7 +94,7 @@ function theory(){
   };
   const refs=lesson.footnotes||{};
   const dialogueNote=i=>lesson.dialogueNotes?.[i]?'<p class="dialogue-note">'+lesson.dialogueNotes[i]+'</p>':'';
-  const dialogue=lesson.dialogue?card(lesson.dialogueTitle||'Диалог',annotate('<p class="usage-note">Нажми на испанскую реплику, чтобы услышать произношение.</p><div class="dialogue">'+lesson.dialogue.map(([n,sp,ru],i)=>dialogueNote(i)+'<div class="turn"><div class="speaker">'+n+'</div><div class="utterance">'+es(sp)+'<br><span class="ru">'+ru+'</span></div></div>').join('')+dialogueNote(lesson.dialogue.length)+'</div>',refs.dialogue)):'';
+  const dialogue=lesson.dialogue?card(lesson.dialogueTitle||'Диалог',annotate('<p class="usage-note">Нажми на испанскую реплику, чтобы услышать произношение.</p><div class="dialogue">'+lesson.dialogue.map(([n,sp,ru],i)=>dialogueNote(i)+'<div class="turn"><div class="speaker">'+n+'</div><div class="utterance">'+es(sp)+hintStudyMark("dialogueRows",i)+'<br><span class="ru">'+ru+'</span></div></div>').join('')+dialogueNote(lesson.dialogue.length)+'</div>',refs.dialogue)):'';
   const escStudy=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const studyText=value=>String(value??'').split(/([A-Za-zÀ-ÖØ-öø-ÿ]+(?: +[A-Za-zÀ-ÖØ-öø-ÿ]+)*)/).map((part,i)=>i%2?es(part):escStudy(part)).join('');
   const studyExample=([sp,ru,note])=>'<p class="study-example">'+es(sp)+'<br><span class="ru">'+escStudy(ru)+'</span>'+(note?' <span>'+studyText(note)+'</span>':'')+'</p>';
@@ -102,12 +109,12 @@ function theory(){
       section={...section,remainingStudy:section.studyPoints.filter(p=>!used.has(p.id))};
     }
     if(section.pronouns){body+='<h3>Личные местоимения</h3><table class="reference-table"><tr><th>Местоимение</th><th>Перевод</th></tr>'+section.pronouns.map(([person,translation])=>'<tr><td>'+person+historyBook(lesson.history?.pronouns?.[person])+'</td><td><span class="ru">'+translation+'</span></td></tr>').join('')+'</table>';}
-    if(section.conjugation){const hasTranslation=section.conjugation.some(row=>row[2]);const rows=section.conjugation.map(([person,form,translation])=>'<tr><td>'+person+'</td>'+(hasTranslation?'<td><span class="ru">'+(translation||'')+'</span></td>':'')+'<td>'+es(form)+'</td></tr>').join('');body+=(section.conjugationTitle?'<h3>'+section.conjugationTitle+'</h3>':'')+(section.conjugationRule?'<div class="study-point" tabindex="-1" id="rule-'+section.conjugationRule+'">':'')+(section.conjugationIntro||'')+'<table class="reference-table"><tr><th>Местоимение</th>'+(hasTranslation?'<th>Перевод</th>':'')+'<th>Форма'+(section.conjugationRule?' <small class=\"conjugation-mark\" aria-label=\"'+section.conjugationRule+'\">'+section.conjugationRule.slice(-2)+'</small>':'')+'</th></tr>'+rows+'</table>'+(section.conjugationRule?'</div>':'')+(section.afterConjugation||'');}
+    if(section.conjugation){const hasTranslation=section.conjugation.some(row=>row[2]);const rows=section.conjugation.map(([person,form,translation],i)=>'<tr><td>'+person+'</td>'+(hasTranslation?'<td><span class="ru">'+(translation||'')+'</span></td>':'')+'<td>'+es(form)+hintStudyMark('conjugationRows',i)+'</td></tr>').join('');body+=(section.conjugationTitle?'<h3>'+section.conjugationTitle+'</h3>':'')+(section.conjugationRule?'<div class="study-point" tabindex="-1" id="rule-'+section.conjugationRule+'">':'')+(section.conjugationIntro||'')+'<table class="reference-table"><tr><th>Местоимение</th>'+(hasTranslation?'<th>Перевод</th>':'')+'<th>Форма'+(section.conjugationRule?' <small class=\"conjugation-mark\" aria-label=\"'+section.conjugationRule+'\">'+section.conjugationRule.slice(-2)+'</small>':'')+'</th></tr>'+rows+'</table>'+(section.conjugationRule?'</div>':'')+(section.afterConjugation||'');}
     return card(section.title,annotate(addHistory(body+(section.remainingStudy||[]).map(studyHtml).join(''),lesson.history?.sections?.[index]),refs.sections?.[index]));
   }).join('');
   const legacyTheory=lesson.sections?'':(lesson.explanation||[]).length?card(lesson.explanationTitle||lesson.theoryTitle||'Грамматика',lesson.explanation.join('')):'';
-  const legacyConjugation=!lesson.sections&&(lesson.conjugation||[]).length?card(lesson.conjugationTitle||'Спряжение','<table class="reference-table"><tr><th>Местоимение</th><th>Форма</th></tr>'+lesson.conjugation.map(([person,form])=>'<tr><td>'+person+'</td><td>'+es(form)+'</td></tr>').join('')+'</table>'):'';
-  const examples=lesson.examples?.length?card('Примеры',annotate('<table class="reference-table examples-table'+(lesson.wideExamples?' lesson-wide-examples':'')+'">'+lesson.examples.map(x=>'<tr><td>'+es(x[0])+'</td><td><span class="ru">'+x[1]+'</span></td></tr>').join('')+'</table>'+(lesson.afterExamples||''),refs.examples)):'';
+  const legacyConjugation=!lesson.sections&&(lesson.conjugation||[]).length?card(lesson.conjugationTitle||'Спряжение','<table class="reference-table"><tr><th>Местоимение</th><th>Форма</th></tr>'+lesson.conjugation.map(([person,form],i)=>'<tr><td>'+person+'</td><td>'+es(form)+hintStudyMark('conjugationRows',i)+'</td></tr>').join('')+'</table>'):'';
+  const examples=lesson.examples?.length?card('Примеры',annotate('<table class="reference-table examples-table'+(lesson.wideExamples?' lesson-wide-examples':'')+'">'+lesson.examples.map((x,i)=>'<tr><td>'+es(x[0])+hintStudyMark('exampleRows',i)+'</td><td><span class="ru">'+x[1]+'</span></td></tr>').join('')+'</table>'+(lesson.afterExamples||''),refs.examples)):'';
   const words=lesson.vocabulary||lesson.addressWords||[];
   const vocab=words.length?card('Словарь',annotate(dictionary(words,!!lesson.vocabularyOrdered,lesson.etymology||{},lesson.history?.vocabulary||{},lesson.dictionaryClass)+(lesson.afterVocabulary||''),refs.vocabulary)):'';
   const pronouns=lesson.pronounNote?card('Когда нужны местоимения',lesson.pronounNote,'lesson-4-pronouns'):'';
@@ -317,7 +324,7 @@ window.addEventListener('pagehide',savePractice);
 function dictionary(words,keepOrder=false,etymology=null,history={},tableClass=''){
   const mainDictionary=etymology!==null;
   const renderTerm=([,sp,note])=>{
-    const button=es(sp);
+    const button=es(sp)+(mainDictionary?hintStudyMark('vocabularyRows',sp):'');
     if(!mainDictionary||!note)return button;
     const plainNote=note.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
     return button+'<span class="dictionary-note">('+plainNote+')</span>';
