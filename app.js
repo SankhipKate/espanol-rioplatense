@@ -102,7 +102,7 @@ function theory(){
       section={...section,remainingStudy:section.studyPoints.filter(p=>!used.has(p.id))};
     }
     if(section.pronouns){body+='<h3>Личные местоимения</h3><table class="reference-table"><tr><th>Местоимение</th><th>Перевод</th></tr>'+section.pronouns.map(([person,translation])=>'<tr><td>'+person+historyBook(lesson.history?.pronouns?.[person])+'</td><td><span class="ru">'+translation+'</span></td></tr>').join('')+'</table>';}
-    if(section.conjugation){const hasTranslation=section.conjugation.some(row=>row[2]);const rows=section.conjugation.map(([person,form,translation])=>'<tr><td>'+person+'</td>'+(hasTranslation?'<td><span class="ru">'+(translation||'')+'</span></td>':'')+'<td>'+es(form)+'</td></tr>').join('');body+=(section.conjugationTitle?'<h3>'+section.conjugationTitle+'</h3>':'')+(section.conjugationIntro||'')+'<table class="reference-table"><tr><th>Местоимение</th>'+(hasTranslation?'<th>Перевод</th>':'')+'<th>Форма</th></tr>'+rows+'</table>'+(section.afterConjugation||'');}
+    if(section.conjugation){const hasTranslation=section.conjugation.some(row=>row[2]);const rows=section.conjugation.map(([person,form,translation])=>'<tr><td>'+person+'</td>'+(hasTranslation?'<td><span class="ru">'+(translation||'')+'</span></td>':'')+'<td>'+es(form)+'</td></tr>').join('');body+=(section.conjugationTitle?'<h3>'+section.conjugationTitle+'</h3>':'')+(section.conjugationRule?'<div class="study-point" tabindex="-1" id="rule-'+section.conjugationRule+'">':'')+(section.conjugationIntro||'')+'<table class="reference-table"><tr><th>Местоимение</th>'+(hasTranslation?'<th>Перевод</th>':'')+'<th>Форма'+(section.conjugationRule?' <small class=\"conjugation-mark\" aria-label=\"'+section.conjugationRule+'\">'+section.conjugationRule.slice(-2)+'</small>':'')+'</th></tr>'+rows+'</table>'+(section.conjugationRule?'</div>':'')+(section.afterConjugation||'');}
     return card(section.title,annotate(addHistory(body+(section.remainingStudy||[]).map(studyHtml).join(''),lesson.history?.sections?.[index]),refs.sections?.[index]));
   }).join('');
   const legacyTheory=lesson.sections?'':(lesson.explanation||[]).length?card(lesson.explanationTitle||lesson.theoryTitle||'Грамматика',lesson.explanation.join('')):'';
@@ -426,6 +426,12 @@ function edited(i, fromDictation=false){
   if(session&&!fromDictation)listen();
 }
 function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\p{P}]/gu,'').trim().replace(/\s+/g,' ')}
+function matchesConjugation(raw,forms){
+  const groups=[['yo'],['vos'],['el','ella','usted'],['nosotros','nosotras'],['ellos','ellas','ustedes']];
+  const tokens=norm(String(raw).replace(/[,;\n\r]+/g,' ')).split(' ');let k=0;
+  for(let i=0;i<forms.length;i++){if(groups[i].includes(tokens[k]))k++;if(tokens[k++]!==norm(forms[i]))return false;}
+  return k===tokens.length;
+}
 function matchesPlace(value,prefixes){
   return prefixes.some(p=>{const prefix=norm(p)+" "; if(!value.startsWith(prefix))return false; const place=value.slice(prefix.length); return /\p{L}/u.test(place)&&/^[\p{L}\p{N} -]+$/u.test(place)&&! /^(?:el|la|los|las|un|una|de|en|no|si)$/.test(place)&&! /(?:^| )(?:no|pero|vivo|vives|vivis|vive|vivimos|viven|soy|sos|somos|son)(?: |$)/.test(place);});
 }
@@ -437,7 +443,7 @@ function verify(i){
     return;
   }
   const t=lesson.tasks[i], value=norm($('field'+i).value);
-  const ok=t.placePrefixes ? matchesPlace(value,t.placePrefixes) : t.numeric ? /^[0-9]{3,10}$/.test(value) : t.prefix ? value.startsWith(norm(t.prefix)) && value.length>norm(t.prefix).length : t.free ? value.length>0 : [t.answer,...(t.accepted||[])].some(v=>norm(v)===value);
+  const ok=t.conjugation ? matchesConjugation($('field'+i).value,t.conjugation) : t.placePrefixes ? matchesPlace(value,t.placePrefixes) : t.numeric ? /^[0-9]{3,10}$/.test(value) : t.prefix ? value.startsWith(norm(t.prefix)) && value.length>norm(t.prefix).length : t.free ? value.length>0 : [t.answer,...(t.accepted||[])].some(v=>norm(v)===value);
   $('note'+i).textContent=ok?'Верно':'Попробуй ещё раз'; colorAnswer(i,t,ok);
   if(ok){answers[i]=true;$('action').classList.add('ready');$('action').textContent='Далее';$('action').disabled=false}
   detach();listen();savePractice();

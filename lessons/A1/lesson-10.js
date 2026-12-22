@@ -44,15 +44,15 @@ window.RIO_LESSONS[10] = {
   "sections": [
     {
       "title": "Формы tener",
-      "html": "<p>Когда говорим о возрасте, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">tener</button>. Сначала выбираем форму глагола, затем называем число и добавляем <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Tener в настоящем времени</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tengo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button></td></tr></tbody></table>"
+      "html": "<p>Когда говорим о возрасте, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">tener</button>. Сначала выбираем форму глагола, затем называем число и добавляем <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Tener в настоящем времени <small class=\"conjugation-mark\" aria-label=\"A1-10-01\">01</small></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tengo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button></td></tr></tbody></table>"
     },
     {
       "title": "Как говорить о возрасте",
-      "html": "<div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-01\"><div class=\"study-mark\"><span>A1-10-01</span></div><h4 class=\"study-heading\">Свой возраст</h4><div data-task-example><p><strong><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo</button> + число + <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy de Córdoba y tengo doce años.</button><br><span class=\"ru\">Я из Кордовы, и мне двенадцать лет.</span></p><p>Если собеседник уже спросил о возрасте, можно не повторять <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">— ¿Cuántos años tenés? — Tengo quince.</button><br><span class=\"ru\">Сколько тебе лет? — Пятнадцать.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-02\"><div class=\"study-mark\"><span>A1-10-02</span></div><h4 class=\"study-heading\">Возраст собеседника: на «ты»</h4><div data-task-example><p>Если обращаешься на <button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button>, спрашивай с формой <button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tenés, Camila?</button><br><span class=\"ru\">Сколько тебе лет, Камила?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-03\"><div class=\"study-mark\"><span>A1-10-03</span></div><h4 class=\"study-heading\">Возраст собеседника: на «вы»</h4><div data-task-example><p>В вежливом обращении к одному человеку используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button>. Если неясно, о ком спрашиваешь, добавь <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted, señor?</button><br><span class=\"ru\">Сколько вам лет, сеньор?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-04\"><div class=\"study-mark\"><span>A1-10-04</span></div><h4 class=\"study-heading\">Возраст другого человека</h4><div data-task-example><p>Когда говоришь об одном человеке, используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene diez años.</button><br><span class=\"ru\">Моей сестре десять лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene catorce años.</button><br><span class=\"ru\">Моему брату четырнадцать лет.</span></p><p>Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted?</button><br><span class=\"ru\">Сколько вам лет?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene su hijo?</button><br><span class=\"ru\">Сколько лет вашему сыну?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-05\"><div class=\"study-mark\"><span>A1-10-05</span></div><h4 class=\"study-heading\">Нам по … лет</h4><div data-task-example><p>Говоришь о себе и ещё о ком-то? Используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano y yo tenemos trece años.</button><br><span class=\"ru\">Нам с братом по тринадцать лет.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-06\"><div class=\"study-mark\"><span>A1-10-06</span></div><h4 class=\"study-heading\">Сколько лет им или вам</h4><div data-task-example><p>Если говоришь о нескольких других людях или обращаешься к нескольким собеседникам, используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hijos tienen quince años.</button><br><span class=\"ru\">Моим детям по пятнадцать лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tienen ustedes?</button><br><span class=\"ru\">Сколько вам лет? (Вопрос к нескольким людям.)</span></p></div></div>"
+      "html": "<div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-02\"><div class=\"study-mark\"><span>A1-10-02</span></div><h4 class=\"study-heading\">Свой возраст</h4><div data-task-example><p><strong><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo</button> + число + <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy de Córdoba y tengo doce años.</button><br><span class=\"ru\">Я из Кордовы, и мне двенадцать лет.</span></p><p>Если собеседник уже спросил о возрасте, можно не повторять <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">— ¿Cuántos años tenés? — Tengo quince.</button><br><span class=\"ru\">Сколько тебе лет? — Пятнадцать.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-03\"><div class=\"study-mark\"><span>A1-10-03</span></div><h4 class=\"study-heading\">Возраст собеседника: на «ты»</h4><div data-task-example><p>Если обращаешься на <button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button>, спрашивай с формой <button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tenés, Camila?</button><br><span class=\"ru\">Сколько тебе лет, Камила?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-04\"><div class=\"study-mark\"><span>A1-10-04</span></div><h4 class=\"study-heading\">Возраст собеседника: на «вы»</h4><div data-task-example><p>В вежливом обращении к одному человеку используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button>. Если неясно, о ком спрашиваешь, добавь <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted, señor?</button><br><span class=\"ru\">Сколько вам лет, сеньор?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-05\"><div class=\"study-mark\"><span>A1-10-05</span></div><h4 class=\"study-heading\">Возраст другого человека</h4><div data-task-example><p>Когда говоришь об одном человеке, используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene diez años.</button><br><span class=\"ru\">Моей сестре десять лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene catorce años.</button><br><span class=\"ru\">Моему брату четырнадцать лет.</span></p><p>Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted?</button><br><span class=\"ru\">Сколько вам лет?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene su hijo?</button><br><span class=\"ru\">Сколько лет вашему сыну?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-06\"><div class=\"study-mark\"><span>A1-10-06</span></div><h4 class=\"study-heading\">Нам по … лет</h4><div data-task-example><p>Говоришь о себе и ещё о ком-то? Используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano y yo tenemos trece años.</button><br><span class=\"ru\">Нам с братом по тринадцать лет.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-07\"><div class=\"study-mark\"><span>A1-10-07</span></div><h4 class=\"study-heading\">Сколько лет им или вам</h4><div data-task-example><p>Если говоришь о нескольких других людях или обращаешься к нескольким собеседникам, используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hijos tienen quince años.</button><br><span class=\"ru\">Моим детям по пятнадцать лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tienen ustedes?</button><br><span class=\"ru\">Сколько вам лет? (Вопрос к нескольким людям.)</span></p></div></div>"
     },
     {
       "title": "Как строятся числа",
-      "html": "<p>Цифры от 0 до 9 уже знакомы по уроку 9.</p><h4>От 10 до 19</h4><p>Формы от 10 до 15 нужно запомнить.</p><p>От 16 до 19 пишем число одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">dieci-</button> + цифра.</p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>10</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diez</button></td><td>15</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">quince</button></td></tr><tr><td>11</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">once</button><small class=\"a110-number-mark\" aria-label=\"Задание 7\">07</small></td><td>16</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dieciséis</button><small class=\"a110-number-mark\" aria-label=\"Задание 9\">09</small></td></tr><tr><td>12</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">doce</button></td><td>17</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diecisiete</button><small class=\"a110-number-mark\" aria-label=\"Задание 10\">10</small></td></tr><tr><td>13</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trece</button></td><td>18</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dieciocho</button><small class=\"a110-number-mark\" aria-label=\"Задание 11\">11</small></td></tr><tr><td>14</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">catorce</button><small class=\"a110-number-mark\" aria-label=\"Задание 8\">08</small></td><td>19</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diecinueve</button><small class=\"a110-number-mark\" aria-label=\"Задание 12\">12</small></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene dieciséis años y yo tengo diecisiete.</button><br><span class=\"ru\">Моему брату шестнадцать лет, а мне семнадцать.</span></p><h4>От 20 до 29</h4><p>От 21 до 29 пишем одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">veinti-</button> + цифра.</p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>20</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinte</button><small class=\"a110-number-mark\" aria-label=\"Задание 13\">13</small></td><td>25</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinticinco</button></td></tr><tr><td>21</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiuno</button><small class=\"a110-number-mark\" aria-label=\"Задание 21\">21</small></td><td>26</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiséis</button></td></tr><tr><td>22</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintidós</button><small class=\"a110-number-mark\" aria-label=\"Задание 14\">14</small></td><td>27</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintisiete</button></td></tr><tr><td>23</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintitrés</button></td><td>28</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiocho</button></td></tr><tr><td>24</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinticuatro</button></td><td>29</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintinueve</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene veinte años y mi hermano tiene veintidós.</button><br><span class=\"ru\">Моей сестре двадцать лет, а брату двадцать два.</span></p><h4>От 30 до 100</h4><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>30</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">treinta</button></td><td>70</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">setenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 18\">18</small></td></tr><tr><td>40</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuarenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 15\">15</small></td><td>80</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ochenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 19\">19</small></td></tr><tr><td>50</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cincuenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 16\">16</small></td><td>90</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">noventa</button><small class=\"a110-number-mark\" aria-label=\"Задание 20\">20</small></td></tr><tr><td>60</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">sesenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 17\">17</small></td><td>100</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cien</button><small class=\"a110-number-mark\" aria-label=\"Задание 23\">23</small></td></tr></tbody></table><p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi mamá tiene cuarenta y cuatro años.</button><br><span class=\"ru\">Моей маме сорок четыре года.</span></p><h4>Числа, которые заканчиваются на 1</h4><p>Перед <button type=\"button\" class=\"es\" lang=\"es-AR\">año</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button> форма <button type=\"button\" class=\"es\" lang=\"es-AR\">uno</button> сокращается до <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Un año.</button><br><span class=\"ru\">Один год.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene veintiún años.</button><br><span class=\"ru\">Ему / ей двадцать один год.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene veintiuno.</button><br><span class=\"ru\">Ему / ей двадцать один.</span></p><div class=\"study-mark\"><span>A1-10-22</span></div><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene treinta y un años.</button><br><span class=\"ru\">Ему / ей тридцать один год.</span></p><h4>Ровно 100</h4><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi abuelo tiene cien años.</button><br><span class=\"ru\">Моему дедушке сто лет.</span></p>"
+      "html": "<p>Цифры от 0 до 9 уже знакомы по уроку 9.</p><h4>От 10 до 19</h4><p>Формы от 10 до 15 нужно запомнить.</p><p>От 16 до 19 пишем число одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">dieci-</button> + цифра.</p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>10</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diez</button></td><td>15</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">quince</button></td></tr><tr><td>11</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">once</button><small class=\"a110-number-mark\" aria-label=\"Задание 7\">07</small></td><td>16</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dieciséis</button><small class=\"a110-number-mark\" aria-label=\"Задание 9\">09</small></td></tr><tr><td>12</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">doce</button></td><td>17</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diecisiete</button><small class=\"a110-number-mark\" aria-label=\"Задание 10\">10</small></td></tr><tr><td>13</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trece</button></td><td>18</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dieciocho</button><small class=\"a110-number-mark\" aria-label=\"Задание 11\">11</small></td></tr><tr><td>14</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">catorce</button><small class=\"a110-number-mark\" aria-label=\"Задание 8\">08</small></td><td>19</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">diecinueve</button><small class=\"a110-number-mark\" aria-label=\"Задание 12\">12</small></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene dieciséis años y yo tengo diecisiete.</button><br><span class=\"ru\">Моему брату шестнадцать лет, а мне семнадцать.</span></p><h4>От 20 до 29</h4><p>От 21 до 29 пишем одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">veinti-</button> + цифра.</p><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>20</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinte</button><small class=\"a110-number-mark\" aria-label=\"Задание 13\">13</small></td><td>25</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinticinco</button></td></tr><tr><td>21</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiuno</button><small class=\"a110-number-mark\" aria-label=\"Задание 21\">21</small></td><td>26</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiséis</button></td></tr><tr><td>22</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintidós</button><small class=\"a110-number-mark\" aria-label=\"Задание 14\">14</small></td><td>27</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintisiete</button></td></tr><tr><td>23</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintitrés</button></td><td>28</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintiocho</button></td></tr><tr><td>24</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veinticuatro</button></td><td>29</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">veintinueve</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene veinte años y mi hermano tiene veintidós.</button><br><span class=\"ru\">Моей сестре двадцать лет, а брату двадцать два.</span></p><h4>От 30 до 100</h4><table class=\"reference-table a110-number-table\"><thead><tr><th>Число</th><th>По-испански</th><th>Число</th><th>По-испански</th></tr></thead><tbody><tr><td>30</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">treinta</button></td><td>70</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">setenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 18\">18</small></td></tr><tr><td>40</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuarenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 15\">15</small></td><td>80</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ochenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 19\">19</small></td></tr><tr><td>50</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cincuenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 16\">16</small></td><td>90</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">noventa</button><small class=\"a110-number-mark\" aria-label=\"Задание 20\">20</small></td></tr><tr><td>60</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">sesenta</button><small class=\"a110-number-mark\" aria-label=\"Задание 17\">17</small></td><td>100</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cien</button><small class=\"a110-number-mark\" aria-label=\"Задание 23\">23</small></td></tr></tbody></table><p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi mamá tiene cuarenta y cuatro años.</button><br><span class=\"ru\">Моей маме сорок четыре года.</span></p><h4>Числа, которые заканчиваются на 1</h4><p>Перед <button type=\"button\" class=\"es\" lang=\"es-AR\">año</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button> форма <button type=\"button\" class=\"es\" lang=\"es-AR\">uno</button> сокращается до <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Un año.</button><br><span class=\"ru\">Один год.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene veintiún años.</button><br><span class=\"ru\">Ему / ей двадцать один год.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene veintiuno.</button><br><span class=\"ru\">Ему / ей двадцать один.</span></p><div class=\"study-mark\"><span>A1-10-23</span></div><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene treinta y un años.</button><br><span class=\"ru\">Ему / ей тридцать один год.</span></p><h4>Ровно 100</h4><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi abuelo tiene cien años.</button><br><span class=\"ru\">Моему дедушке сто лет.</span></p>"
     }
   ],
   "vocabulary": [
@@ -160,7 +160,7 @@ window.RIO_LESSONS[10] = {
   },
   "practiceIntro": "Пиши ответ по-испански. Числа записывай словами.",
   "taskHelp": {
-    "A1-10-01": {
+    "A1-10-02": {
       "words": [
         [
           "год",
@@ -173,22 +173,6 @@ window.RIO_LESSONS[10] = {
         [
           "иметь",
           "tener"
-        ]
-      ]
-    },
-    "A1-10-02": {
-      "words": [
-        [
-          "год",
-          "año"
-        ],
-        [
-          "иметь",
-          "tener"
-        ],
-        [
-          "сколько",
-          "cuántos"
         ]
       ]
     },
@@ -215,6 +199,22 @@ window.RIO_LESSONS[10] = {
           "año"
         ],
         [
+          "иметь",
+          "tener"
+        ],
+        [
+          "сколько",
+          "cuántos"
+        ]
+      ]
+    },
+    "A1-10-05": {
+      "words": [
+        [
+          "год",
+          "año"
+        ],
+        [
           "десять",
           "diez"
         ],
@@ -224,7 +224,7 @@ window.RIO_LESSONS[10] = {
         ]
       ]
     },
-    "A1-10-05": {
+    "A1-10-06": {
       "words": [
         [
           "год",
@@ -240,7 +240,7 @@ window.RIO_LESSONS[10] = {
         ]
       ]
     },
-    "A1-10-06": {
+    "A1-10-07": {
       "words": [
         [
           "год",
@@ -256,7 +256,7 @@ window.RIO_LESSONS[10] = {
         ]
       ]
     },
-    "A1-10-07": {
+    "A1-10-08": {
       "words": [
         [
           "год",
@@ -273,7 +273,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>Формы от 10 до 15 нужно запомнить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene dieciséis años y yo tengo diecisiete.</button><br><span class=\"ru\">Моему брату шестнадцать лет, а мне семнадцать.</span></p>"
     },
-    "A1-10-08": {
+    "A1-10-09": {
       "words": [
         [
           "год",
@@ -290,7 +290,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>Формы от 10 до 15 нужно запомнить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene dieciséis años y yo tengo diecisiete.</button><br><span class=\"ru\">Моему брату шестнадцать лет, а мне семнадцать.</span></p>"
     },
-    "A1-10-09": {
+    "A1-10-10": {
       "words": [
         [
           "год",
@@ -307,7 +307,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>От 16 до 19 пишем число одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">dieci-</button> + цифра.</p>"
     },
-    "A1-10-10": {
+    "A1-10-11": {
       "words": [
         [
           "год",
@@ -324,7 +324,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>От 16 до 19 пишем число одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">dieci-</button> + цифра.</p>"
     },
-    "A1-10-11": {
+    "A1-10-12": {
       "words": [
         [
           "восемнадцать",
@@ -341,7 +341,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>От 16 до 19 пишем число одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">dieci-</button> + цифра.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene dieciséis años y yo tengo diecisiete.</button><br><span class=\"ru\">Моему брату шестнадцать лет, а мне семнадцать.</span></p>"
     },
-    "A1-10-12": {
+    "A1-10-13": {
       "words": [
         [
           "год",
@@ -358,7 +358,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>От 16 до 19 пишем число одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">dieci-</button> + цифра.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene dieciséis años y yo tengo diecisiete.</button><br><span class=\"ru\">Моему брату шестнадцать лет, а мне семнадцать.</span></p>"
     },
-    "A1-10-13": {
+    "A1-10-14": {
       "words": [
         [
           "год",
@@ -375,7 +375,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>От 21 до 29 пишем одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">veinti-</button> + цифра.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene veinte años y mi hermano tiene veintidós.</button><br><span class=\"ru\">Моей сестре двадцать лет, а брату двадцать два.</span></p>"
     },
-    "A1-10-14": {
+    "A1-10-15": {
       "words": [
         [
           "год",
@@ -392,7 +392,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>От 21 до 29 пишем одним словом: <button type=\"button\" class=\"es\" lang=\"es-AR\">veinti-</button> + цифра.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene veinte años y mi hermano tiene veintidós.</button><br><span class=\"ru\">Моей сестре двадцать лет, а брату двадцать два.</span></p>"
     },
-    "A1-10-15": {
+    "A1-10-16": {
       "words": [
         [
           "год",
@@ -409,7 +409,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
-    "A1-10-16": {
+    "A1-10-17": {
       "words": [
         [
           "год",
@@ -426,7 +426,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
-    "A1-10-17": {
+    "A1-10-18": {
       "words": [
         [
           "год",
@@ -443,7 +443,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
-    "A1-10-18": {
+    "A1-10-19": {
       "words": [
         [
           "год",
@@ -460,7 +460,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
-    "A1-10-19": {
+    "A1-10-20": {
       "words": [
         [
           "восемьдесят",
@@ -477,7 +477,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
-    "A1-10-20": {
+    "A1-10-21": {
       "words": [
         [
           "девяносто",
@@ -494,7 +494,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>После 30 запись меняется: <strong>десяток + <button type=\"button\" class=\"es\" lang=\"es-AR\">y</button> + единица</strong>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá tiene treinta y siete años.</button><br><span class=\"ru\">Моему папе тридцать семь лет.</span></p>"
     },
-    "A1-10-21": {
+    "A1-10-22": {
       "words": [
         [
           "год",
@@ -511,7 +511,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>Перед <button type=\"button\" class=\"es\" lang=\"es-AR\">año</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button> форма <button type=\"button\" class=\"es\" lang=\"es-AR\">uno</button> сокращается до <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Un año.</button><br><span class=\"ru\">Один год.</span></p>"
     },
-    "A1-10-22": {
+    "A1-10-23": {
       "words": [
         [
           "год",
@@ -528,7 +528,7 @@ window.RIO_LESSONS[10] = {
       ],
       "ruleHtml": "<p>Перед <button type=\"button\" class=\"es\" lang=\"es-AR\">año</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button> форма <button type=\"button\" class=\"es\" lang=\"es-AR\">uno</button> сокращается до <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tiene veintiún años.</button><br><span class=\"ru\">Ему / ей двадцать один год.</span></p>"
     },
-    "A1-10-23": {
+    "A1-10-24": {
       "words": [
         [
           "год",
@@ -544,11 +544,31 @@ window.RIO_LESSONS[10] = {
         ]
       ],
       "ruleHtml": "<p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi abuelo tiene cien años.</button><br><span class=\"ru\">Моему дедушке сто лет.</span></p>"
+    },
+    "A1-10-01": {
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">tener</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tengo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button></td></tr></tbody></table>",
+      "words": []
     }
   },
   "tasks": [
     {
       "rule": "A1-10-01",
+      "title": "Полное спряжение",
+      "prompt": "tener",
+      "promptLang": "es",
+      "instruction": "Проспрягай глагол в настоящем времени. Запиши пять форм через запятую в порядке: yo, vos, él / ella / usted, nosotros / nosotras, ellos / ellas / ustedes.",
+      "answer": "tengo, tenés, tiene, tenemos, tienen",
+      "conjugation": [
+        "tengo",
+        "tenés",
+        "tiene",
+        "tenemos",
+        "tienen"
+      ],
+      "answerLayout": "multiline"
+    },
+    {
+      "rule": "A1-10-02",
       "title": "Свой возраст",
       "prompt": "",
       "promptLang": "ru",
@@ -559,7 +579,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-02",
+      "rule": "A1-10-03",
       "title": "Вопрос знакомому",
       "prompt": "",
       "promptLang": "ru",
@@ -572,7 +592,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-03",
+      "rule": "A1-10-04",
       "title": "Вопрос на «вы»",
       "prompt": "",
       "promptLang": "ru",
@@ -585,7 +605,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-04",
+      "rule": "A1-10-05",
       "title": "Возраст сына",
       "prompt": "",
       "promptLang": "ru",
@@ -596,7 +616,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-05",
+      "rule": "A1-10-06",
       "title": "О себе и другом человеке",
       "prompt": "",
       "promptLang": "ru",
@@ -608,7 +628,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-06",
+      "rule": "A1-10-07",
       "title": "Возраст нескольких человек",
       "prompt": "",
       "promptLang": "ru",
@@ -620,7 +640,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-07",
+      "rule": "A1-10-08",
       "title": "Возраст брата: 11",
       "prompt": "",
       "promptLang": "ru",
@@ -631,7 +651,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-08",
+      "rule": "A1-10-09",
       "title": "Возраст дочери: 14",
       "prompt": "",
       "promptLang": "ru",
@@ -642,7 +662,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-09",
+      "rule": "A1-10-10",
       "title": "Свой возраст: 16",
       "prompt": "",
       "promptLang": "ru",
@@ -653,7 +673,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-10",
+      "rule": "A1-10-11",
       "title": "Возраст сестры: 17",
       "prompt": "",
       "promptLang": "ru",
@@ -664,7 +684,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-11",
+      "rule": "A1-10-12",
       "title": "Возраст сына: 18",
       "prompt": "",
       "promptLang": "ru",
@@ -675,7 +695,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-12",
+      "rule": "A1-10-13",
       "title": "Возраст знакомого: 19",
       "prompt": "",
       "promptLang": "ru",
@@ -687,7 +707,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-13",
+      "rule": "A1-10-14",
       "title": "Свой возраст: 20",
       "prompt": "",
       "promptLang": "ru",
@@ -698,7 +718,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-14",
+      "rule": "A1-10-15",
       "title": "Возраст брата: 22",
       "prompt": "",
       "promptLang": "ru",
@@ -707,7 +727,7 @@ window.RIO_LESSONS[10] = {
       "accepted": []
     },
     {
-      "rule": "A1-10-15",
+      "rule": "A1-10-16",
       "title": "Возраст мамы: 44",
       "prompt": "",
       "promptLang": "ru",
@@ -718,7 +738,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-16",
+      "rule": "A1-10-17",
       "title": "Возраст мамы: 52",
       "prompt": "",
       "promptLang": "ru",
@@ -729,7 +749,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-17",
+      "rule": "A1-10-18",
       "title": "Возраст папы: 63",
       "prompt": "",
       "promptLang": "ru",
@@ -740,7 +760,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-18",
+      "rule": "A1-10-19",
       "title": "Возраст бабушки: 75",
       "prompt": "",
       "promptLang": "ru",
@@ -749,7 +769,7 @@ window.RIO_LESSONS[10] = {
       "accepted": []
     },
     {
-      "rule": "A1-10-19",
+      "rule": "A1-10-20",
       "title": "Возраст дедушки: 86",
       "prompt": "",
       "promptLang": "ru",
@@ -760,7 +780,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-20",
+      "rule": "A1-10-21",
       "title": "Количество фотографий: 98",
       "prompt": "",
       "promptLang": "ru",
@@ -771,7 +791,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-21",
+      "rule": "A1-10-22",
       "title": "21 перед años: 21",
       "prompt": "",
       "promptLang": "ru",
@@ -782,7 +802,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-22",
+      "rule": "A1-10-23",
       "title": "31 перед años: 31",
       "prompt": "",
       "promptLang": "ru",
@@ -793,7 +813,7 @@ window.RIO_LESSONS[10] = {
       ]
     },
     {
-      "rule": "A1-10-23",
+      "rule": "A1-10-24",
       "title": "Возраст бабушки: 100",
       "prompt": "",
       "promptLang": "ru",
@@ -841,32 +861,5 @@ window.RIO_LESSONS[10] = {
       "cuando me baje"
     ]
   ],
-  "practiceMigration": {
-    "revision": "full-numbers",
-    "from": [
-      0,
-      1,
-      2,
-      null,
-      4,
-      5,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      10
-    ]
-  }
+  "practiceRevision": "conjugation-v125"
 };

@@ -417,3 +417,10 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
   #task-help-resize::after{content:"";position:absolute;left:4px;top:calc(50% - 1.25rem);height:2.5rem;width:3px;border-radius:2px;background:#a8b9af}
   #task-help-resize:hover::after,#task-help-resize:focus-visible::after,#task-help-resize.is-resizing::after{background:#197545}
 }
+
+/* Numbers for complete-conjugation exercise columns. */
+.conjugation-mark{font-size:.68rem;font-weight:normal;color:#b2b8b2;white-space:nowrap;vertical-align:super}
+.conjugation-translation{font-size:.83em;font-weight:normal}
+.stem-table th,.stem-table td{text-align:center}
+.stem-table th:first-child,.stem-table td:first-child{text-align:left}
+.stem-verb{margin-block:.8rem .15rem}
