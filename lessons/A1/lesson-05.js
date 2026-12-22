@@ -436,7 +436,7 @@ window.RIO_LESSONS[5] = {
   "footnotes": {
     "examples": [
       [
-        20,
+        21,
         "Согласование прилагательных",
         [
           "italiana"
