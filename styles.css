@@ -427,3 +427,22 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 .stem-verb+.study-point{margin-block-start:.2rem}
 .stem-verb+.study-point .study-lead>p:first-child{margin-block-start:0}
 @media(max-width:620px){#content article .reference-table.stem-table :is(th,td){padding-inline:5px}}
+
+/* Public reviews page: match the course cards without affecting lessons. */
+.reviews-layout{display:grid;gap:16px;max-width:800px;margin:0 auto}
+.reviews-card{min-width:0}
+.review-form{display:grid;gap:9px}
+.review-form input:not([hidden]),.review-form textarea{box-sizing:border-box;width:100%;font:inherit;border:1px solid #d2dbd3;border-radius:8px;padding:10px 12px;color:#222;background:white}
+.review-form textarea{resize:vertical;min-height:120px}
+.review-form label{font-weight:600;margin-top:6px}
+.review-notice,.review-status,.review-list{color:#666d68;font-size:.92rem}
+.review-notice,.review-status{margin:3px 0}
+.review-status:empty{display:none}
+.review-form button{justify-self:start}
+.review-form button:disabled{opacity:.6;cursor:not-allowed}
+.review-item{padding:16px 0;border-top:1px solid #e1e8e1}
+.review-item:first-child{border-top:0;padding-top:0}
+.review-meta{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 14px}
+.review-meta strong{color:#222}
+.review-meta time{font-size:.82rem}
+.review-text{white-space:pre-wrap;overflow-wrap:anywhere;color:#333;margin:.4rem 0 0}
