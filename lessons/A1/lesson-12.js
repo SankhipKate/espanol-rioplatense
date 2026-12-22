@@ -228,7 +228,7 @@ window.RIO_LESSONS[12] = {
       "title": "Полное спряжение",
       "prompt": "comer",
       "promptLang": "es",
-      "instruction": "Проспрягай глагол в настоящем времени. Запиши пять форм через запятую в порядке: yo, vos, él / ella / usted, nosotros / nosotras, ellos / ellas / ustedes.",
+      "instruction": "Проспрягай глагол в настоящем времени.",
       "answer": "como, comés, come, comemos, comen",
       "conjugation": [
         "como",
@@ -244,7 +244,7 @@ window.RIO_LESSONS[12] = {
       "title": "Полное спряжение",
       "prompt": "vender",
       "promptLang": "es",
-      "instruction": "Проспрягай глагол в настоящем времени. Запиши пять форм через запятую в порядке: yo, vos, él / ella / usted, nosotros / nosotras, ellos / ellas / ustedes.",
+      "instruction": "Проспрягай глагол в настоящем времени.",
       "answer": "vendo, vendés, vende, vendemos, venden",
       "conjugation": [
         "vendo",
