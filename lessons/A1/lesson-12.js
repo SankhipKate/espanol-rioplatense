@@ -36,11 +36,11 @@ window.RIO_LESSONS[12] = {
   "sections": [
     {
       "title": "Как меняется окончание",
-      "html": "<p>У правильных глаголов с окончанием <button type=\"button\" class=\"es\" lang=\"es-AR\">-er</button> убери <button type=\"button\" class=\"es\" lang=\"es-AR\">-er</button> и добавь окончание из таблицы.</p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Окончание</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">comer</button></th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">vender</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">como</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vendo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-és</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">comés</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vendés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-e</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">come</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vende</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-emos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">comemos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vendemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-en</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">comen</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">venden</button></td></tr></tbody></table>"
+      "html": "<p>У правильных глаголов с окончанием <button type=\"button\" class=\"es\" lang=\"es-AR\">-er</button> убери <button type=\"button\" class=\"es\" lang=\"es-AR\">-er</button> и добавь окончание из таблицы.</p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>Окончание</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">comer</button> <small class=\"conjugation-mark\" aria-label=\"A1-12-01\">01</small></th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">vender</button> <small class=\"conjugation-mark\" aria-label=\"A1-12-02\">02</small></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">como</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vendo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-és</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">comés</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vendés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-e</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">come</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vende</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-emos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">comemos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vendemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-en</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">comen</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">venden</button></td></tr></tbody></table>"
     },
     {
       "title": "Примеры",
-      "html": "<p>Если понятно, кто говорит или о ком речь, местоимение можно опустить.</p><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-01\"><div class=\"study-mark\"><span>A1-12-01</span></div><h4 class=\"study-heading\">О себе: -o</h4><div data-task-example><p>Когда говоришь о себе, выбирай окончание <button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">En el desayuno como galletitas.</button><br><span class=\"ru\">На завтрак я ем печенье.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-02\"><div class=\"study-mark\"><span>A1-12-02</span></div><h4 class=\"study-heading\">Вопрос на «ты»: -és</h4><div data-task-example><p>В вопросе к одному человеку на «ты» используй окончание <button type=\"button\" class=\"es\" lang=\"es-AR\">-és</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Comés carne?</button><br><span class=\"ru\">Ты ешь мясо?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-03\"><div class=\"study-mark\"><span>A1-12-03</span></div><h4 class=\"study-heading\">Вопрос на «вы»: -e</h4><div data-task-example><p>В вопросе к одному человеку на «вы» используй окончание <button type=\"button\" class=\"es\" lang=\"es-AR\">-e</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Usted vende leche?</button><br><span class=\"ru\">Вы продаёте молоко?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-04\"><div class=\"study-mark\"><span>A1-12-04</span></div><h4 class=\"study-heading\">О другом человеке: -e</h4><div data-task-example><p>Когда говоришь об одном другом человеке, используй то же окончание <button type=\"button\" class=\"es\" lang=\"es-AR\">-e</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá come sopa.</button><br><span class=\"ru\">Мой папа ест суп.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-05\"><div class=\"study-mark\"><span>A1-12-05</span></div><h4 class=\"study-heading\">О себе и других: -emos</h4><div data-task-example><p>Когда говоришь о себе и ещё о ком-то, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">-emos</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Comemos empanadas de queso.</button><br><span class=\"ru\">Мы едим эмпанады с сыром.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-06\"><div class=\"study-mark\"><span>A1-12-06</span></div><h4 class=\"study-heading\">О нескольких людях: -en</h4><div data-task-example><p>Когда говоришь о нескольких других людях, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">-en</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hermanos comen pan.</button><br><span class=\"ru\">Мои братья едят хлеб.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-07\"><div class=\"study-mark\"><span>A1-12-07</span></div><h4 class=\"study-heading\">Вопрос к нескольким людям: -en</h4><div data-task-example><p>Когда обращаешься к нескольким людям сразу, тоже используй <button type=\"button\" class=\"es\" lang=\"es-AR\">-en</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Ustedes venden pan?</button><br><span class=\"ru\">Вы продаёте хлеб?</span></p></div></div>"
+      "html": "<p>Если понятно, кто говорит или о ком речь, местоимение можно опустить.</p><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-03\"><div class=\"study-mark\"><span>A1-12-03</span></div><h4 class=\"study-heading\">О себе: -o</h4><div data-task-example><p>Когда говоришь о себе, выбирай окончание <button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">En el desayuno como galletitas.</button><br><span class=\"ru\">На завтрак я ем печенье.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-04\"><div class=\"study-mark\"><span>A1-12-04</span></div><h4 class=\"study-heading\">Вопрос на «ты»: -és</h4><div data-task-example><p>В вопросе к одному человеку на «ты» используй окончание <button type=\"button\" class=\"es\" lang=\"es-AR\">-és</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Comés carne?</button><br><span class=\"ru\">Ты ешь мясо?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-05\"><div class=\"study-mark\"><span>A1-12-05</span></div><h4 class=\"study-heading\">Вопрос на «вы»: -e</h4><div data-task-example><p>В вопросе к одному человеку на «вы» используй окончание <button type=\"button\" class=\"es\" lang=\"es-AR\">-e</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Usted vende leche?</button><br><span class=\"ru\">Вы продаёте молоко?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-06\"><div class=\"study-mark\"><span>A1-12-06</span></div><h4 class=\"study-heading\">О другом человеке: -e</h4><div data-task-example><p>Когда говоришь об одном другом человеке, используй то же окончание <button type=\"button\" class=\"es\" lang=\"es-AR\">-e</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi papá come sopa.</button><br><span class=\"ru\">Мой папа ест суп.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-07\"><div class=\"study-mark\"><span>A1-12-07</span></div><h4 class=\"study-heading\">О себе и других: -emos</h4><div data-task-example><p>Когда говоришь о себе и ещё о ком-то, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">-emos</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Comemos empanadas de queso.</button><br><span class=\"ru\">Мы едим эмпанады с сыром.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-08\"><div class=\"study-mark\"><span>A1-12-08</span></div><h4 class=\"study-heading\">О нескольких людях: -en</h4><div data-task-example><p>Когда говоришь о нескольких других людях, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">-en</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hermanos comen pan.</button><br><span class=\"ru\">Мои братья едят хлеб.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-12-09\"><div class=\"study-mark\"><span>A1-12-09</span></div><h4 class=\"study-heading\">Вопрос к нескольким людям: -en</h4><div data-task-example><p>Когда обращаешься к нескольким людям сразу, тоже используй <button type=\"button\" class=\"es\" lang=\"es-AR\">-en</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Ustedes venden pan?</button><br><span class=\"ru\">Вы продаёте хлеб?</span></p></div></div>"
     }
   ],
   "vocabulary": [
@@ -109,7 +109,7 @@ window.RIO_LESSONS[12] = {
   },
   "practiceIntro": "Напиши целую реплику по-испански. Выбирай окончание по тому, кто выполняет действие.",
   "taskHelp": {
-    "A1-12-01": {
+    "A1-12-03": {
       "words": [
         [
           "есть",
@@ -133,7 +133,7 @@ window.RIO_LESSONS[12] = {
         ]
       ]
     },
-    "A1-12-02": {
+    "A1-12-04": {
       "words": [
         [
           "есть",
@@ -145,7 +145,7 @@ window.RIO_LESSONS[12] = {
         ]
       ]
     },
-    "A1-12-03": {
+    "A1-12-05": {
       "words": [
         [
           "продавать",
@@ -157,7 +157,7 @@ window.RIO_LESSONS[12] = {
         ]
       ]
     },
-    "A1-12-04": {
+    "A1-12-06": {
       "words": [
         [
           "кофе",
@@ -177,7 +177,7 @@ window.RIO_LESSONS[12] = {
         ]
       ]
     },
-    "A1-12-05": {
+    "A1-12-07": {
       "words": [
         [
           "есть",
@@ -189,7 +189,7 @@ window.RIO_LESSONS[12] = {
         ]
       ]
     },
-    "A1-12-06": {
+    "A1-12-08": {
       "words": [
         [
           "есть",
@@ -201,7 +201,7 @@ window.RIO_LESSONS[12] = {
         ]
       ]
     },
-    "A1-12-07": {
+    "A1-12-09": {
       "words": [
         [
           "продавать",
@@ -212,11 +212,51 @@ window.RIO_LESSONS[12] = {
           "jugo"
         ]
       ]
+    },
+    "A1-12-01": {
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">comer</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">como</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">comés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">come</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">comemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">comen</button></td></tr></tbody></table>",
+      "words": []
+    },
+    "A1-12-02": {
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">vender</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vendo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vendés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vende</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vendemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">venden</button></td></tr></tbody></table>",
+      "words": []
     }
   },
   "tasks": [
     {
       "rule": "A1-12-01",
+      "title": "Полное спряжение",
+      "prompt": "comer",
+      "promptLang": "es",
+      "instruction": "Проспрягай глагол в настоящем времени. Запиши пять форм через запятую в порядке: yo, vos, él / ella / usted, nosotros / nosotras, ellos / ellas / ustedes.",
+      "answer": "como, comés, come, comemos, comen",
+      "conjugation": [
+        "como",
+        "comés",
+        "come",
+        "comemos",
+        "comen"
+      ],
+      "answerLayout": "multiline"
+    },
+    {
+      "rule": "A1-12-02",
+      "title": "Полное спряжение",
+      "prompt": "vender",
+      "promptLang": "es",
+      "instruction": "Проспрягай глагол в настоящем времени. Запиши пять форм через запятую в порядке: yo, vos, él / ella / usted, nosotros / nosotras, ellos / ellas / ustedes.",
+      "answer": "vendo, vendés, vende, vendemos, venden",
+      "conjugation": [
+        "vendo",
+        "vendés",
+        "vende",
+        "vendemos",
+        "venden"
+      ],
+      "answerLayout": "multiline"
+    },
+    {
+      "rule": "A1-12-03",
       "title": "Завтрак",
       "prompt": "",
       "promptLang": "ru",
@@ -232,7 +272,7 @@ window.RIO_LESSONS[12] = {
       ]
     },
     {
-      "rule": "A1-12-02",
+      "rule": "A1-12-04",
       "title": "Суп",
       "prompt": "",
       "promptLang": "ru",
@@ -245,7 +285,7 @@ window.RIO_LESSONS[12] = {
       ]
     },
     {
-      "rule": "A1-12-03",
+      "rule": "A1-12-05",
       "title": "Чай",
       "prompt": "",
       "promptLang": "ru",
@@ -258,7 +298,7 @@ window.RIO_LESSONS[12] = {
       ]
     },
     {
-      "rule": "A1-12-04",
+      "rule": "A1-12-06",
       "title": "Кофе с молоком",
       "prompt": "",
       "promptLang": "ru",
@@ -267,7 +307,7 @@ window.RIO_LESSONS[12] = {
       "accepted": []
     },
     {
-      "rule": "A1-12-05",
+      "rule": "A1-12-07",
       "title": "Без мяса",
       "prompt": "",
       "promptLang": "ru",
@@ -279,7 +319,7 @@ window.RIO_LESSONS[12] = {
       ]
     },
     {
-      "rule": "A1-12-06",
+      "rule": "A1-12-08",
       "title": "Печенье",
       "prompt": "",
       "promptLang": "ru",
@@ -290,7 +330,7 @@ window.RIO_LESSONS[12] = {
       ]
     },
     {
-      "rule": "A1-12-07",
+      "rule": "A1-12-09",
       "title": "Сок",
       "prompt": "",
       "promptLang": "ru",
@@ -334,5 +374,6 @@ window.RIO_LESSONS[12] = {
       "концентрированная / сосредоточенная",
       "concentrada"
     ]
-  ]
+  ],
+  "practiceRevision": "conjugation-v125"
 };

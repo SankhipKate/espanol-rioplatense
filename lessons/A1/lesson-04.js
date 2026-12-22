@@ -1,6 +1,3 @@
-/* Содержание урока 4. Общий каркас находится в app.js. */
-window.RIO_LESSONS = window.RIO_LESSONS || {};
-const es04 = s => '<button class="es" lang="es-AR">'+s+'</button>';
 window.RIO_LESSONS[4] = {
   "title": "Глаголы на -ir",
   "subtitle": "Место жительства",
@@ -154,6 +151,22 @@ window.RIO_LESSONS[4] = {
   ],
   "tasks": [
     {
+      "rule": "A1-04-01",
+      "title": "Полное спряжение",
+      "prompt": "vivir",
+      "promptLang": "es",
+      "instruction": "Проспрягай глагол в настоящем времени. Запиши пять форм через запятую в порядке: yo, vos, él / ella / usted, nosotros / nosotras, ellos / ellas / ustedes.",
+      "answer": "vivo, vivís, vive, vivimos, viven",
+      "conjugation": [
+        "vivo",
+        "vivís",
+        "vive",
+        "vivimos",
+        "viven"
+      ],
+      "answerLayout": "multiline"
+    },
+    {
       "type": "fill",
       "before": "Yo",
       "after": "en Rosario.",
@@ -279,7 +292,12 @@ window.RIO_LESSONS[4] = {
         "Florida 240, piso 3, departamento B.",
         "calle Florida 240, piso 3, departamento B.",
         "Vivo en la calle Florida, número 240, piso 3, departamento B.",
-        "Yo vivo en la calle Florida, número 240, piso 3, departamento B."
+        "Yo vivo en la calle Florida, número 240, piso 3, departamento B.",
+        "calle Florida, número 240, piso 3, depto. B.",
+        "Florida 240, piso 3, depto. B.",
+        "calle Florida 240, piso 3, depto. B.",
+        "Vivo en la calle Florida, número 240, piso 3, depto. B.",
+        "Yo vivo en la calle Florida, número 240, piso 3, depto. B."
       ],
       "context": "Лусия записывает адрес Нико для отправки письма."
     },
@@ -296,16 +314,23 @@ window.RIO_LESSONS[4] = {
       "accepted": [
         "Código postal 1005.",
         "Código postal es 1005.",
-        "1005."
+        "1005.",
+        "El código postal es el 1005"
       ]
     },
     {
       "dialogue": [
-        ["Лусия", "¿Dónde vivís?", "Где ты живёшь?"]
+        [
+          "Лусия",
+          "¿Dónde vivís?",
+          "Где ты живёшь?"
+        ]
       ],
       "instruction": "Ответь: «Я живу в центре».",
       "answer": "Vivo en el centro.",
-      "accepted": ["Yo vivo en el centro."]
+      "accepted": [
+        "Yo vivo en el centro."
+      ]
     },
     {
       "context": "Теперь Нико хочет отправить письмо Лусии.",
@@ -315,7 +340,8 @@ window.RIO_LESSONS[4] = {
       "accepted": [
         "¿La dirección?",
         "¿Cuál es tu dirección?",
-        "¿Tu dirección?"
+        "¿Tu dirección?",
+        "Cuál es la dirección"
       ]
     }
   ],
@@ -398,7 +424,8 @@ window.RIO_LESSONS[4] = {
           "viven"
         ]
       ],
-      "html": "<p>У правильных глаголов на -ir в настоящем времени меняется окончание. У vivir основа viv-.</p>"
+      "html": "<p>У правильных глаголов на -ir в настоящем времени меняется окончание. У vivir основа viv-.</p>",
+      "conjugationRule": "A1-04-01"
     },
     {
       "title": "Откуда ты и где ты живёшь?",
@@ -408,21 +435,52 @@ window.RIO_LESSONS[4] = {
       "title": "Адрес",
       "html": "<p><button class=\"es\" lang=\"es-AR\">Calle Florida, número 240, piso 3, departamento B.</button><br><span class=\"ru\">Улица Флорида, дом 240, этаж 3, квартира B.</span></p><p>В адресе сначала называют улицу и номер дома, затем этаж и квартиру. Почтовый индекс указывают отдельно.</p>"
     }
-  ]
+  ],
+  "pronounNote": "<p>Местоимение обычно опускают, если собеседнику понятно, о ком речь: <button class=\"es\" lang=\"es-AR\">Vivo en Rosario.</button> — «Я живу в Росарио». Его произносят, чтобы выделить или противопоставить людей: <button class=\"es\" lang=\"es-AR\">Yo vivo en Rosario, pero vos vivís en Córdoba.</button> — «Я живу в Росарио, а ты — в Кордове».</p><p>Если по форме нельзя понять, кто именно имеется в виду, назови человека или добавь местоимение: <button class=\"es\" lang=\"es-AR\">Ella vive en Rosario, pero él vive en Córdoba.</button> — «Она живёт в Росарио, а он — в Кордове». Форма <button class=\"es\" lang=\"es-AR\">vive</button> подходит и для «он», и для «она», и для вежливого «Вы»; <button class=\"es\" lang=\"es-AR\">viven</button> — для «они» и «вы» (несколько человек). Если собеседники уже знают, о ком речь, местоимение и здесь можно опустить. В разговоре его добавляют для ясности, а не по обязательному правилу для третьего лица.</p>",
+  "footnotes": {
+    "dialogue": [
+      [
+        9,
+        "Цифры",
+        [
+          "3"
+        ]
+      ],
+      [
+        25,
+        "Числительные: сотни",
+        [
+          "240"
+        ]
+      ]
+    ],
+    "sections": {
+      "2": [
+        [
+          9,
+          "Цифры",
+          [
+            "3"
+          ]
+        ],
+        [
+          25,
+          "Числительные: сотни",
+          [
+            "240"
+          ]
+        ]
+      ]
+    },
+    "examples": [
+      [
+        5,
+        "Артикли",
+        [
+          "el"
+        ]
+      ]
+    ]
+  },
+  "practiceRevision": "conjugation-v125"
 };
-window.RIO_LESSONS[4].pronounNote = '<p>Местоимение обычно опускают, если собеседнику понятно, о ком речь: '+es04('Vivo en Rosario.')+' — «Я живу в Росарио». Его произносят, чтобы выделить или противопоставить людей: '+es04('Yo vivo en Rosario, pero vos vivís en Córdoba.')+' — «Я живу в Росарио, а ты — в Кордове».</p><p>Если по форме нельзя понять, кто именно имеется в виду, назови человека или добавь местоимение: '+es04('Ella vive en Rosario, pero él vive en Córdoba.')+' — «Она живёт в Росарио, а он — в Кордове». Форма '+es04('vive')+' подходит и для «он», и для «она», и для вежливого «Вы»; '+es04('viven')+' — для «они» и «вы» (несколько человек). Если собеседники уже знают, о ком речь, местоимение и здесь можно опустить. В разговоре его добавляют для ясности, а не по обязательному правилу для третьего лица.</p>';
-
-// Cross-references and additional valid answers.
-{ const l=window.RIO_LESSONS[4];
-l.tasks[11].accepted=[...new Set([...(l.tasks[11].accepted||[]),...["El código postal es el 1005"]])];
-l.tasks[13].accepted=[...new Set([...(l.tasks[13].accepted||[]),...["Cuál es la dirección"]])];
-}
-
-window.RIO_LESSONS[4].footnotes={"dialogue":[[9,"Цифры",["3"]],[25,"Числительные: сотни",["240"]]],"sections":{"2":[[9,"Цифры",["3"]],[25,"Числительные: сотни",["240"]]]},"examples":[[5,"Артикли",["el"]]]};
-
-
-{
-  const task = window.RIO_LESSONS[4].tasks[10];
-  const shorter = [task.answer, ...task.accepted].map(answer => answer.replace(/\bdepartamento\b/g, "depto."));
-  task.accepted.push(...new Set(shorter));
-}
