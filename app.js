@@ -1,5 +1,6 @@
 const $=id=>document.getElementById(id),card=(t,b,id='')=>'<article'+(id?' id="'+id+'"':'')+'><h2>'+t+'</h2>'+b+'</article>',es=s=>'<button class="es" lang="es-AR">'+s+'</button>';let unit=0,tab=0,step=0,count=1,rec=null,revealed=[],lesson=null,staticActive=0,staticSolved=Array(10).fill(false);
 function isAbout(){ return $('level').value==='about'; }
+function isReviews(){ return $('level').value==='reviews'; }
 function currentCourse(){
   return window.RIO_COURSES[$('level').value] || {titles:[],lessons:{}};
 }
@@ -8,8 +9,8 @@ function lessonIds(){
 }
 function updateMenu(){
   const ids=lessonIds(), menu=$('lesson'), course=currentCourse();
-  $('lesson-choice').hidden=isAbout();
-  $('lesson-controls').hidden=isAbout();
+  $('lesson-choice').hidden=isAbout()||isReviews();
+  $('lesson-controls').hidden=isAbout()||isReviews();
   menu.replaceChildren();
   for(const id of ids){
     menu.add(new Option(id+'. '+course.titles[id],String(id)));
@@ -180,6 +181,7 @@ let courseRoutesReady=false, appliedCourseHash=null;
 function courseHash(){
   const level=$('level').value.toLowerCase();
   if(level==='about')return '';
+  if(level==='reviews')return '#reviews';
   if(!unit)return '#'+level;
   return '#'+level+'-'+String(unit).padStart(2,'0')+'/'+(routeTabs[tab]||routeTabs[0]);
 }
@@ -192,8 +194,10 @@ function writeCourseAddress(replace=false){
     else history.pushState(history.state,'',url);
   }
   appliedCourseHash=hash;
+  if(!hash||hash==='#reviews'||currentCourse().lessons[unit])window.RIO_ANALYTICS?.view(hash, currentCourse().titles[unit] || (hash === '#reviews' ? 'Отзывы' : 'О курсе'));
 }
 function readCourseAddress(){
+  if(location.hash==='#reviews')return {level:'reviews',id:0,tab:0};
   const match=/^#([a-c][12])(?:-(\d+)(?:\/(lesson|practice|joke))?)?$/i.exec(location.hash);
   if(!match)return {level:'about',id:0,tab:0};
   const level=match[1].toUpperCase();
@@ -219,7 +223,12 @@ window.addEventListener('popstate',restoreCourseAddress);
 window.addEventListener('hashchange',restoreCourseAddress);
 function switchTab(i){savePractice();ruleReturn=null;tab=i;writeCourseAddress();render();scrollTo(0,0)}
 function go(i){savePractice();ruleReturn=null;practiceKey=null;unit=i;tab=0;step=0;count=1;revealed=[];writeCourseAddress();render();scrollTo(0,0)}
-function render(){endSession();lesson=isAbout()?window.RIO_ABOUT:(currentCourse().lessons[unit]||null);
+function render(){endSession();
+if(isReviews()){
+  lesson=null;updateMenu();$('heading').textContent='Отзывы';$('tabs').replaceChildren();
+  $('pcic').hidden=true;$('audioMsg').textContent='';window.RIO_REVIEWS.render($('content'));return;
+}
+lesson=isAbout()?window.RIO_ABOUT:(currentCourse().lessons[unit]||null);
 const ready=!!lesson;
 updateMenu();
 const heading=$('heading'), title=currentCourse().titles[unit];
