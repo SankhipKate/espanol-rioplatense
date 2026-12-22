@@ -212,7 +212,7 @@ window.RIO_LESSONS[11] = {
       "title": "Полное спряжение",
       "prompt": "trabajar",
       "promptLang": "es",
-      "instruction": "Проспрягай глагол в настоящем времени. Запиши пять форм через запятую в порядке: yo, vos, él / ella / usted, nosotros / nosotras, ellos / ellas / ustedes.",
+      "instruction": "Проспрягай глагол в настоящем времени.",
       "answer": "trabajo, trabajás, trabaja, trabajamos, trabajan",
       "conjugation": [
         "trabajo",
@@ -228,7 +228,7 @@ window.RIO_LESSONS[11] = {
       "title": "Полное спряжение",
       "prompt": "estudiar",
       "promptLang": "es",
-      "instruction": "Проспрягай глагол в настоящем времени. Запиши пять форм через запятую в порядке: yo, vos, él / ella / usted, nosotros / nosotras, ellos / ellas / ustedes.",
+      "instruction": "Проспрягай глагол в настоящем времени.",
       "answer": "estudio, estudiás, estudia, estudiamos, estudian",
       "conjugation": [
         "estudio",

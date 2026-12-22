@@ -421,6 +421,9 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 /* Numbers for complete-conjugation exercise columns. */
 .conjugation-mark{font-size:.68rem;font-weight:normal;color:#b2b8b2;white-space:nowrap;vertical-align:super}
 .conjugation-translation{font-size:.83em;font-weight:normal}
-.stem-table th,.stem-table td{text-align:center}
-.stem-table th:first-child,.stem-table td:first-child{text-align:left}
-.stem-verb{margin-block:.8rem .15rem}
+.reference-table.stem-table{width:100%;table-layout:auto}
+.reference-table.stem-table :is(th,td){width:auto;text-align:left;padding:8px 14px;vertical-align:top}
+.stem-verb{margin-block:1.25rem .15rem}
+.stem-verb+.study-point{margin-block-start:.2rem}
+.stem-verb+.study-point .study-lead>p:first-child{margin-block-start:0}
+@media(max-width:620px){#content article .reference-table.stem-table :is(th,td){padding-inline:5px}}
