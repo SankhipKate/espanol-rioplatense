@@ -39,8 +39,8 @@ window.RIO_LESSONS[15] = {
     ],
     [
       "Pablo",
-      "Sí, traduzco al inglés.",
-      "Да, перевожу на английский."
+      "No, traduzco al ruso.",
+      "Нет, перевожу на русский."
     ]
   ],
   "sections": [
@@ -140,12 +140,12 @@ window.RIO_LESSONS[15] = {
       "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">conocer</button></h3><p class=\"ru\">Знать, быть знакомым.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Cono<strong>zc</strong>o la expresión «buenas tardes».</button><br><span class=\"ru\">Я знаю выражение «добрый день».</span></p>",
       "words": [
         [
-          "название, заголовок",
-          "título"
+          "английский язык",
+          "inglés"
         ],
         [
-          "стихотворение",
-          "poema"
+          "выражение",
+          "expresión"
         ]
       ]
     },
@@ -153,8 +153,12 @@ window.RIO_LESSONS[15] = {
       "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">conocer</button></h3><p class=\"ru\">Знать, быть знакомым.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Conocés el significado de la palabra «che»?</button><br><span class=\"ru\">Ты знаешь значение слова «che»?</span></p>",
       "words": [
         [
-          "выражение",
-          "expresión"
+          "значение",
+          "significado"
+        ],
+        [
+          "имя",
+          "nombre"
         ]
       ]
     },
@@ -162,12 +166,16 @@ window.RIO_LESSONS[15] = {
       "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">conocer</button></h3><p class=\"ru\">Знать, быть знакомым.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Julia conoce la traducción del poema al español.</button><br><span class=\"ru\">Хулия знает перевод стихотворения на испанский.</span></p>",
       "words": [
         [
-          "значение",
-          "significado"
+          "перевод",
+          "traducción"
         ],
         [
-          "слово",
-          "palabra"
+          "песня",
+          "canción"
+        ],
+        [
+          "русский язык",
+          "ruso"
         ]
       ]
     },
@@ -175,12 +183,8 @@ window.RIO_LESSONS[15] = {
       "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">conocer</button></h3><p class=\"ru\">Знать, быть знакомым.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Conocemos el título de la película.</button><br><span class=\"ru\">Мы знаем название фильма.</span></p>",
       "words": [
         [
-          "перевод",
-          "traducción"
-        ],
-        [
-          "русский язык",
-          "ruso"
+          "название, заголовок",
+          "título"
         ],
         [
           "стихотворение",
@@ -192,8 +196,8 @@ window.RIO_LESSONS[15] = {
       "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">conocer</button></h3><p class=\"ru\">Знать, быть знакомым.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Conocen Buenos Aires.</button><br><span class=\"ru\">Они знакомы с Буэнос-Айресом.</span></p>",
       "words": [
         [
-          "песня",
-          "canción"
+          "хорошо",
+          "bien"
         ]
       ]
     },
@@ -201,38 +205,8 @@ window.RIO_LESSONS[15] = {
       "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><p>Когда называем исходный язык и язык перевода, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">del español al ruso</button> (с испанского на русский).</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">traducir</button></h3><p class=\"ru\">Переводить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tradu<strong>zc</strong>o una frase del portugués al ruso.</button><br><span class=\"ru\">Я перевожу фразу с португальского на русский.</span></p>",
       "words": [
         [
-          "испанский язык",
-          "español"
-        ],
-        [
-          "письмо",
-          "carta"
-        ],
-        [
-          "португальский язык",
-          "portugués"
-        ]
-      ]
-    },
-    "A1-15-09": {
-      "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><p>Когда называем исходный язык и язык перевода, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">del español al ruso</button> (с испанского на русский).</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">traducir</button></h3><p class=\"ru\">Переводить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Traducís artículos del español al inglés?</button><br><span class=\"ru\">Ты переводишь статьи с испанского на английский?</span></p>",
-      "words": [
-        [
           "английский язык",
           "inglés"
-        ],
-        [
-          "текст",
-          "texto"
-        ]
-      ]
-    },
-    "A1-15-10": {
-      "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><p>Когда называем исходный язык и язык перевода, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">del español al ruso</button> (с испанского на русский).</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">traducir</button></h3><p class=\"ru\">Переводить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Bruno traduce cartas al portugués.</button><br><span class=\"ru\">Бруно переводит письма на португальский.</span></p>",
-      "words": [
-        [
-          "испанский язык",
-          "español"
         ],
         [
           "русский язык",
@@ -244,21 +218,8 @@ window.RIO_LESSONS[15] = {
         ]
       ]
     },
-    "A1-15-11": {
-      "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><p>Когда называем исходный язык и язык перевода, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">del español al ruso</button> (с испанского на русский).</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">traducir</button></h3><p class=\"ru\">Переводить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Traducimos el título del libro.</button><br><span class=\"ru\">Мы переводим название книги.</span></p>",
-      "words": [
-        [
-          "русский язык",
-          "ruso"
-        ],
-        [
-          "стихотворение",
-          "poema"
-        ]
-      ]
-    },
-    "A1-15-12": {
-      "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><p>Когда называем исходный язык и язык перевода, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">del español al ruso</button> (с испанского на русский).</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">traducir</button></h3><p class=\"ru\">Переводить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Traducen textos en clase.</button><br><span class=\"ru\">Они переводят тексты на занятии.</span></p>",
+    "A1-15-09": {
+      "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><p>Когда называем исходный язык и язык перевода, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">del español al ruso</button> (с испанского на русский).</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">traducir</button></h3><p class=\"ru\">Переводить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Traducís artículos del español al inglés?</button><br><span class=\"ru\">Ты переводишь статьи с испанского на английский?</span></p>",
       "words": [
         [
           "журнал",
@@ -267,6 +228,49 @@ window.RIO_LESSONS[15] = {
         [
           "статья",
           "artículo"
+        ]
+      ]
+    },
+    "A1-15-10": {
+      "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><p>Когда называем исходный язык и язык перевода, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">del español al ruso</button> (с испанского на русский).</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">traducir</button></h3><p class=\"ru\">Переводить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Bruno traduce cartas al portugués.</button><br><span class=\"ru\">Бруно переводит письма на португальский.</span></p>",
+      "words": [
+        [
+          "испанский язык",
+          "español"
+        ],
+        [
+          "письмо",
+          "carta"
+        ],
+        [
+          "русский язык",
+          "ruso"
+        ]
+      ]
+    },
+    "A1-15-11": {
+      "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><p>Когда называем исходный язык и язык перевода, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">del español al ruso</button> (с испанского на русский).</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">traducir</button></h3><p class=\"ru\">Переводить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Traducimos el título del libro.</button><br><span class=\"ru\">Мы переводим название книги.</span></p>",
+      "words": [
+        [
+          "название, заголовок",
+          "título"
+        ],
+        [
+          "фильм",
+          "película"
+        ]
+      ]
+    },
+    "A1-15-12": {
+      "ruleHtml": "<p>У глаголов этой группы в настоящем времени в форме <button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button> буква <strong>c</strong> в основе меняется на <strong>zc</strong> перед окончанием <strong>-o</strong>. В остальных лицах глагол спрягается по обычным правилам.</p><p>Когда называем исходный язык и язык перевода, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">del español al ruso</button> (с испанского на русский).</p><h3 class=\"stem-verb\"><button type=\"button\" class=\"es\" lang=\"es-AR\">traducir</button></h3><p class=\"ru\">Переводить.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Traducen textos en clase.</button><br><span class=\"ru\">Они переводят тексты на занятии.</span></p>",
+      "words": [
+        [
+          "португальский язык",
+          "portugués"
+        ],
+        [
+          "текст",
+          "texto"
         ]
       ]
     }
@@ -309,13 +313,14 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Я знаю название стихотворения».",
-      "answer": "Conozco el título del poema.",
+      "instruction": "Скажи: «Я знаю два выражения на английском».",
+      "answer": "Conozco dos expresiones en inglés.",
       "accepted": [
-        "Conozco el título del poema",
-        "Conozco el título de un poema",
-        "Yo conozco el título del poema",
-        "Yo conozco el título de un poema"
+        "Conozco dos expresiones en inglés.",
+        "Conozco dos expresiones en inglés",
+        "Conozco dos expresiones del inglés",
+        "Yo conozco dos expresiones en inglés",
+        "Yo conozco dos expresiones del inglés"
       ]
     },
     {
@@ -323,13 +328,13 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Спроси: «Ты знаешь выражение „buen día“?»",
-      "answer": "¿Conocés la expresión «buen día»?",
+      "instruction": "Спроси: «Ты знаешь значение моего имени?»",
+      "answer": "¿Conocés el significado de mi nombre?",
       "accepted": [
-        "¿Conocés la expresión «buen día»?",
-        "¿Conocés vos la expresión «buen día»?",
-        "¿Conocés la expresión «buen día» vos?",
-        "¿Vos conocés la expresión «buen día»?"
+        "¿Conocés el significado de mi nombre?",
+        "¿Vos conocés el significado de mi nombre?",
+        "¿Conocés vos el significado de mi nombre?",
+        "¿Conocés el significado de mi nombre vos?"
       ]
     },
     {
@@ -337,15 +342,22 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Марта знает значение слова „hola“».",
-      "answer": "Marta conoce el significado de la palabra «hola».",
+      "instruction": "Скажи: «Марта знает перевод песни на русский».",
+      "answer": "Marta conoce la traducción de la canción al ruso.",
       "accepted": [
-        "Marta conoce el significado de la palabra «hola»",
-        "Marta conoce el significado de «hola»",
-        "Ella conoce el significado de la palabra «hola»",
-        "Ella conoce el significado de «hola»",
-        "Conoce el significado de la palabra «hola»",
-        "Conoce el significado de «hola»"
+        "Marta conoce la traducción de la canción al ruso.",
+        "Conoce la traducción de la canción al ruso",
+        "Conoce la traducción al ruso de la canción",
+        "Conoce la traducción de una canción al ruso",
+        "Conoce la traducción al ruso de una canción",
+        "Marta conoce la traducción de la canción al ruso",
+        "Marta conoce la traducción al ruso de la canción",
+        "Marta conoce la traducción de una canción al ruso",
+        "Marta conoce la traducción al ruso de una canción",
+        "Ella conoce la traducción de la canción al ruso",
+        "Ella conoce la traducción al ruso de la canción",
+        "Ella conoce la traducción de una canción al ruso",
+        "Ella conoce la traducción al ruso de una canción"
       ]
     },
     {
@@ -353,21 +365,16 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Мы знаем перевод стихотворения на русский».",
-      "answer": "Conocemos la traducción del poema al ruso.",
+      "instruction": "Скажи: «Мы знаем название стихотворения».",
+      "answer": "Conocemos el título del poema.",
       "accepted": [
-        "Conocemos la traducción del poema al ruso",
-        "Conocemos la traducción al ruso del poema",
-        "Conocemos la traducción de un poema al ruso",
-        "Conocemos la traducción al ruso de un poema",
-        "Nosotros conocemos la traducción del poema al ruso",
-        "Nosotros conocemos la traducción al ruso del poema",
-        "Nosotros conocemos la traducción de un poema al ruso",
-        "Nosotros conocemos la traducción al ruso de un poema",
-        "Nosotras conocemos la traducción del poema al ruso",
-        "Nosotras conocemos la traducción al ruso del poema",
-        "Nosotras conocemos la traducción de un poema al ruso",
-        "Nosotras conocemos la traducción al ruso de un poema"
+        "Conocemos el título del poema.",
+        "Conocemos el título del poema",
+        "Conocemos el título de un poema",
+        "Nosotros conocemos el título del poema",
+        "Nosotros conocemos el título de un poema",
+        "Nosotras conocemos el título del poema",
+        "Nosotras conocemos el título de un poema"
       ]
     },
     {
@@ -375,15 +382,19 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Они знают песни Шакиры».",
-      "answer": "Conocen las canciones de Shakira.",
+      "instruction": "Скажи: «Они хорошо знают Росарио».",
+      "answer": "Conocen bien Rosario.",
       "accepted": [
-        "Conocen las canciones de Shakira",
-        "Conocen canciones de Shakira",
-        "Ellos conocen las canciones de Shakira",
-        "Ellos conocen canciones de Shakira",
-        "Ellas conocen las canciones de Shakira",
-        "Ellas conocen canciones de Shakira"
+        "Conocen bien Rosario.",
+        "Conocen bien Rosario",
+        "Conocen Rosario bien",
+        "Conocen bien la ciudad de Rosario",
+        "Ellos conocen bien Rosario",
+        "Ellos conocen Rosario bien",
+        "Ellos conocen bien la ciudad de Rosario",
+        "Ellas conocen bien Rosario",
+        "Ellas conocen Rosario bien",
+        "Ellas conocen bien la ciudad de Rosario"
       ]
     },
     {
@@ -391,17 +402,16 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Я перевожу письмо с португальского на испанский».",
-      "answer": "Traduzco una carta del portugués al español.",
+      "instruction": "Скажи: «Я перевожу две фразы с английского на русский».",
+      "answer": "Traduzco dos frases del inglés al ruso.",
       "accepted": [
-        "Traduzco una carta del portugués al español",
-        "Traduzco la carta del portugués al español",
-        "Del portugués al español traduzco una carta",
-        "Del portugués al español traduzco la carta",
-        "Yo traduzco una carta del portugués al español",
-        "Yo traduzco la carta del portugués al español",
-        "Yo del portugués al español traduzco una carta",
-        "Yo del portugués al español traduzco la carta"
+        "Traduzco dos frases del inglés al ruso.",
+        "Traduzco dos frases del inglés al ruso",
+        "Traduzco del inglés al ruso dos frases",
+        "Del inglés al ruso traduzco dos frases",
+        "Yo traduzco dos frases del inglés al ruso",
+        "Yo traduzco del inglés al ruso dos frases",
+        "Yo del inglés al ruso traduzco dos frases"
       ]
     },
     {
@@ -409,17 +419,33 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Спроси: «Ты переводишь тексты на английский?»",
-      "answer": "¿Traducís textos al inglés?",
+      "instruction": "Спроси: «Ты переводишь статьи из журналов?»",
+      "answer": "¿Traducís artículos de revistas?",
       "accepted": [
-        "¿Traducís textos al inglés?",
-        "¿Traducís los textos al inglés?",
-        "¿Vos traducís textos al inglés?",
-        "¿Vos traducís los textos al inglés?",
-        "¿Traducís vos textos al inglés?",
-        "¿Traducís vos los textos al inglés?",
-        "¿Traducís textos al inglés vos?",
-        "¿Traducís los textos al inglés vos?"
+        "¿Traducís artículos de revistas?",
+        "¿Vos traducís artículos de revistas?",
+        "¿Traducís vos artículos de revistas?",
+        "¿Traducís artículos de revistas vos?",
+        "¿Traducís los artículos de revistas?",
+        "¿Vos traducís los artículos de revistas?",
+        "¿Traducís vos los artículos de revistas?",
+        "¿Traducís los artículos de revistas vos?",
+        "¿Traducís artículos de las revistas?",
+        "¿Vos traducís artículos de las revistas?",
+        "¿Traducís vos artículos de las revistas?",
+        "¿Traducís artículos de las revistas vos?",
+        "¿Traducís los artículos de las revistas?",
+        "¿Vos traducís los artículos de las revistas?",
+        "¿Traducís vos los artículos de las revistas?",
+        "¿Traducís los artículos de las revistas vos?",
+        "¿Traducís artículos de revista?",
+        "¿Vos traducís artículos de revista?",
+        "¿Traducís vos artículos de revista?",
+        "¿Traducís artículos de revista vos?",
+        "¿Traducís los artículos de revista?",
+        "¿Vos traducís los artículos de revista?",
+        "¿Traducís vos los artículos de revista?",
+        "¿Traducís los artículos de revista vos?"
       ]
     },
     {
@@ -427,15 +453,22 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Марта переводит фразы с русского на испанский».",
-      "answer": "Marta traduce frases del ruso al español.",
+      "instruction": "Скажи: «Марта переводит письма с русского на испанский».",
+      "answer": "Marta traduce cartas del ruso al español.",
       "accepted": [
-        "Marta traduce frases del ruso al español",
-        "Marta traduce las frases del ruso al español",
-        "Ella traduce frases del ruso al español",
-        "Ella traduce las frases del ruso al español",
-        "Traduce frases del ruso al español",
-        "Traduce las frases del ruso al español"
+        "Marta traduce cartas del ruso al español.",
+        "Traduce cartas del ruso al español",
+        "Traduce las cartas del ruso al español",
+        "Traduce del ruso al español cartas",
+        "Traduce del ruso al español las cartas",
+        "Marta traduce cartas del ruso al español",
+        "Marta traduce las cartas del ruso al español",
+        "Marta traduce del ruso al español cartas",
+        "Marta traduce del ruso al español las cartas",
+        "Ella traduce cartas del ruso al español",
+        "Ella traduce las cartas del ruso al español",
+        "Ella traduce del ruso al español cartas",
+        "Ella traduce del ruso al español las cartas"
       ]
     },
     {
@@ -443,15 +476,22 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Мы переводим стихотворение на русский».",
-      "answer": "Traducimos un poema al ruso.",
+      "instruction": "Скажи: «Мы переводим названия фильмов».",
+      "answer": "Traducimos los títulos de las películas.",
       "accepted": [
-        "Traducimos un poema al ruso",
-        "Traducimos el poema al ruso",
-        "Nosotros traducimos un poema al ruso",
-        "Nosotros traducimos el poema al ruso",
-        "Nosotras traducimos un poema al ruso",
-        "Nosotras traducimos el poema al ruso"
+        "Traducimos los títulos de las películas.",
+        "Traducimos los títulos de las películas",
+        "Traducimos títulos de películas",
+        "Traducimos los títulos de películas",
+        "Traducimos títulos de las películas",
+        "Nosotros traducimos los títulos de las películas",
+        "Nosotros traducimos títulos de películas",
+        "Nosotros traducimos los títulos de películas",
+        "Nosotros traducimos títulos de las películas",
+        "Nosotras traducimos los títulos de las películas",
+        "Nosotras traducimos títulos de películas",
+        "Nosotras traducimos los títulos de películas",
+        "Nosotras traducimos títulos de las películas"
       ]
     },
     {
@@ -459,21 +499,22 @@ window.RIO_LESSONS[15] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Они переводят статьи из журнала».",
-      "answer": "Traducen artículos de una revista.",
+      "instruction": "Скажи: «Они переводят тексты на португальский».",
+      "answer": "Traducen textos al portugués.",
       "accepted": [
-        "Traducen artículos de una revista",
-        "Traducen los artículos de una revista",
-        "Traducen artículos de la revista",
-        "Traducen los artículos de la revista",
-        "Ellos traducen artículos de una revista",
-        "Ellos traducen los artículos de una revista",
-        "Ellos traducen artículos de la revista",
-        "Ellos traducen los artículos de la revista",
-        "Ellas traducen artículos de una revista",
-        "Ellas traducen los artículos de una revista",
-        "Ellas traducen artículos de la revista",
-        "Ellas traducen los artículos de la revista"
+        "Traducen textos al portugués.",
+        "Traducen textos al portugués",
+        "Traducen los textos al portugués",
+        "Traducen al portugués textos",
+        "Traducen al portugués los textos",
+        "Ellos traducen textos al portugués",
+        "Ellos traducen los textos al portugués",
+        "Ellos traducen al portugués textos",
+        "Ellos traducen al portugués los textos",
+        "Ellas traducen textos al portugués",
+        "Ellas traducen los textos al portugués",
+        "Ellas traducen al portugués textos",
+        "Ellas traducen al portugués los textos"
       ]
     }
   ],
@@ -496,7 +537,7 @@ window.RIO_LESSONS[15] = {
         "Muy fácil: dog-tor."
       ]
     ],
-    "explanation": "Игра слов: по-английски <i>dog</i> — собака, <i>doctor</i> — врач. А ветеринар по-английски — <i>vet</i> или <i>veterinarian</i>.",
+    "explanation": "Игра слов: по-английски <i>dog</i> — собака, <i>doctor</i> — врач.",
     "source": "https://www.somosmamas.com.ar/para-chicos/chistes-infantiles-cortos/"
   },
   "jokeDictionary": [
@@ -512,5 +553,22 @@ window.RIO_LESSONS[15] = {
       "простой, лёгкий",
       "fácil"
     ]
-  ]
+  ],
+  "practiceMigration": {
+    "revision": "v131",
+    "from": [
+      0,
+      1,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  }
 };
