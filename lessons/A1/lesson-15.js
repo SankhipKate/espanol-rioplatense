@@ -572,3 +572,65 @@ window.RIO_LESSONS[15] = {
     ]
   }
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[15];
+  const variants={
+  "7": {
+    "add": [
+      "Del inglés al ruso yo traduzco dos frases."
+    ],
+    "remove": []
+  },
+  "9": {
+    "add": [
+      "Del ruso al español Marta traduce cartas.",
+      "Marta del ruso al español traduce cartas.",
+      "Del ruso al español ella traduce cartas.",
+      "Ella del ruso al español traduce cartas."
+    ],
+    "remove": []
+  },
+  "11": {
+    "add": [
+      "Al portugués traducen textos.",
+      "Al portugués ellos traducen textos.",
+      "Al portugués ellas traducen textos."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[15].verbForms = [
+  ["leer","читать",["leo","leés","lee","leemos","leen"],"leyendo"],
+  ["entender","понимать",["entiendo","entendés","entiende","entendemos","entienden"]],
+  ["conocer","знать, быть знакомым",["conozco","conocés","conoce","conocemos","conocen"]],
+  ["traducir","переводить",["traduzco","traducís","traduce","traducimos","traducen"]],
+  ["hacer","делать",["hago","hacés","hace","hacemos","hacen"],"haciendo"],
+  ["decir","говорить, сказать",["digo","decís","dice","decimos","dicen"]]
+];
+window.RIO_LESSONS[15].verbFormContexts = [
+  ["Диалог. Журнал на испанском","¿qué leés?",["leés"]],
+  ["Диалог. Журнал на испанском","¿entendés el texto?",["entendés"]],
+  ["Диалог. Журнал на испанском","conozco las palabras, pero no entiendo las frases.",["conozco","entiendo"]],
+  ["Диалог. Журнал на испанском","¿traducís las frases al inglés?",["traducís"]],
+  ["Диалог. Журнал на испанском","no, traduzco al ruso.",["traduzco"]],
+  ["Спряжение","hacer → hago",["hago"]],
+  ["Спряжение","decir → digo",["digo"]],
+  ["Примеры","conozco la expresión «buenas tardes».",["conozco"]],
+  ["Примеры","¿conocés el significado de la palabra «che»?",["conocés"]],
+  ["Примеры","julia conoce la traducción del poema al español.",["conoce"]],
+  ["Примеры","conocemos el título de la película.",["conocemos"]],
+  ["Примеры","conocen buenos aires.",["conocen"]],
+  ["Примеры","traduzco una frase del portugués al ruso.",["traduzco"]],
+  ["Примеры","¿traducís artículos del español al inglés?",["traducís"]],
+  ["Примеры","bruno traduce cartas al portugués.",["traduce"]],
+  ["Примеры","traducimos el título del libro.",["traducimos"]],
+  ["Примеры","traducen textos en clase.",["traducen"]]
+];

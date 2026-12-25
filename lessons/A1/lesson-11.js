@@ -9,7 +9,7 @@ window.RIO_LESSONS[11] = {
   "pcicUrl": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm#911",
   "pcicLabel": "Настоящее время — Plan Curricular del Instituto Cervantes, A1",
   "objective": "рассказать, где ты работаешь или учишься, и спросить об этом собеседника.",
-  "estimatedDuration": "20 минут",
+  "estimatedDuration": "15–25 минут",
   "dialogueTitle": "Диалог. Работа и учёба",
   "dialogue": [
     [
@@ -45,7 +45,7 @@ window.RIO_LESSONS[11] = {
     },
     {
       "title": "Примеры",
-      "html": "<p>Если и так понятно, кто говорит или о ком речь, местоимение можно опустить.</p><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-03\"><div class=\"study-mark\"><span>A1-11-03</span></div><h4 class=\"study-heading\">О себе: -o</h4><div data-task-example><p>Когда говоришь о себе, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajo en el centro.</button><br><span class=\"ru\">Я работаю в центре.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-04\"><div class=\"study-mark\"><span>A1-11-04</span></div><h4 class=\"study-heading\">Вопрос на «ты»: -ás</h4><div data-task-example><p>Когда обращаешься к одному человеку на «ты», используй форму с <button type=\"button\" class=\"es\" lang=\"es-AR\">-ás</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Estudiás español?</button><br><span class=\"ru\">Ты изучаешь испанский?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-05\"><div class=\"study-mark\"><span>A1-11-05</span></div><h4 class=\"study-heading\">Вопрос на «вы»: -a</h4><div data-task-example><p>Когда обращаешься на «вы» к одному человеку, используй <button type=\"button\" class=\"es\" lang=\"es-AR\">-a</button>. Можно добавить <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button>, чтобы явно обратиться к собеседнику.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Usted usa una computadora en la oficina?</button><br><span class=\"ru\">Вы пользуетесь компьютером в офисе?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-06\"><div class=\"study-mark\"><span>A1-11-06</span></div><h4 class=\"study-heading\">О другом человеке: -a</h4><div data-task-example><p>Когда говоришь о другом человеке, тоже используй <button type=\"button\" class=\"es\" lang=\"es-AR\">-a</button>. Кто именно, обычно ясно из имени или из контекста.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi profesor prepara una clase.</button><br><span class=\"ru\">Мой преподаватель готовит урок.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-07\"><div class=\"study-mark\"><span>A1-11-07</span></div><h4 class=\"study-heading\">О себе и других: -amos</h4><div data-task-example><p>Когда говоришь о себе и ещё о ком-то, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">-amos</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano y yo practicamos español en clase.</button><br><span class=\"ru\">Мы с братом практикуем испанский на занятиях.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-08\"><div class=\"study-mark\"><span>A1-11-08</span></div><h4 class=\"study-heading\">О нескольких людях: -an</h4><div data-task-example><p>Если говоришь о нескольких людях, ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">-an</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hijos terminan la tarea en casa.</button><br><span class=\"ru\">Мои дети заканчивают домашнее задание дома.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-09\"><div class=\"study-mark\"><span>A1-11-09</span></div><h4 class=\"study-heading\">Вопрос к нескольким людям: -an</h4><div data-task-example><p>Когда обращаешься сразу к нескольким людям, тоже ставь <button type=\"button\" class=\"es\" lang=\"es-AR\">-an</button>. Можно сказать <button type=\"button\" class=\"es\" lang=\"es-AR\">ustedes</button>, чтобы было ясно, что вопрос обращён к ним.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Ustedes trabajan en una escuela?</button><br><span class=\"ru\">Вы работаете в школе?</span></p></div></div>"
+      "html": "<p>Если и так понятно, кто говорит или о ком речь, местоимение можно опустить.</p><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-03\"><div class=\"study-mark\"><span>A1-11-03</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajo en el centro.</button><br><span class=\"ru\">Я работаю в центре.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-04\"><div class=\"study-mark\"><span>A1-11-04</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Estudiás español?</button><br><span class=\"ru\">Ты изучаешь испанский?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-05\"><div class=\"study-mark\"><span>A1-11-05</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Usted usa una computadora en la oficina?</button><br><span class=\"ru\">Вы пользуетесь компьютером в офисе?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-06\"><div class=\"study-mark\"><span>A1-11-06</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi profesor prepara una clase.</button><br><span class=\"ru\">Мой преподаватель готовит урок.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-07\"><div class=\"study-mark\"><span>A1-11-07</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano y yo practicamos español en clase.</button><br><span class=\"ru\">Мы с братом практикуем испанский на занятиях.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-08\"><div class=\"study-mark\"><span>A1-11-08</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hijos terminan la tarea en casa.</button><br><span class=\"ru\">Мои дети заканчивают домашнее задание дома.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-11-09\"><div class=\"study-mark\"><span>A1-11-09</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Ustedes trabajan en una escuela?</button><br><span class=\"ru\">Вы работаете в школе?</span></p></div></div>"
     }
   ],
   "vocabulary": [
@@ -119,7 +119,8 @@ window.RIO_LESSONS[11] = {
           "работать",
           "trabajar"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Окончание</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajar</button></th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudio</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-ás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiás</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-a</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudia</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-amos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiamos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-an</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudian</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajo en el centro.</button><br><span class=\"ru\">Я работаю в центре.</span></p>"
     },
     "A1-11-04": {
       "words": [
@@ -131,7 +132,8 @@ window.RIO_LESSONS[11] = {
           "школа",
           "escuela"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Окончание</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajar</button></th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudio</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-ás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiás</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-a</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudia</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-amos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiamos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-an</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudian</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Estudiás español?</button><br><span class=\"ru\">Ты изучаешь испанский?</span></p>"
     },
     "A1-11-05": {
       "words": [
@@ -147,7 +149,8 @@ window.RIO_LESSONS[11] = {
           "пользоваться",
           "usar"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Окончание</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajar</button></th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudio</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-ás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiás</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-a</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudia</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-amos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiamos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-an</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudian</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Usted usa una computadora en la oficina?</button><br><span class=\"ru\">Вы пользуетесь компьютером в офисе?</span></p>"
     },
     "A1-11-06": {
       "words": [
@@ -163,7 +166,8 @@ window.RIO_LESSONS[11] = {
           "урок",
           "clase"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Окончание</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajar</button></th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudio</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-ás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiás</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-a</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudia</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-amos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiamos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-an</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudian</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi profesor prepara una clase.</button><br><span class=\"ru\">Мой преподаватель готовит урок.</span></p>"
     },
     "A1-11-07": {
       "words": [
@@ -175,7 +179,8 @@ window.RIO_LESSONS[11] = {
           "практиковать",
           "practicar"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Окончание</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajar</button></th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudio</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-ás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiás</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-a</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudia</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-amos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiamos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-an</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudian</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano y yo practicamos español en clase.</button><br><span class=\"ru\">Мы с братом практикуем испанский на занятиях.</span></p>"
     },
     "A1-11-08": {
       "words": [
@@ -187,7 +192,8 @@ window.RIO_LESSONS[11] = {
           "заканчивать",
           "terminar"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Окончание</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajar</button></th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudio</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-ás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiás</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-a</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudia</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-amos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiamos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-an</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudian</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hijos terminan la tarea en casa.</button><br><span class=\"ru\">Мои дети заканчивают домашнее задание дома.</span></p>"
     },
     "A1-11-09": {
       "words": [
@@ -195,7 +201,8 @@ window.RIO_LESSONS[11] = {
           "работать",
           "trabajar"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Окончание</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajar</button></th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-o</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudio</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-ás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiás</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-a</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudia</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-amos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudiamos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">-an</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">estudian</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Ustedes trabajan en una escuela?</button><br><span class=\"ru\">Вы работаете в школе?</span></p>"
     },
     "A1-11-01": {
       "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajar</button></th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajás</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabaja</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajamos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">trabajan</button></td></tr></tbody></table>",
@@ -419,3 +426,67 @@ window.RIO_LESSONS[11] = {
   ],
   "practiceRevision": "conjugation-v125"
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[11];
+  const variants={
+  "2": {
+    "add": [
+      "Trabajo en la oficina.",
+      "Yo trabajo en la oficina.",
+      "En una oficina trabajo.",
+      "En una oficina yo trabajo.",
+      "En la oficina trabajo.",
+      "En la oficina yo trabajo."
+    ],
+    "remove": []
+  },
+  "3": {
+    "add": [
+      "¿Vos estudiás español en un colegio?",
+      "¿Estudiás vos español en un colegio?",
+      "¿Estudiás español en un colegio?",
+      "¿Estudiás español en un colegio vos?",
+      "¿En un colegio estudiás español?",
+      "¿En un colegio vos estudiás español?",
+      "¿En un colegio estudiás vos español?"
+    ],
+    "remove": []
+  },
+  "5": {
+    "add": [
+      "Nuestra profesora prepara la clase de español.",
+      "Nuestra maestra prepara la clase de español."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[11].verbForms = [
+  ["trabajar","работать",["trabajo","trabajás","trabaja","trabajamos","trabajan"],"trabajando"],
+  ["estudiar","учиться, изучать",["estudio","estudiás","estudia","estudiamos","estudian"]],
+  ["practicar","практиковать, заниматься",["practico","practicás","practica","practicamos","practican"]],
+  ["usar","пользоваться, использовать",["uso","usás","usa","usamos","usan"]],
+  ["preparar","готовить",["preparo","preparás","prepara","preparamos","preparan"]],
+  ["terminar","заканчивать",["termino","terminás","termina","terminamos","terminan"]]
+];
+window.RIO_LESSONS[11].verbFormContexts = [
+  ["Диалог. Работа и учёба","¿trabajás o estudiás?",["trabajás","estudiás"]],
+  ["Диалог. Работа и учёба","trabajo en una oficina en el centro. ¿y vos?",["trabajo"]],
+  ["Диалог. Работа и учёба","estudio español en una escuela de idiomas.",["estudio"]],
+  ["Диалог. Работа и учёба","¿practicás español en casa?",["practicás"]],
+  ["Диалог. Работа и учёба","sí, practico en casa. también practico en clase.",["practico"]],
+  ["Примеры","trabajo en el centro.",["trabajo"]],
+  ["Примеры","¿estudiás español?",["estudiás"]],
+  ["Примеры","¿usted usa una computadora en la oficina?",["usa"]],
+  ["Примеры","mi profesor prepara una clase.",["prepara"]],
+  ["Примеры","mi hermano y yo practicamos español en clase.",["practicamos"]],
+  ["Примеры","mis hijos terminan la tarea en casa.",["terminan"]],
+  ["Примеры","¿ustedes trabajan en una escuela?",["trabajan"]]
+];

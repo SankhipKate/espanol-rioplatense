@@ -9,6 +9,7 @@ window.RIO_COURSES.A2.lessons[1] = {
   "pcicUrl": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm",
   "pcicLabel": "Грамматический инвентарь Instituto Cervantes",
   "objective": "Рассказать, что ты обычно делаешь, чем занят сейчас и что планируешь, а затем договориться о встрече.",
+  "estimatedDuration": "20–40 минут",
   "dialogueTitle": "Встретимся на выходных?",
   "dialogue": [
     [
@@ -367,7 +368,7 @@ window.RIO_COURSES.A2.lessons[1] = {
   "sections": [
     {
       "title": "Как выбрать форму",
-      "html": "<div class=\"study-point\" tabindex=\"-1\"><div class=\"study-mark\"><span><span id=\"rule-A2-01-01\" hidden></span><span id=\"rule-A2-01-02\" hidden></span><span id=\"rule-A2-01-03\" hidden></span><span id=\"rule-A2-01-04\" hidden></span>01–04</span></div><div data-task-example class=\"study-lead\"><h3>Обычно так бывает → настоящее время</h3><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\"><div class=\"study-mark\"><span><span id=\"rule-A2-01-05\" hidden></span><span id=\"rule-A2-01-06\" hidden></span><span id=\"rule-A2-01-07\" hidden></span>05–07</span></div><div data-task-example class=\"study-lead\"><h3>Действие происходит прямо сейчас → estar + герундий</h3><p><button class=\"es\" lang=\"es-AR\">Estoy haciendo las compras.</button><br><span class=\"ru\">Я сейчас делаю покупки.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\"><div class=\"study-mark\"><span><span id=\"rule-A2-01-08\" hidden></span><span id=\"rule-A2-01-09\" hidden></span><span id=\"rule-A2-01-10\" hidden></span><span id=\"rule-A2-01-11\" hidden></span><span id=\"rule-A2-01-12\" hidden></span>08–12</span></div><div data-task-example class=\"study-lead\"><h3>Действие ещё впереди, но уже есть план → ir a + инфинитив</h3><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p></div></div><table class=\"reference-table\" data-verb-paradigm><thead><tr><th>Кто</th><th>Обычно</th><th>В процессе</th><th>План</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td><td><i>estar</i> + герундий</td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button class=\"es\" lang=\"es-AR\">estoy trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button class=\"es\" lang=\"es-AR\">estás trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button class=\"es\" lang=\"es-AR\">está trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button class=\"es\" lang=\"es-AR\">estamos trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button class=\"es\" lang=\"es-AR\">están trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table><p>Сравни:</p><ul><li><button class=\"es\" lang=\"es-AR\">los sábados</button> — <span class=\"ru\">«по субботам»</span></li><li><button class=\"es\" lang=\"es-AR\">el sábado</button> — <span class=\"ru\">«в субботу», про один день</span></li></ul><p>Слово времени помогает, но не решает за тебя:</p><ul><li><button class=\"es\" lang=\"es-AR\">Ahora estoy trabajando.</button> — <span class=\"ru\">«Я сейчас работаю».</span></li><li><button class=\"es\" lang=\"es-AR\">Ahora voy a trabajar.</button> — <span class=\"ru\">«Сейчас начну работать».</span></li></ul>"
+      "html": "<div class=\"study-point\" tabindex=\"-1\"><div class=\"study-mark\"><span><span id=\"rule-A2-01-01\" hidden></span><span id=\"rule-A2-01-02\" hidden></span><span id=\"rule-A2-01-03\" hidden></span><span id=\"rule-A2-01-04\" hidden></span>01–04</span></div><div data-task-example class=\"study-lead\"><h3>Обычно так бывает → настоящее время</h3><p><button class=\"es\" lang=\"es-AR\">Los sábados hago las compras.</button><br><span class=\"ru\">По субботам я хожу за покупками.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\"><div class=\"study-mark\"><span><span id=\"rule-A2-01-05\" hidden></span><span id=\"rule-A2-01-06\" hidden></span><span id=\"rule-A2-01-07\" hidden></span>05–07</span></div><div data-task-example class=\"study-lead\"><h3>Действие происходит прямо сейчас → estar + герундий</h3><p><button class=\"es\" lang=\"es-AR\">Estoy haciendo las compras.</button><br><span class=\"ru\">Я сейчас делаю покупки.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\"><div class=\"study-mark\"><span><span id=\"rule-A2-01-08\" hidden></span><span id=\"rule-A2-01-09\" hidden></span><span id=\"rule-A2-01-10\" hidden></span><span id=\"rule-A2-01-11\" hidden></span><span id=\"rule-A2-01-12\" hidden></span>08–12</span></div><div data-task-example class=\"study-lead\"><h3>Действие ещё впереди, но уже есть план → ir a + инфинитив</h3><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p></div></div><table class=\"reference-table\" data-verb-paradigm><thead><tr><th>Кто</th><th>Обычно</th><th>В процессе</th><th>План</th></tr></thead><tbody><tr><td></td><td>глагол в личной форме</td><td><i>estar</i> + герундий</td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">trabajo</button></td><td><button class=\"es\" lang=\"es-AR\">estoy trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">trabajás</button></td><td><button class=\"es\" lang=\"es-AR\">estás trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">trabaja</button></td><td><button class=\"es\" lang=\"es-AR\">está trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">trabajamos</button></td><td><button class=\"es\" lang=\"es-AR\">estamos trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">trabajan</button></td><td><button class=\"es\" lang=\"es-AR\">están trabajando</button></td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table><p>Сравни:</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">los sábados</button><br><span class=\"ru\">«по субботам»</span></p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">el sábado</button><br><span class=\"ru\">«в субботу», про один день</span></p><p>Слово времени помогает, но не решает за тебя:</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">Ahora estoy trabajando.</button><br><span class=\"ru\">«Я сейчас работаю».</span></p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">Ahora voy a trabajar.</button><br><span class=\"ru\">«Сейчас начну работать».</span></p>"
     }
   ],
   "reference": {
@@ -573,7 +574,7 @@ window.RIO_COURSES.A2.lessons[1] = {
       ]
     },
     "A2-01-12": {
-      "ruleHtml": "<h4>Действие ещё впереди, но уже есть план → ir a + инфинитив</h4><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>План</th></tr></thead><tbody><tr><td></td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table><p>Сравни:</p><ul><li><button class=\"es\" lang=\"es-AR\">los sábados</button> — <span class=\"ru\">«по субботам»</span></li><li><button class=\"es\" lang=\"es-AR\">el sábado</button> — <span class=\"ru\">«в субботу», про один день</span></li></ul>",
+      "ruleHtml": "<h4>Действие ещё впереди, но уже есть план → ir a + инфинитив</h4><p><button class=\"es\" lang=\"es-AR\">El sábado voy a hacer las compras.</button><br><span class=\"ru\">В субботу я собираюсь сходить за покупками.</span></p><table class=\"reference-table\"><thead><tr><th>Кто</th><th>План</th></tr></thead><tbody><tr><td></td><td><i>ir a</i> + инфинитив</td></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">voy a trabajar</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vas a trabajar</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">va a trabajar</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vamos a trabajar</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">van a trabajar</button></td></tr></tbody></table><p>Сравни:</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">los sábados</button><br><span class=\"ru\">«по субботам»</span></p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">el sábado</button><br><span class=\"ru\">«в субботу», про один день</span></p>",
       "words": [
         [
           "гулять",
@@ -592,15 +593,342 @@ window.RIO_COURSES.A2.lessons[1] = {
   }
 };
 
-// Present forms and gerunds used in the lesson tab. The main conjugation table is excluded from the section list.
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A2.lessons[1];
+  const variants={
+  "1": {
+    "add": [
+      "Yo de lunes a viernes trabajo."
+    ],
+    "remove": []
+  },
+  "2": {
+    "add": [
+      "¿Qué hacés vos a esta hora por lo general?",
+      "¿Vos qué hacés por lo general a esta hora?",
+      "¿Vos qué hacés a esta hora por lo general?",
+      "A esta hora, ¿qué hacés por lo general?",
+      "A esta hora, ¿qué hacés vos por lo general?",
+      "¿Qué hacés vos normalmente a esta hora?",
+      "¿Qué hacés vos a esta hora normalmente?",
+      "¿Vos qué hacés normalmente a esta hora?",
+      "¿Vos qué hacés a esta hora normalmente?",
+      "Normalmente, ¿qué hacés a esta hora?",
+      "Normalmente, ¿qué hacés vos a esta hora?",
+      "A esta hora, ¿qué hacés normalmente?",
+      "A esta hora, ¿qué hacés vos normalmente?",
+      "¿Qué hacés a esta hora habitualmente?",
+      "¿Qué hacés vos habitualmente a esta hora?",
+      "¿Qué hacés vos a esta hora habitualmente?",
+      "¿Vos qué hacés habitualmente a esta hora?",
+      "¿Vos qué hacés a esta hora habitualmente?",
+      "Habitualmente, ¿qué hacés a esta hora?",
+      "Habitualmente, ¿qué hacés vos a esta hora?",
+      "A esta hora, ¿qué hacés habitualmente?",
+      "A esta hora, ¿qué hacés vos habitualmente?",
+      "¿Qué hacés generalmente a esta hora?",
+      "¿Qué hacés a esta hora generalmente?",
+      "¿Qué hacés vos generalmente a esta hora?",
+      "¿Qué hacés vos a esta hora generalmente?",
+      "¿Vos qué hacés generalmente a esta hora?",
+      "¿Vos qué hacés a esta hora generalmente?",
+      "Generalmente, ¿qué hacés a esta hora?",
+      "Generalmente, ¿qué hacés vos a esta hora?",
+      "A esta hora, ¿qué hacés generalmente?",
+      "A esta hora, ¿qué hacés vos generalmente?"
+    ],
+    "remove": []
+  },
+  "3": {
+    "add": [
+      "Por lo general, a esta hora yo trabajo, pero hoy tengo el día libre.",
+      "A esta hora por lo general yo trabajo, pero hoy tengo el día libre.",
+      "Por lo general yo trabajo a esta hora, pero hoy tengo el día libre.",
+      "Yo por lo general trabajo a esta hora, pero hoy tengo el día libre.",
+      "Por lo general, a esta hora trabajo, pero hoy yo tengo el día libre.",
+      "Por lo general, a esta hora yo trabajo, pero hoy tengo un día libre.",
+      "A esta hora por lo general yo trabajo, pero hoy tengo un día libre.",
+      "Por lo general yo trabajo a esta hora, pero hoy tengo un día libre.",
+      "Yo por lo general trabajo a esta hora, pero hoy tengo un día libre.",
+      "Por lo general, a esta hora trabajo, pero hoy yo tengo un día libre.",
+      "Normalmente, a esta hora yo trabajo, pero hoy tengo el día libre.",
+      "A esta hora normalmente yo trabajo, pero hoy tengo el día libre.",
+      "Normalmente yo trabajo a esta hora, pero hoy tengo el día libre.",
+      "Yo normalmente trabajo a esta hora, pero hoy tengo el día libre.",
+      "Normalmente, a esta hora trabajo, pero hoy yo tengo el día libre.",
+      "Normalmente, a esta hora yo trabajo, pero hoy tengo un día libre.",
+      "A esta hora normalmente yo trabajo, pero hoy tengo un día libre.",
+      "Normalmente yo trabajo a esta hora, pero hoy tengo un día libre.",
+      "Yo normalmente trabajo a esta hora, pero hoy tengo un día libre.",
+      "Normalmente, a esta hora trabajo, pero hoy yo tengo un día libre.",
+      "Habitualmente, a esta hora trabajo, pero hoy tengo el día libre.",
+      "Habitualmente, a esta hora yo trabajo, pero hoy tengo el día libre.",
+      "A esta hora habitualmente trabajo, pero hoy tengo el día libre.",
+      "A esta hora habitualmente yo trabajo, pero hoy tengo el día libre.",
+      "Habitualmente trabajo a esta hora, pero hoy tengo el día libre.",
+      "Habitualmente yo trabajo a esta hora, pero hoy tengo el día libre.",
+      "Yo habitualmente trabajo a esta hora, pero hoy tengo el día libre.",
+      "Habitualmente, a esta hora trabajo, pero hoy yo tengo el día libre.",
+      "Habitualmente, a esta hora trabajo, pero hoy tengo un día libre.",
+      "Habitualmente, a esta hora yo trabajo, pero hoy tengo un día libre.",
+      "A esta hora habitualmente trabajo, pero hoy tengo un día libre.",
+      "A esta hora habitualmente yo trabajo, pero hoy tengo un día libre.",
+      "Habitualmente trabajo a esta hora, pero hoy tengo un día libre.",
+      "Habitualmente yo trabajo a esta hora, pero hoy tengo un día libre.",
+      "Yo habitualmente trabajo a esta hora, pero hoy tengo un día libre.",
+      "Habitualmente, a esta hora trabajo, pero hoy yo tengo un día libre.",
+      "Generalmente, a esta hora trabajo, pero hoy tengo el día libre.",
+      "Generalmente, a esta hora yo trabajo, pero hoy tengo el día libre.",
+      "A esta hora generalmente trabajo, pero hoy tengo el día libre.",
+      "A esta hora generalmente yo trabajo, pero hoy tengo el día libre.",
+      "Generalmente trabajo a esta hora, pero hoy tengo el día libre.",
+      "Generalmente yo trabajo a esta hora, pero hoy tengo el día libre.",
+      "Yo generalmente trabajo a esta hora, pero hoy tengo el día libre.",
+      "Generalmente, a esta hora trabajo, pero hoy yo tengo el día libre.",
+      "Generalmente, a esta hora trabajo, pero hoy tengo un día libre.",
+      "Generalmente, a esta hora yo trabajo, pero hoy tengo un día libre.",
+      "A esta hora generalmente trabajo, pero hoy tengo un día libre.",
+      "A esta hora generalmente yo trabajo, pero hoy tengo un día libre.",
+      "Generalmente trabajo a esta hora, pero hoy tengo un día libre.",
+      "Generalmente yo trabajo a esta hora, pero hoy tengo un día libre.",
+      "Yo generalmente trabajo a esta hora, pero hoy tengo un día libre.",
+      "Generalmente, a esta hora trabajo, pero hoy yo tengo un día libre."
+    ],
+    "remove": []
+  },
+  "4": {
+    "add": [
+      "¿Qué estás haciendo vos?",
+      "¿Qué estás haciendo ahora vos?",
+      "¿Vos qué estás haciendo ahora?",
+      "¿Qué estás haciendo en este momento vos?",
+      "¿Vos qué estás haciendo en este momento?",
+      "¿Ahora qué estás haciendo?",
+      "¿Ahora qué estás haciendo vos?"
+    ],
+    "remove": []
+  },
+  "5": {
+    "add": [
+      "Ahora yo estoy haciendo un trámite.",
+      "Yo estoy haciendo un trámite ahora.",
+      "Yo ahora estoy haciendo un trámite."
+    ],
+    "remove": []
+  },
+  "6": {
+    "add": [
+      "¿Estás haciendo las compras ahora vos?",
+      "¿Estás haciendo vos las compras ahora?",
+      "¿Ahora estás haciendo vos las compras?",
+      "¿Vos ahora estás haciendo las compras?",
+      "¿Ahora vos estás haciendo las compras?",
+      "¿Estás haciendo compras ahora?",
+      "¿Ahora estás haciendo compras?",
+      "¿Vos estás haciendo compras ahora?",
+      "¿Estás haciendo vos compras ahora?",
+      "¿Estás haciendo compras?"
+    ],
+    "remove": []
+  },
+  "7": {
+    "add": [
+      "No, voy a hacer compras a la tarde.",
+      "No, a la tarde voy a hacer compras.",
+      "No, yo voy a hacer las compras a la tarde.",
+      "No, a la tarde yo voy a hacer las compras.",
+      "No, yo voy a hacer compras a la tarde.",
+      "No, a la tarde yo voy a hacer compras.",
+      "No, por la tarde voy a hacer las compras.",
+      "No, voy a hacer compras por la tarde.",
+      "No, por la tarde voy a hacer compras.",
+      "No, yo voy a hacer las compras por la tarde.",
+      "No, por la tarde yo voy a hacer las compras.",
+      "No, yo voy a hacer compras por la tarde.",
+      "No, por la tarde yo voy a hacer compras.",
+      "No, voy a hacer compras después de almorzar.",
+      "No, después de almorzar voy a hacer compras.",
+      "No, yo voy a hacer las compras después de almorzar.",
+      "No, después de almorzar yo voy a hacer las compras.",
+      "No, yo voy a hacer compras después de almorzar.",
+      "No, después de almorzar yo voy a hacer compras.",
+      "No, después del almuerzo voy a hacer las compras.",
+      "No, voy a hacer compras después del almuerzo.",
+      "No, después del almuerzo voy a hacer compras.",
+      "No, yo voy a hacer las compras después del almuerzo.",
+      "No, después del almuerzo yo voy a hacer las compras.",
+      "No, yo voy a hacer compras después del almuerzo.",
+      "No, después del almuerzo yo voy a hacer compras."
+    ],
+    "remove": []
+  },
+  "8": {
+    "add": [
+      "¿Vos qué vas a hacer pasado mañana?",
+      "¿Pasado mañana qué vas a hacer vos?"
+    ],
+    "remove": []
+  },
+  "9": {
+    "add": [
+      "Yo pasado mañana voy a visitar a mi hermana.",
+      "Pasado mañana yo voy a visitar a mi hermana.",
+      "Yo voy a visitar a mi hermana pasado mañana."
+    ],
+    "remove": []
+  },
+  "10": {
+    "add": [
+      "¿Van ustedes a caminar por el parque el finde?",
+      "¿El finde ustedes van a caminar por el parque?",
+      "¿El finde van ustedes a caminar por el parque?",
+      "¿Van ustedes a caminar por el parque el fin de semana?",
+      "¿El fin de semana ustedes van a caminar por el parque?",
+      "¿El fin de semana van ustedes a caminar por el parque?",
+      "¿Ustedes van a caminar por el parque este finde?",
+      "¿Van ustedes a caminar por el parque este finde?",
+      "¿Van a caminar ustedes por el parque este finde?",
+      "¿Este finde van a caminar por el parque?",
+      "¿Este finde ustedes van a caminar por el parque?",
+      "¿Este finde van ustedes a caminar por el parque?",
+      "¿Van a caminar por el parque este fin de semana?",
+      "¿Ustedes van a caminar por el parque este fin de semana?",
+      "¿Van ustedes a caminar por el parque este fin de semana?",
+      "¿Van a caminar ustedes por el parque este fin de semana?",
+      "¿Este fin de semana van a caminar por el parque?",
+      "¿Este fin de semana ustedes van a caminar por el parque?",
+      "¿Este fin de semana van ustedes a caminar por el parque?",
+      "¿Van ustedes a caminar en el parque el finde?",
+      "¿El finde ustedes van a caminar en el parque?",
+      "¿El finde van ustedes a caminar en el parque?",
+      "¿Van ustedes a caminar en el parque el fin de semana?",
+      "¿El fin de semana ustedes van a caminar en el parque?",
+      "¿El fin de semana van ustedes a caminar en el parque?",
+      "¿Van a caminar en el parque este finde?",
+      "¿Ustedes van a caminar en el parque este finde?",
+      "¿Van ustedes a caminar en el parque este finde?",
+      "¿Van a caminar ustedes en el parque este finde?",
+      "¿Este finde van a caminar en el parque?",
+      "¿Este finde ustedes van a caminar en el parque?",
+      "¿Este finde van ustedes a caminar en el parque?",
+      "¿Van a caminar en el parque este fin de semana?",
+      "¿Ustedes van a caminar en el parque este fin de semana?",
+      "¿Van ustedes a caminar en el parque este fin de semana?",
+      "¿Van a caminar ustedes en el parque este fin de semana?",
+      "¿Este fin de semana van a caminar en el parque?",
+      "¿Este fin de semana ustedes van a caminar en el parque?",
+      "¿Este fin de semana van ustedes a caminar en el parque?",
+      "¿Van ustedes a pasear por el parque el finde?",
+      "¿El finde ustedes van a pasear por el parque?",
+      "¿El finde van ustedes a pasear por el parque?",
+      "¿Van ustedes a pasear por el parque el fin de semana?",
+      "¿El fin de semana ustedes van a pasear por el parque?",
+      "¿El fin de semana van ustedes a pasear por el parque?",
+      "¿Van a pasear por el parque este finde?",
+      "¿Ustedes van a pasear por el parque este finde?",
+      "¿Van ustedes a pasear por el parque este finde?",
+      "¿Van a pasear ustedes por el parque este finde?",
+      "¿Este finde van a pasear por el parque?",
+      "¿Este finde ustedes van a pasear por el parque?",
+      "¿Este finde van ustedes a pasear por el parque?",
+      "¿Van a pasear por el parque este fin de semana?",
+      "¿Ustedes van a pasear por el parque este fin de semana?",
+      "¿Van ustedes a pasear por el parque este fin de semana?",
+      "¿Van a pasear ustedes por el parque este fin de semana?",
+      "¿Este fin de semana van a pasear por el parque?",
+      "¿Este fin de semana ustedes van a pasear por el parque?",
+      "¿Este fin de semana van ustedes a pasear por el parque?",
+      "¿Van ustedes a pasear en el parque el finde?",
+      "¿El finde ustedes van a pasear en el parque?",
+      "¿El finde van ustedes a pasear en el parque?",
+      "¿Van ustedes a pasear en el parque el fin de semana?",
+      "¿El fin de semana ustedes van a pasear en el parque?",
+      "¿El fin de semana van ustedes a pasear en el parque?",
+      "¿Van a pasear en el parque este finde?",
+      "¿Ustedes van a pasear en el parque este finde?",
+      "¿Van ustedes a pasear en el parque este finde?",
+      "¿Van a pasear ustedes en el parque este finde?",
+      "¿Este finde van a pasear en el parque?",
+      "¿Este finde ustedes van a pasear en el parque?",
+      "¿Este finde van ustedes a pasear en el parque?",
+      "¿Van a pasear en el parque este fin de semana?",
+      "¿Ustedes van a pasear en el parque este fin de semana?",
+      "¿Van ustedes a pasear en el parque este fin de semana?",
+      "¿Van a pasear ustedes en el parque este fin de semana?",
+      "¿Este fin de semana van a pasear en el parque?",
+      "¿Este fin de semana ustedes van a pasear en el parque?",
+      "¿Este fin de semana van ustedes a pasear en el parque?"
+    ],
+    "remove": []
+  },
+  "11": {
+    "add": [
+      "Sí, vamos a caminar en el parque el sábado a las cuatro.",
+      "Sí, nosotros vamos a caminar el sábado a las cuatro.",
+      "Sí, nosotros vamos a caminar a las cuatro el sábado.",
+      "Sí, el sábado a las cuatro nosotros vamos a caminar.",
+      "Sí, el sábado nosotros vamos a caminar a las cuatro.",
+      "Sí, nosotros vamos a caminar por el parque el sábado a las cuatro.",
+      "Sí, nosotros vamos a caminar en el parque el sábado a las cuatro.",
+      "Sí, nosotras vamos a caminar el sábado a las cuatro.",
+      "Sí, nosotras vamos a caminar a las cuatro el sábado.",
+      "Sí, el sábado a las cuatro nosotras vamos a caminar.",
+      "Sí, el sábado nosotras vamos a caminar a las cuatro.",
+      "Sí, nosotras vamos a caminar por el parque el sábado a las cuatro.",
+      "Sí, nosotras vamos a caminar en el parque el sábado a las cuatro.",
+      "Sí, vamos a pasear a las cuatro el sábado.",
+      "Sí, el sábado a las cuatro vamos a pasear.",
+      "Sí, el sábado vamos a pasear a las cuatro.",
+      "Sí, vamos a pasear por el parque el sábado a las cuatro.",
+      "Sí, vamos a pasear en el parque el sábado a las cuatro.",
+      "Sí, nosotros vamos a pasear el sábado a las cuatro.",
+      "Sí, nosotros vamos a pasear a las cuatro el sábado.",
+      "Sí, el sábado a las cuatro nosotros vamos a pasear.",
+      "Sí, el sábado nosotros vamos a pasear a las cuatro.",
+      "Sí, nosotros vamos a pasear por el parque el sábado a las cuatro.",
+      "Sí, nosotros vamos a pasear en el parque el sábado a las cuatro.",
+      "Sí, nosotras vamos a pasear el sábado a las cuatro.",
+      "Sí, nosotras vamos a pasear a las cuatro el sábado.",
+      "Sí, el sábado a las cuatro nosotras vamos a pasear.",
+      "Sí, el sábado nosotras vamos a pasear a las cuatro.",
+      "Sí, nosotras vamos a pasear por el parque el sábado a las cuatro.",
+      "Sí, nosotras vamos a pasear en el parque el sábado a las cuatro."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
 window.RIO_COURSES.A2.lessons[1].verbForms = [
-  ['caminar', 'ходить пешком, гулять', ['camino', 'caminás', 'camina', 'caminamos', 'caminan']],
-  ['estar', 'быть, находиться', ['estoy', 'estás', 'está', 'estamos', 'están']],
-  ['estudiar', 'учиться, заниматься', ['estudio', 'estudiás', 'estudia', 'estudiamos', 'estudian']],
-  ['hacer', 'делать', ['hago', 'hacés', 'hace', 'hacemos', 'hacen'], 'haciendo'],
-  ['ir', 'идти, ехать', ['voy', 'vas', 'va', 'vamos', 'van']],
-  ['poder', 'мочь', ['puedo', 'podés', 'puede', 'podemos', 'pueden']],
-  ['saber', 'знать, уметь', ['sé', 'sabés', 'sabe', 'sabemos', 'saben']],
-  ['tener', 'иметь', ['tengo', 'tenés', 'tiene', 'tenemos', 'tienen']],
-  ['trabajar', 'работать', ['trabajo', 'trabajás', 'trabaja', 'trabajamos', 'trabajan'], 'trabajando']
+  ["caminar","ходить пешком, гулять",["camino","caminás","camina","caminamos","caminan"]],
+  ["estar","быть, находиться",["estoy","estás","está","estamos","están"]],
+  ["estudiar","учиться, изучать",["estudio","estudiás","estudia","estudiamos","estudian"]],
+  ["hacer","делать",["hago","hacés","hace","hacemos","hacen"],"haciendo"],
+  ["ir","идти, ехать",["voy","vas","va","vamos","van"]],
+  ["poder","мочь",["puedo","podés","puede","podemos","pueden"]],
+  ["saber","знать, уметь",["sé","sabés","sabe","sabemos","saben"]],
+  ["tener","иметь",["tengo","tenés","tiene","tenemos","tienen"]],
+  ["trabajar","работать",["trabajo","trabajás","trabaja","trabajamos","trabajan"],"trabajando"],
+  ["leer","читать",["leo","leés","lee","leemos","leen"],"leyendo"]
+];
+window.RIO_COURSES.A2.lessons[1].verbFormContexts = [
+  ["Встретимся на выходных?","hola, bruno. ¿podés hablar?",["podés"]],
+  ["Встретимся на выходных?","ahora no, estoy haciendo un trámite. por lo general, a esta hora trabajo, pero hoy tengo el día libre.",["estoy","haciendo","trabajo","tengo"]],
+  ["Встретимся на выходных?","¿qué vas a hacer el finde?",["vas"]],
+  ["Встретимся на выходных?","el sábado a la mañana voy a hacer las compras. ¿caminamos por el parque a la tarde?",["voy","caminamos"]],
+  ["Как выбрать форму","los sábados hago las compras.",["hago"]],
+  ["Как выбрать форму","estoy haciendo las compras.",["haciendo"]],
+  ["Примеры","normalmente estudio de lunes a viernes.",["estudio"]],
+  ["Примеры","por lo general, ¿qué hacés a esta hora?",["hacés"]],
+  ["Примеры","por lo general, a esta hora trabajo.",["trabajo"]],
+  ["Примеры","¿estás leyendo? puedo llamar más tarde.",["estás","leyendo","puedo"]],
+  ["Примеры","pasado mañana vamos a visitar a mi hermana.",["vamos"]],
+  ["Примеры","el domingo tengo el día libre.",["tengo"]],
+  ["Примеры","hoy no voy a cocinar. voy a cenar con mis amigos.",["voy"]]
 ];

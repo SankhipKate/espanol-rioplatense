@@ -48,7 +48,7 @@ window.RIO_LESSONS[10] = {
     },
     {
       "title": "Как говорить о возрасте",
-      "html": "<div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-02\"><div class=\"study-mark\"><span>A1-10-02</span></div><h4 class=\"study-heading\">Свой возраст</h4><div data-task-example><p><strong><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo</button> + число + <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy de Córdoba y tengo doce años.</button><br><span class=\"ru\">Я из Кордовы, и мне двенадцать лет.</span></p><p>Если собеседник уже спросил о возрасте, можно не повторять <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">— ¿Cuántos años tenés? — Tengo quince.</button><br><span class=\"ru\">Сколько тебе лет? — Пятнадцать.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-03\"><div class=\"study-mark\"><span>A1-10-03</span></div><h4 class=\"study-heading\">Возраст собеседника: на «ты»</h4><div data-task-example><p>Если обращаешься на <button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button>, спрашивай с формой <button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tenés, Camila?</button><br><span class=\"ru\">Сколько тебе лет, Камила?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-04\"><div class=\"study-mark\"><span>A1-10-04</span></div><h4 class=\"study-heading\">Возраст собеседника: на «вы»</h4><div data-task-example><p>В вежливом обращении к одному человеку используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button>. Если неясно, о ком спрашиваешь, добавь <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted, señor?</button><br><span class=\"ru\">Сколько вам лет, сеньор?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-05\"><div class=\"study-mark\"><span>A1-10-05</span></div><h4 class=\"study-heading\">Возраст другого человека</h4><div data-task-example><p>Когда говоришь об одном человеке, используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene diez años.</button><br><span class=\"ru\">Моей сестре десять лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene catorce años.</button><br><span class=\"ru\">Моему брату четырнадцать лет.</span></p><p>Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted?</button><br><span class=\"ru\">Сколько вам лет?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene su hijo?</button><br><span class=\"ru\">Сколько лет вашему сыну?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-06\"><div class=\"study-mark\"><span>A1-10-06</span></div><h4 class=\"study-heading\">Нам по … лет</h4><div data-task-example><p>Говоришь о себе и ещё о ком-то? Используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano y yo tenemos trece años.</button><br><span class=\"ru\">Нам с братом по тринадцать лет.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-07\"><div class=\"study-mark\"><span>A1-10-07</span></div><h4 class=\"study-heading\">Сколько лет им или вам</h4><div data-task-example><p>Если говоришь о нескольких других людях или обращаешься к нескольким собеседникам, используй <button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hijos tienen quince años.</button><br><span class=\"ru\">Моим детям по пятнадцать лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tienen ustedes?</button><br><span class=\"ru\">Сколько вам лет? (Вопрос к нескольким людям.)</span></p></div></div>"
+      "html": "<div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-02\"><div class=\"study-mark\"><span>A1-10-02</span></div><h4 class=\"study-heading\">Свой возраст</h4><div data-task-example><p><strong><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo</button> + число + <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy de Córdoba y tengo doce años.</button><br><span class=\"ru\">Я из Кордовы, и мне двенадцать лет.</span></p><p>Если собеседник уже спросил о возрасте, можно не повторять <button type=\"button\" class=\"es\" lang=\"es-AR\">años</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">— ¿Cuántos años tenés? — Tengo quince.</button><br><span class=\"ru\">Сколько тебе лет? — Пятнадцать.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-03\"><div class=\"study-mark\"><span>A1-10-03</span></div><h4 class=\"study-heading\">Возраст собеседника: на «ты»</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tenés, Camila?</button><br><span class=\"ru\">Сколько тебе лет, Камила?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-04\"><div class=\"study-mark\"><span>A1-10-04</span></div><h4 class=\"study-heading\">Возраст собеседника: на «вы»</h4><div data-task-example><p>Если неясно, о ком спрашиваешь, добавь <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted, señor?</button><br><span class=\"ru\">Сколько вам лет, сеньор?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-05\"><div class=\"study-mark\"><span>A1-10-05</span></div><h4 class=\"study-heading\">Возраст другого человека</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene diez años.</button><br><span class=\"ru\">Моей сестре десять лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene catorce años.</button><br><span class=\"ru\">Моему брату четырнадцать лет.</span></p><p>Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted?</button><br><span class=\"ru\">Сколько вам лет?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene su hijo?</button><br><span class=\"ru\">Сколько лет вашему сыну?</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-06\"><div class=\"study-mark\"><span>A1-10-06</span></div><h4 class=\"study-heading\">Нам по … лет</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano y yo tenemos trece años.</button><br><span class=\"ru\">Нам с братом по тринадцать лет.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-10-07\"><div class=\"study-mark\"><span>A1-10-07</span></div><h4 class=\"study-heading\">Сколько лет им или вам</h4><div data-task-example><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hijos tienen quince años.</button><br><span class=\"ru\">Моим детям по пятнадцать лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tienen ustedes?</button><br><span class=\"ru\">Сколько вам лет? (Вопрос к нескольким людям.)</span></p></div></div>"
     },
     {
       "title": "Как строятся числа",
@@ -190,7 +190,8 @@ window.RIO_LESSONS[10] = {
           "сколько",
           "cuántos"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Tener в настоящем времени</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tengo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button></td></tr></tbody></table><h4 class=\"study-heading\">Возраст собеседника: на «ты»</h4><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tenés, Camila?</button><br><span class=\"ru\">Сколько тебе лет, Камила?</span></p>"
     },
     "A1-10-04": {
       "words": [
@@ -206,7 +207,8 @@ window.RIO_LESSONS[10] = {
           "сколько",
           "cuántos"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Tener в настоящем времени</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tengo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button></td></tr></tbody></table><h4 class=\"study-heading\">Возраст собеседника: на «вы»</h4><p>Если неясно, о ком спрашиваешь, добавь <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted, señor?</button><br><span class=\"ru\">Сколько вам лет, сеньор?</span></p>"
     },
     "A1-10-05": {
       "words": [
@@ -222,7 +224,8 @@ window.RIO_LESSONS[10] = {
           "иметь",
           "tener"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Tener в настоящем времени</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tengo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button></td></tr></tbody></table><h4 class=\"study-heading\">Возраст другого человека</h4><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermana tiene diez años.</button><br><span class=\"ru\">Моей сестре десять лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano tiene catorce años.</button><br><span class=\"ru\">Моему брату четырнадцать лет.</span></p><p>Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene usted?</button><br><span class=\"ru\">Сколько вам лет?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tiene su hijo?</button><br><span class=\"ru\">Сколько лет вашему сыну?</span></p>"
     },
     "A1-10-06": {
       "words": [
@@ -238,7 +241,8 @@ window.RIO_LESSONS[10] = {
           "тринадцать",
           "trece"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Tener в настоящем времени</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tengo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button></td></tr></tbody></table><h4 class=\"study-heading\">Нам по … лет</h4><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mi hermano y yo tenemos trece años.</button><br><span class=\"ru\">Нам с братом по тринадцать лет.</span></p>"
     },
     "A1-10-07": {
       "words": [
@@ -254,7 +258,8 @@ window.RIO_LESSONS[10] = {
           "пятнадцать",
           "quince"
         ]
-      ]
+      ],
+      "ruleHtml": "<table class=\"reference-table\"><thead><tr><th>Кто</th><th>Tener в настоящем времени</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">yo</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tengo</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">vos</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenés</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">él / ella / usted</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tiene</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">nosotros / nosotras</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tenemos</button></td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">ellos / ellas / ustedes</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">tienen</button></td></tr></tbody></table><h4 class=\"study-heading\">Сколько лет им или вам</h4><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Mis hijos tienen quince años.</button><br><span class=\"ru\">Моим детям по пятнадцать лет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tienen ustedes?</button><br><span class=\"ru\">Сколько вам лет? (Вопрос к нескольким людям.)</span></p>"
     },
     "A1-10-08": {
       "words": [
@@ -867,3 +872,112 @@ window.RIO_LESSONS[10] = {
   ],
   "practiceRevision": "conjugation-v125"
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[10];
+  const variants={
+  "4": {
+    "add": [
+      "Él tiene diez años."
+    ],
+    "remove": []
+  },
+  "5": {
+    "add": [
+      "Nosotros tenemos trece años.",
+      "Nosotras tenemos trece años."
+    ],
+    "remove": []
+  },
+  "7": {
+    "add": [
+      "Él tiene once años."
+    ],
+    "remove": []
+  },
+  "8": {
+    "add": [
+      "Ella tiene catorce años."
+    ],
+    "remove": []
+  },
+  "10": {
+    "add": [
+      "Ella tiene diecisiete años."
+    ],
+    "remove": []
+  },
+  "11": {
+    "add": [
+      "Él tiene dieciocho años."
+    ],
+    "remove": []
+  },
+  "12": {
+    "add": [
+      "¿Tenés diecinueve años vos?"
+    ],
+    "remove": []
+  },
+  "19": {
+    "add": [
+      "Él tiene ochenta y seis años."
+    ],
+    "remove": []
+  },
+  "21": {
+    "add": [
+      "Él tiene veintiún años."
+    ],
+    "remove": []
+  },
+  "22": {
+    "add": [
+      "Ella tiene treinta y un años."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[10].verbForms = [
+  ["llamarse","зваться",["me llamo","te llamás","se llama","nos llamamos","se llaman"]],
+  ["tener","иметь",["tengo","tenés","tiene","tenemos","tienen"]],
+  ["ser","быть, являться",["soy","sos","es","somos","son"]]
+];
+window.RIO_LESSONS[10].verbFormContexts = [
+  ["Диалог. Знакомство","¡hola! me llamo lucía. ¿cómo te llamás?",["llamo","llamás"]],
+  ["Диалог. Знакомство","me llamo mateo.",["llamo"]],
+  ["Диалог. Знакомство","¿cuántos años tenés?",["tenés"]],
+  ["Диалог. Знакомство","tengo once. ¿y vos?",["tengo"]],
+  ["Диалог. Знакомство","tengo trece años.",["tengo"]],
+  ["Как говорить о возрасте","tengo",["tengo"]],
+  ["Как говорить о возрасте","soy de córdoba y tengo doce años.",["soy","tengo"]],
+  ["Как говорить о возрасте","— ¿cuántos años tenés? — tengo quince.",["tenés","tengo"]],
+  ["Как говорить о возрасте","tenés",["tenés"]],
+  ["Как говорить о возрасте","¿cuántos años tenés, camila?",["tenés"]],
+  ["Как говорить о возрасте","tiene",["tiene"]],
+  ["Как говорить о возрасте","¿cuántos años tiene usted, señor?",["tiene"]],
+  ["Как говорить о возрасте","mi hermana tiene diez años.",["tiene"]],
+  ["Как говорить о возрасте","mi hermano tiene catorce años.",["tiene"]],
+  ["Как говорить о возрасте","¿cuántos años tiene usted?",["tiene"]],
+  ["Как говорить о возрасте","¿cuántos años tiene su hijo?",["tiene"]],
+  ["Как говорить о возрасте","tenemos",["tenemos"]],
+  ["Как говорить о возрасте","mi hermano y yo tenemos trece años.",["tenemos"]],
+  ["Как говорить о возрасте","tienen",["tienen"]],
+  ["Как говорить о возрасте","mis hijos tienen quince años.",["tienen"]],
+  ["Как говорить о возрасте","¿cuántos años tienen ustedes?",["tienen"]],
+  ["Как строятся числа","mi hermano tiene dieciséis años y yo tengo diecisiete.",["tiene","tengo"]],
+  ["Как строятся числа","mi hermana tiene veinte años y mi hermano tiene veintidós.",["tiene"]],
+  ["Как строятся числа","mi papá tiene treinta y siete años.",["tiene"]],
+  ["Как строятся числа","mi mamá tiene cuarenta y cuatro años.",["tiene"]],
+  ["Как строятся числа","tiene veintiún años.",["tiene"]],
+  ["Как строятся числа","tiene veintiuno.",["tiene"]],
+  ["Как строятся числа","tiene treinta y un años.",["tiene"]],
+  ["Как строятся числа","mi abuelo tiene cien años.",["tiene"]]
+];

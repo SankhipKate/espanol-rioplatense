@@ -83,7 +83,7 @@ function theory(){
           const n=seenTopics.size,{target,label}=topic;
           marked+=part.slice(last,end)+'<sup class="future-marker" aria-hidden="true">('+n+')</sup>';
           last=end;
-          entries.push('<div><span class="future-number">('+n+')</span> '+label+' — '+(typeof target==='number'?'урок <a href="#lesson-'+target+'" onclick="openLessonSection(event,'+target+',&quot;&quot;)">'+target+'</a>':target==='A2'?'уровень A2':'номер урока пока не определён')+'.</div>');
+          entries.push('<div><span class="future-number">('+n+')</span> '+label+' — '+(typeof target==='number'?'урок <a href="#'+$('level').value.toLowerCase()+'-'+String(target).padStart(2,'0')+'/lesson" onclick="openLessonSection(event,'+target+',&quot;&quot;)">'+target+'</a>':target==='A2'?'уровень A2':'номер урока пока не определён')+'.</div>');
         }
         return marked+part.slice(last);
       }).join('');
@@ -123,7 +123,7 @@ function theory(){
   return goal+(opening?card(opening.title,opening.html):'')+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
 }
 addEventListener("resize",alignGenderTables);
-function openLessonSection(event,number,id){event.preventDefault();go(number);requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}))}
+function openLessonSection(event,number,id){if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();go(number);if(id)requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}))}
 function joke(){
   const lines=lesson.joke.lines.slice(0,count).map((line,i)=>{const ru=line.length===3?line[1]:line[0],sp=line.length===3?line[2]:line[1];return '<div class="joke-line"><button class="joke-ru" onclick="reveal('+i+')">'+ru+'</button><span class="translation" id="joke-'+i+'" '+(revealed[i]?'':'hidden')+'>'+es(sp)+'</span></div>'}).join('');
   const dict=dictionary(lesson.jokeDictionary||lesson.dictionary||[],!!lesson.jokeDictionary);
@@ -703,22 +703,29 @@ function wireVerbForms(){
   if(tab!==0||!lesson?.verbForms?.length)return;
   const root=$('content'), known=new Map(), collator=new Intl.Collator('es-AR');
   const people=['yo','vos','él / ella / usted','nosotros / nosotras','ellos / ellas / ustedes'];
+  const normalize=word=>word.normalize('NFC').toLocaleLowerCase('es-AR');
+  const normalizeText=text=>normalize(text.trim().replace(/\s+/g,' '));
+  const contexts=lesson.verbFormContexts?new Map(lesson.verbFormContexts.map(([heading,source,forms])=>[JSON.stringify([heading,normalizeText(source)]),new Set(forms)])):null;
   for(const [lemma,meaning,forms,gerund] of lesson.verbForms){
-    forms.forEach((form,i)=>known.set(form,{lemma,meaning,forms,i}));
-    if(gerund)known.set(gerund,{lemma,meaning,gerund});
+    // Pronominal paradigms include clitics (me llamo, te llamás, ...).
+    forms.forEach((form,i)=>known.set(normalize(form.split(' ').at(-1)),{lemma,meaning,forms,i,form}));
+    if(gerund)known.set(normalize(gerund),{lemma,meaning,gerund});
   }
   const words=button=>(button.dataset.say||button.textContent).match(/\p{L}+/gu)||[];
-  const normalize=word=>word.toLocaleLowerCase('es-AR');
   let current=null;
   for(const [index,article] of [...root.querySelectorAll(':scope > article')].entries()){
     const flag=article.querySelector(':scope > .report-trigger');
     if(!flag)continue;
     const represented=new Set([...article.querySelectorAll('[data-verb-paradigm] button.es')].flatMap(words).map(normalize));
-    const present=new Map();
+    const present=new Map(), heading=article.querySelector(':scope > h2')?.textContent.trim()||'';
     for(const button of article.querySelectorAll('button.es')){
+      // A complete source phrase determines whether an ambiguous surface word
+      // is a verb. Exclude unaudited homographs, including dictionary nouns.
+      const allowed=contexts?.get(JSON.stringify([heading,normalizeText(button.dataset.say||button.textContent)]));
       for(const word of words(button)){
-        const key=normalize(word);
-        if(known.has(key)&&!represented.has(key)&&!present.has(key))present.set(key,word);
+        const key=normalize(word), info=known.get(key);
+        if(info&&(!contexts||allowed?.has(key))&&!represented.has(key)&&!present.has(key))
+          present.set(key,info.form?.includes(' ')?info.form:word);
       }
     }
     if(!present.size)continue;

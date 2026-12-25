@@ -470,3 +470,104 @@ window.RIO_COURSES.A2.lessons[3] = {
   ],
   "dictionaryClass": "a203-dictionary"
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A2.lessons[3];
+  const variants={
+  "0": {
+    "add": [
+      "La invitación es para usted."
+    ],
+    "remove": []
+  },
+  "1": {
+    "add": [
+      "El regalo es de ella."
+    ],
+    "remove": []
+  },
+  "2": {
+    "add": [
+      "Te voy a llamar a vos.",
+      "Voy a llamarte a vos.",
+      "A vos te voy a llamar.",
+      "Yo te voy a llamar a vos."
+    ],
+    "remove": []
+  },
+  "3": {
+    "add": [
+      "Yo confío en ellos."
+    ],
+    "remove": []
+  },
+  "5": {
+    "add": [
+      "¿Van ustedes a celebrar el cumpleaños sin nosotros?",
+      "¿Sin nosotros van a celebrar el cumpleaños?",
+      "¿Sin nosotros van ustedes a celebrar el cumpleaños?",
+      "¿Van ustedes a celebrar el cumpleaños sin nosotras?",
+      "¿Sin nosotras van a celebrar el cumpleaños?",
+      "¿Sin nosotras van ustedes a celebrar el cumpleaños?"
+    ],
+    "remove": []
+  },
+  "7": {
+    "add": [
+      "¿Querés vos preparar la torta y decorar el salón conmigo?",
+      "¿Querés vos preparar la torta y decorar el salón junto conmigo?",
+      "¿Conmigo querés preparar la torta y decorar el salón?"
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_COURSES.A2.lessons[3].verbForms = [
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["estar","быть, находиться",["estoy","estás","está","estamos","están"]],
+  ["querer","хотеть",["quiero","querés","quiere","queremos","quieren"]],
+  ["ir","идти, ехать",["voy","vas","va","vamos","van"]],
+  ["buscar","искать",["busco","buscás","busca","buscamos","buscan"]],
+  ["llamar","звонить, звать",["llamo","llamás","llama","llamamos","llaman"]],
+  ["invitar","приглашать",["invito","invitás","invita","invitamos","invitan"]],
+  ["elegir","выбирать",["elijo","elegís","elige","elegimos","eligen"]],
+  ["pensar","думать",["pienso","pensás","piensa","pensamos","piensan"]],
+  ["confiar","доверять",["confío","confiás","confía","confiamos","confían"]],
+  ["creer","верить, считать",["creo","creés","cree","creemos","creen"]],
+  ["venir","приходить, приезжать",["vengo","venís","viene","venimos","vienen"]],
+  ["quedarse","оставаться",["me quedo","te quedás","se queda","nos quedamos","se quedan"]]
+];
+window.RIO_COURSES.A2.lessons[3].verbFormContexts = [
+  ["Сюрприз для сестры","¿para quién es el regalo?",["es"]],
+  ["Сюрприз для сестры","para mi hermana. la torta también es para ella.",["es"]],
+  ["Сюрприз для сестры","¿ya está todo listo para la fiesta?",["está"]],
+  ["Сюрприз для сестры","casi. ¿querés decorar el salón conmigo?",["querés"]],
+  ["Местоимения после предлогов","vamos a hacer una fiesta de cumpleaños para vos.",["vamos"]],
+  ["Местоимения после предлогов","la invitación es para usted.",["es"]],
+  ["Местоимения после предлогов","la sorpresa es para ellos.",["es"]],
+  ["Местоимения после предлогов","el álbum de fotos es de mi papá.",["es"]],
+  ["Местоимения после предлогов","el álbum de fotos es de él.",["es"]],
+  ["Местоимения после предлогов","gracias por la tarjeta de cumpleaños. ¿es de ustedes?",["es"]],
+  ["Местоимения после предлогов","¿a quién buscan para la foto? — a mí.",["buscan"]],
+  ["Местоимения после предлогов","¿a quién llaman? — a mí.",["llaman"]],
+  ["Местоимения после предлогов","¿a quién invitás a tu cumpleaños? — a ella.",["invitás"]],
+  ["Местоимения после предлогов","cuando elijo el regalo, pienso en vos.",["elijo","pienso"]],
+  ["Местоимения после предлогов","confío en ustedes para preparar la torta.",["confío"]],
+  ["Местоимения после предлогов","creo en vos.",["creo"]],
+  ["Местоимения после предлогов","mi papá viene a la fiesta por mí.",["viene"]],
+  ["Местоимения после предлогов","me quedo a limpiar el salón por ustedes.",["quedo"]],
+  ["Местоимения после предлогов","no vamos a abrir los regalos sin él.",["vamos"]],
+  ["Местоимения после предлогов","no quiero celebrar mi cumpleaños sin vos.",["quiero"]],
+  ["Местоимения после предлогов","el video es sobre mis amigas.",["es"]],
+  ["Местоимения после предлогов","el video es sobre ellas.",["es"]],
+  ["Местоимения после предлогов","en tu cumpleaños, todos quieren escuchar historias sobre vos.",["quieren"]],
+  ["Местоимения после предлогов","¿querés ir a la fiesta conmigo?",["querés"]],
+  ["Местоимения после предлогов","voy con vos.",["voy"]],
+  ["Местоимения после предлогов","quiero hablar con usted sobre el regalo.",["quiero"]]
+];

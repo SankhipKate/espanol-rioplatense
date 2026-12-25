@@ -10,6 +10,7 @@ window.RIO_LESSONS[7] = {
   "pcicUrl": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm#p3",
   "pcicLabel": "El artículo — Plan Curricular del Instituto Cervantes, A1",
   "objective": "научиться выбирать между определённым и неопределённым артиклем и понимать, когда артикль не нужен.",
+  "estimatedDuration": "30–40 минут",
   "openingTable": {
     "title": "Формы артиклей",
     "html": "<table class=\"reference-table article-forms\"><thead><tr><th scope=\"col\">Род и число</th><th scope=\"col\">Определённый</th><th scope=\"col\">Неопределённый</th></tr></thead><tbody><tr><th scope=\"row\">Мужской, ед. ч.</th><td><button type=\"button\" class=\"es\" lang=\"es-AR\">el</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">un</button></td></tr><tr><th scope=\"row\">Женский, ед. ч.</th><td><button type=\"button\" class=\"es\" lang=\"es-AR\">la</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">una</button></td></tr><tr><th scope=\"row\">Мужской, мн. ч.</th><td><button type=\"button\" class=\"es\" lang=\"es-AR\">los</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">unos</button></td></tr><tr><th scope=\"row\">Женский, мн. ч.</th><td><button type=\"button\" class=\"es\" lang=\"es-AR\">las</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">unas</button></td></tr></tbody></table>"
@@ -133,7 +134,7 @@ window.RIO_LESSONS[7] = {
     },
     {
       "title": "Без артикля",
-      "html": "<!-- study-points:1-5 --><div class=\"future-notes article-determiners-note\"><p><b>Когда артикль не нужен</b></p><p>Указательное слово перед существительным заменяет артикль: <button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button> — «эта фотография». См. <a href=\"https://github.com/SankhipKate/espanol-rioplatense/blob/main/%D0%9F%D0%BB%D0%B0%D0%BD%20A1.md#L47\" target=\"_blank\" rel=\"noopener\" onclick=\"if(window.RIO_COURSES.A1.lessons[24])openLessonSection(event,24,&quot;&quot;)\">A1‑24 «Указательные слова»</a>.</p><p>Когда просто называешь количество, артикль не нужен: <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги». См. <a href=\"https://github.com/SankhipKate/espanol-rioplatense/blob/main/%D0%9F%D0%BB%D0%B0%D0%BD%20A1.md#L21\" target=\"_blank\" rel=\"noopener\" onclick=\"if(window.RIO_COURSES.A1.lessons[10])openLessonSection(event,10,&quot;&quot;)\">A1‑10 «Глагол tener, числительные»</a>.</p><p><b>Сравни:</b> <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги»; <button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button> — «обе книги», о которых уже известно.</p></div>",
+      "html": "<!-- study-points:1-5 --><div class=\"future-notes article-determiners-note\"><p><b>Когда артикль не нужен</b></p><p>Указательное слово перед существительным заменяет артикль: <button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button> — «эта фотография». См. <a href=\"#a1-24/lesson\">A1‑24 «Указательные слова»</a>.</p><p>Когда просто называешь количество, артикль не нужен: <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги». См. <a href=\"#a1-10/lesson\">A1‑10 «Глагол tener, числительные»</a>.</p><p><b>Сравни:</b></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button><br><span class=\"ru\">«две книги»</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button><br><span class=\"ru\">«обе книги», о которых уже известно.</span></p></div>",
       "studyPoints": [
         {
           "id": "A1-07-10",
@@ -704,3 +705,108 @@ window.RIO_LESSONS[7] = {
     }
   }
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[7];
+  const variants={
+  "1": {
+    "add": [
+      "Yo busco un mapa de Argentina.",
+      "Busco un mapa de la Argentina.",
+      "Yo busco un mapa de la Argentina."
+    ],
+    "remove": []
+  },
+  "2": {
+    "add": [
+      "Yo tengo una bicicleta."
+    ],
+    "remove": []
+  },
+  "3": {
+    "add": [
+      "Yo tengo unos libros para vos.",
+      "Para vos yo tengo unos libros.",
+      "Yo para vos tengo unos libros."
+    ],
+    "remove": []
+  },
+  "5": {
+    "add": [
+      "Los mapas los tengo.",
+      "Los mapas los tengo yo."
+    ],
+    "remove": []
+  },
+  "12": {
+    "add": [
+      "Yo soy de la Argentina."
+    ],
+    "remove": []
+  },
+  "14": {
+    "add": [
+      "Yo quiero un pollo para Marta.",
+      "Yo quiero un pollo entero para Marta.",
+      "Para Marta quiero un pollo.",
+      "Para Marta quiero un pollo entero."
+    ],
+    "remove": []
+  },
+  "16": {
+    "add": [
+      "Yo voy al centro."
+    ],
+    "remove": []
+  },
+  "17": {
+    "add": [
+      "Para Leo es el agua."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[7].verbForms = [
+  ["buscar","искать",["busco","buscás","busca","buscamos","buscan"]],
+  ["tener","иметь",["tengo","tenés","tiene","tenemos","tienen"]],
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["querer","хотеть",["quiero","querés","quiere","queremos","quieren"]],
+  ["vivir","жить",["vivo","vivís","vive","vivimos","viven"]],
+  ["hablar","говорить",["hablo","hablás","habla","hablamos","hablan"]],
+  ["ir","идти, ехать",["voy","vas","va","vamos","van"]]
+];
+window.RIO_LESSONS[7].verbFormContexts = [
+  ["Диалог. Фотография Марты","tengo una foto de marta y su familia.",["tengo"]],
+  ["Диалог. Фотография Марты","¿quién es el hombre de la foto?",["es"]],
+  ["Диалог. Фотография Марты","es el padre de marta. es profesor.",["es"]],
+  ["Неопределённый артикль: un, una, unos, unas","busco una lapicera.",["busco"]],
+  ["Неопределённый артикль: un, una, unos, unas","tengo un mapa de rusia.",["tengo"]],
+  ["Неопределённый артикль: un, una, unos, unas","tengo una casa.",["tengo"]],
+  ["Неопределённый артикль: un, una, unos, unas","tengo unas fotos para vos.",["tengo"]],
+  ["Определённый артикль: el, la, los, las","busco la lapicera.",["busco"]],
+  ["Определённый артикль: el, la, los, las","busco las fotos.",["busco"]],
+  ["Определённый артикль: el, la, los, las","los libros son para marta.",["son"]],
+  ["Определённый артикль: el, la, los, las","moscú es la capital de rusia.",["es"]],
+  ["Определённый артикль: el, la, los, las","las fotos son importantes para marta.",["son"]],
+  ["Без артикля","soy médico.",["soy"]],
+  ["Без артикля","¿querés agua?",["querés"]],
+  ["Без артикля","tengo fotos.",["tengo"]],
+  ["Без артикля","soy de rusia.",["soy"]],
+  ["Без артикля","vivo en rusia.",["vivo"]],
+  ["Без артикля","leo habla español.",["habla"]],
+  ["Без артикля","el español es importante acá.",["es"]],
+  ["Без артикля","habla un español muy claro.",["habla"]],
+  ["Сравни: одна фраза, три варианта","quiero pollo.",["quiero"]],
+  ["Сравни: одна фраза, три варианта","quiero un pollo.",["quiero"]],
+  ["Сравни: одна фраза, три варианта","quiero el pollo.",["quiero"]],
+  ["Слияние предлогов с артиклем","es el hijo del profesor.",["es"]],
+  ["Слияние предлогов с артиклем","vamos al centro.",["vamos"]],
+  ["Особый случай: el agua","el agua es para marta.",["es"]]
+];

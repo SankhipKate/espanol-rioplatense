@@ -7,6 +7,7 @@ window.RIO_LESSONS[1] = {
   pcicLabel: 'Настоящее время глагола ser — Plan Curricular del Instituto Cervantes, A1',
   pcic: true,
   objective: 'Поздороваться, назвать себя и другого человека, спросить имя, попрощаться и выбрать обращение к одному человеку или группе.',
+  estimatedDuration: "20–30 минут",
   dialogueTitle: 'Знакомство',
   dialogue: [
     ['Лусия', 'Buen día. ¿Sos Lola?', 'Доброе утро. Ты Лола?'],
@@ -19,7 +20,7 @@ window.RIO_LESSONS[1] = {
     {title: 'Личные местоимения и формы ser', pronouns: [['yo','я'],['vos','ты'],['él','он'],['ella','она'],['usted','Вы (вежливо, один человек)'],['nosotros','мы (мужчины или смешанная группа)'],['nosotras','мы (только женщины)'],['ellos','они (мужчины или смешанная группа)'],['ellas','они (только женщины)'],['ustedes','вы (несколько человек)']], conjugationTitle: 'Спряжение ser', conjugation: [['yo','soy'],['vos','sos'],['él / ella / usted','es'],['nosotros / nosotras','somos'],['ellos / ellas / ustedes','son']]}
   ],
   examples: [['Yo soy Lola.','Я Лола.'],['Vos sos Leo.','Ты Лео.'],['Ella es Marta.','Она Марта.'],['Nosotros somos Lola y Leo.','Мы Лола и Лео.'],['Ellas son Lola y Marta.','Они — Лола и Марта.']],
-  afterExamples: '<p>В примерах местоимения указаны, чтобы было легче сопоставить их с формами глагола. В разговоре их чаще опускают, если из ситуации понятно, о ком речь: <button class="es" lang="es-AR">Soy Lola</button> — «Я Лола», <button class="es" lang="es-AR">Es Marta</button> — «Она Марта». Когда местоимение необходимо или помогает уточнить смысл, смотри <a href="#lesson-4-pronouns" onclick="openLessonSection(event,4,&#39;lesson-4-pronouns&#39;)">урок 4 «Место жительства»: «Когда нужны местоимения»</a>.</p>',
+  afterExamples: '<p>В примерах местоимения указаны, чтобы было легче сопоставить их с формами глагола. В разговоре их чаще опускают, если из ситуации понятно, о ком речь:</p><p class="study-example"><button class="es" lang="es-AR">Soy Lola</button><br><span class="ru">«Я Лола»</span></p><p class="study-example"><button class="es" lang="es-AR">Es Marta</button><br><span class="ru">«Она Марта»</span></p><p>Когда местоимение необходимо или помогает уточнить смысл, смотри <a href="#a1-04/lesson" onclick="openLessonSection(event,4,&#39;lesson-4-pronouns&#39;)">урок 4 «Место жительства»: «Когда нужны местоимения»</a>.</p>',
   vocabularyOrdered: true,
   vocabulary: [['взаимно','igualmente'],['до завтра','hasta mañana'],['до понедельника','hasta el lunes'],['доброе утро','buen día / buenos días'],['добрый день (после полудня)','buenas tardes'],['добрый вечер / доброй ночи','buenas noches'],['здравствуйте / привет','hola'],['как тебя зовут?','¿Cómo te llamás?'],['меня зовут…','Me llamo…'],['очень приятно / приятно познакомиться','mucho gusto'],['пока','chau','Арг.'],['прощай / до свидания','adiós']],
   tasks: [
@@ -132,3 +133,23 @@ window.RIO_LESSONS[1].tasks[14].accepted = [...(window.RIO_LESSONS[1].tasks[14].
   };
 
 }
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[1].verbForms = [
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["llamarse","зваться",["me llamo","te llamás","se llama","nos llamamos","se llaman"]]
+];
+window.RIO_LESSONS[1].verbFormContexts = [
+  ["Знакомство","buen día. ¿sos lola?",["sos"]],
+  ["Знакомство","sí, soy lola. ¿y vos?",["soy"]],
+  ["Знакомство","soy leo. mucho gusto.",["soy"]],
+  ["Примеры","yo soy lola.",["soy"]],
+  ["Примеры","vos sos leo.",["sos"]],
+  ["Примеры","ella es marta.",["es"]],
+  ["Примеры","nosotros somos lola y leo.",["somos"]],
+  ["Примеры","ellas son lola y marta.",["son"]],
+  ["Примеры","soy lola",["soy"]],
+  ["Примеры","es marta",["es"]],
+  ["Словарь","¿cómo te llamás?",["llamás"]],
+  ["Словарь","me llamo…",["llamo"]]
+];

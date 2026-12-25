@@ -10,6 +10,7 @@ window.RIO_LESSONS[5] = {
   "pcicUrl": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm#1",
   "pcicLabel": "El sustantivo: género y número — Plan Curricular del Instituto Cervantes, A1",
   "objective": "различать мужской и женский род существительных, называть членов семьи и указывать семейное положение.",
+  "estimatedDuration": "20–30 минут",
   "dialogueTitle": "Знакомство с семьёй",
   "dialogue": [
     [
@@ -560,3 +561,39 @@ window.RIO_LESSONS[5] = {
     }
   }
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[5];
+  const variants={
+  "0": {
+    "add": [
+      "¿Quién es ese?",
+      "¿Quién es esa?"
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[5].verbForms = [
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["vivir","жить",["vivo","vivís","vive","vivimos","viven"]]
+];
+window.RIO_LESSONS[5].verbFormContexts = [
+  ["Знакомство с семьёй","¿quién es?",["es"]],
+  ["Знакомство с семьёй","es la hermana de marta.",["es"]],
+  ["Знакомство с семьёй","son los padres de marta.",["son"]],
+  ["Знакомство с семьёй","¿dónde viven?",["viven"]],
+  ["Знакомство с семьёй","viven en córdoba.",["viven"]],
+  ["Родственные связи","es la madre de leo.",["es"]],
+  ["Родственные связи","es el hijo de marta.",["es"]],
+  ["Родственные связи","son los abuelos de lola.",["son"]],
+  ["Родственные связи","son las hijas de pablo.",["son"]],
+  ["Примеры","el hermano de pablo vive en rosario.",["vive"]],
+  ["Примеры","la abuela de leo es italiana.",["es"]]
+];

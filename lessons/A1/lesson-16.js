@@ -846,3 +846,145 @@ window.RIO_LESSONS[16] = {
   ],
   "vocabularyOrdered": true
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[16];
+  const variants={
+  "2": {
+    "add": [
+      "¿La farmacia hoy abre?"
+    ],
+    "remove": []
+  },
+  "8": {
+    "add": [
+      "¿Cuál de los dos preferís?",
+      "¿Cuál de los dos preferís vos?",
+      "¿Vos cuál de los dos preferís?"
+    ],
+    "remove": []
+  },
+  "9": {
+    "add": [
+      "¿Cuáles de ellos conocés?",
+      "¿Cuáles de ellos conocés vos?",
+      "¿Vos cuáles de ellos conocés?"
+    ],
+    "remove": []
+  },
+  "12": {
+    "add": [
+      "¿Nosotras dónde podemos comer en la plaza?",
+      "¿Nosotras dónde en la plaza podemos comer?",
+      "¿En la plaza dónde podemos comer?",
+      "¿En la plaza dónde podemos comer nosotros?",
+      "¿En la plaza dónde podemos comer nosotras?"
+    ],
+    "remove": [
+      "¿Nosotros, Dónde podemos nosotras comer en la plaza?",
+      "¿Nosotros, Dónde podemos comer en la plaza nosotras?"
+    ]
+  },
+  "20": {
+    "add": [
+      "¿Por qué ahora el museo cierra?",
+      "¿Ahora por qué cierra el museo?"
+    ],
+    "remove": []
+  },
+  "21": {
+    "add": [
+      "Porque en casa trabajo.",
+      "Porque yo en casa trabajo.",
+      "Porque en casa yo trabajo."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[16].verbForms = [
+  ["tener","иметь",["tengo","tenés","tiene","tenemos","tienen"]],
+  ["querer","хотеть",["quiero","querés","quiere","queremos","quieren"]],
+  ["poder","мочь",["puedo","podés","puede","podemos","pueden"]],
+  ["trabajar","работать",["trabajo","trabajás","trabaja","trabajamos","trabajan"],"trabajando"],
+  ["hacer","делать",["hago","hacés","hace","hacemos","hacen"],"haciendo"],
+  ["vender","продавать",["vendo","vendés","vende","vendemos","venden"]],
+  ["preferir","предпочитать",["prefiero","preferís","prefiere","preferimos","prefieren"]],
+  ["vivir","жить",["vivo","vivís","vive","vivimos","viven"]],
+  ["hablar","говорить",["hablo","hablás","habla","hablamos","hablan"]],
+  ["leer","читать",["leo","leés","lee","leemos","leen"],"leyendo"],
+  ["conocer","знать, быть знакомым",["conozco","conocés","conoce","conocemos","conocen"]],
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["preparar","готовить",["preparo","preparás","prepara","preparamos","preparan"]],
+  ["escribir","писать",["escribo","escribís","escribe","escribimos","escriben"]],
+  ["abrir","открывать, открываться",["abro","abrís","abre","abrimos","abren"]],
+  ["cerrar","закрывать, закрываться",["cierro","cerrás","cierra","cerramos","cierran"]],
+  ["comer","есть",["como","comés","come","comemos","comen"]]
+];
+window.RIO_LESSONS[16].verbFormContexts = [
+  ["Диалог. В гостинице","buen día. ¿tienen habitaciones?",["tienen"]],
+  ["Диалог. В гостинице","sí. ¿cuántas quiere?",["quiere"]],
+  ["Диалог. В гостинице","una. ¿el hotel tiene restaurante?",["tiene"]],
+  ["Диалог. В гостинице","sí. tenemos empanadas y sopa.",["tenemos"]],
+  ["Диалог. В гостинице","¿puedo comer ahora?",["puedo"]],
+  ["Как построить вопрос","pablo trabaja en el hotel.",["trabaja"]],
+  ["Как построить вопрос","¿pablo trabaja en el hotel?",["trabaja"]],
+  ["Как построить вопрос","¿quién trabaja en el hotel?",["trabaja"]],
+  ["Как построить вопрос","¿qué hace pablo en el hotel?",["hace"]],
+  ["Как построить вопрос","¿dónde trabaja pablo?",["trabaja"]],
+  ["Вопрос без вопросительного слова","vos trabajás en el museo.",["trabajás"]],
+  ["Вопрос без вопросительного слова","¿vos trabajás en el museo?",["trabajás"]],
+  ["Вопрос без вопросительного слова","¿trabajás vos en el museo?",["trabajás"]],
+  ["Вопрос без вопросительного слова","¿trabajás en el museo?",["trabajás"]],
+  ["Вопрос без вопросительного слова","¿usted puede venir al hospital?",["puede"]],
+  ["Вопрос без вопросительного слова","¿puede usted venir al hospital?",["puede"]],
+  ["Вопрос без вопросительного слова","¿puede venir al hospital?",["puede"]],
+  ["Вопрос без вопросительного слова","la farmacia vende agua.",["vende"]],
+  ["Вопрос без вопросительного слова","¿la farmacia vende agua?",["vende"]],
+  ["Вопрос без вопросительного слова","¿vende agua la farmacia?",["vende"]],
+  ["Вопрос без вопросительного слова","¿preferís el teatro o el cine?",["preferís"]],
+  ["Вопрос с вопросительным словом","bruno vive en el centro.",["vive"]],
+  ["Вопрос с вопросительным словом","¿dónde vive bruno?",["vive"]],
+  ["Вопрос с вопросительным словом","¿qué idioma habla pablo?",["habla"]],
+  ["Вопрос с вопросительным словом","¿qué libro leés?",["leés"]],
+  ["Вопрос с вопросительным словом","¿cuántos años tenés?",["tenés"]],
+  ["Вопрос с вопросительным словом","¿dónde vivís?",["vivís"]],
+  ["Вопрос с вопросительным словом","¿dónde vivís vos?",["vivís"]],
+  ["Вопрос с вопросительным словом","¿dónde vive?",["vive"]],
+  ["Вопрос с вопросительным словом","¿dónde vive usted?",["vive"]],
+  ["Вопрос с вопросительным словом","¿qué venden en la tienda?",["venden"]],
+  ["Вопрос с вопросительным словом","¿qué hacés en el centro?",["hacés"]],
+  ["Вопрос с вопросительным словом","¿qué restaurantes conocés en el centro?",["conocés"]],
+  ["Вопрос с вопросительным словом","¿qué películas querés ver?",["querés"]],
+  ["Вопрос с вопросительным словом","¿qué restaurante conocés?",["conocés"]],
+  ["Вопрос с вопросительным словом","¿cuál restaurante conocés?",["conocés"]],
+  ["Вопрос с вопросительным словом","qué es",["es"]],
+  ["Вопрос с вопросительным словом","cuál es",["es"]],
+  ["Вопрос с вопросительным словом","¿qué es un código postal?",["es"]],
+  ["Вопрос с вопросительным словом","¿cuál es tu código postal?",["es"]],
+  ["Вопрос с вопросительным словом","¿cuál es el nombre del hotel?",["es"]],
+  ["Вопрос с вопросительным словом","¿cuál conocés?",["conocés"]],
+  ["Вопрос с вопросительным словом","¿cuáles leés?",["leés"]],
+  ["Вопрос с вопросительным словом","¿quién trabaja en el banco?",["trabaja"]],
+  ["Вопрос с вопросительным словом","¿quiénes trabajan en el hospital?",["trabajan"]],
+  ["Вопрос с вопросительным словом","¿dónde trabaja tu hermana?",["trabaja"]],
+  ["Вопрос с вопросительным словом","¿dónde venden empanadas en la plaza?",["venden"]],
+  ["Вопрос с вопросительным словом","¿de dónde son los médicos del hospital?",["son"]],
+  ["Вопрос с вопросительным словом","¿cómo preparan las empanadas en el restaurante?",["preparan"]],
+  ["Вопрос с вопросительным словом","¿cómo escribís tu apellido?",["escribís"]],
+  ["Вопрос с вопросительным словом","¿cuándo abre el museo?",["abre"]],
+  ["Вопрос с вопросительным словом","¿cuándo cierra la farmacia?",["cierra"]],
+  ["Вопрос с вопросительным словом","¿cuánto dinero tenés?",["tenés"]],
+  ["Вопрос с вопросительным словом","¿cuánta leche tenemos?",["tenemos"]],
+  ["Вопрос с вопросительным словом","¿cuántos restaurantes tiene el hotel?",["tiene"]],
+  ["Вопрос с вопросительным словом","¿cuántas habitaciones tiene el hotel?",["tiene"]],
+  ["Вопрос с вопросительным словом","¿por qué no abre el museo hoy?",["abre"]],
+  ["Вопрос с вопросительным словом","¿por qué comés en el restaurante?",["comés"]],
+  ["Вопрос с вопросительным словом","porque trabajo en el hotel.",["trabajo"]]
+];
