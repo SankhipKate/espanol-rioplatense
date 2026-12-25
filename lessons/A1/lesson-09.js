@@ -41,7 +41,7 @@ window.RIO_LESSONS[9] = {
       '<tr><td>2</td><td>'+es07('dos')+'</td><td>7</td><td>'+es07('siete')+'</td></tr>'+
       '<tr><td>3</td><td>'+es07('tres')+'</td><td>8</td><td>'+es07('ocho')+'</td></tr>'+
       '<tr><td>4</td><td>'+es07('cuatro')+'</td><td>9</td><td>'+es07('nueve')+'</td></tr></tbody></table>'+
-      '<p>В этом уроке называем цифры телефона по одной. В испанской речи их также часто называют парами; чтение таких числительных изучается в <a href="#lesson-8" onclick="openLessonSection(event,8,&#39;&#39;)">уроке 8</a>.</p>'+
+      '<p>В этом уроке называем цифры телефона по одной. В испанской речи их также часто называют парами; чтение таких числительных изучается в <a href="#a1-10/lesson">уроке 10</a>.</p>'+
       '<p><small><a href="https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/08_nociones_generales_inventario_a1-a2.htm#21" target="_blank" rel="noopener">Números cardinales — Plan Curricular del Instituto Cervantes, A1</a></small></p>'},
     {title:'Электронная почта и документы',html:'<p>Знак '+es07('@')+' в адресе электронной почты называется '+es07('arroba')+'; точка — '+es07('punto')+'. Например:</p><p>'+es07('lola.rios@gmail.com')+'<br>'+es07('lola, punto, rios, arroba, gmail, punto, com')+'</p>'+
       '<p>'+es07('DNI')+' — сокращение от '+es07('Documento Nacional de Identidad')+' — аргентинское удостоверение личности. DNI оформляют гражданам Аргентины и иностранцам с действующей временной или постоянной резиденцией в стране. Это не то же самое, что паспорт.</p>'}

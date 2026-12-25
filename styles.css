@@ -446,3 +446,24 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 .review-meta strong{color:#222}
 .review-meta time{font-size:.82rem}
 .review-text{white-space:pre-wrap;overflow-wrap:anywhere;color:#333;margin:.4rem 0 0}
+
+/* v133: reference-only material, example groups, keyboard reference, analytics opt-out. */
+#a114-reference{background:#f0f6f2;border:1px solid #d9e7dd}
+#a114-reference .reference-label{font-size:.85rem;color:#62796a;font-weight:600;margin:0 0 .65rem}
+#a114-examples .stem-verb{margin-block:1.5rem .35rem}
+#a114-examples .stem-verb:first-of-type{margin-block-start:.45rem}
+#a114-examples .study-point{margin-block:.35rem}
+#a114-examples .study-point .study-example{margin-block:.3rem}
+@media(min-width:901px){#content article:has([id^="rule-A1-14-0"]) .stem-table :is(td,th){padding-inline:22px} }
+.a1-02-keyboard{table-layout:auto}
+.a1-02-keyboard :is(th,td){text-align:left;overflow-wrap:normal}
+.a1-02-keyboard kbd{font:inherit;font-weight:600}
+@media(max-width:560px){.a1-02-keyboard :is(th,td){padding-inline:6px;white-space:normal;overflow-wrap:anywhere}}
+.analytics-status{font-size:.75rem;color:#656b67;margin-inline-start:auto;white-space:nowrap}
+.analytics-status[hidden]{display:none}
+#analytics-browser-state{color:#196b41;font-weight:600}
+
+.dictionary-term-with-book{display:inline-flex;align-items:center;max-width:100%;vertical-align:middle}
+.dictionary-term-with-book .es{min-width:0;white-space:normal;overflow-wrap:normal}
+.dictionary-term-with-book .history-book{flex:none;margin-left:2px}
+@media(max-width:560px){.dictionary-term-with-book .history-book{padding:1px}}

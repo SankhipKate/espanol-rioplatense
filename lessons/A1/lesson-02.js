@@ -16,7 +16,7 @@ const reading02 = rows02(['Буква или сочетание','Как зву�
   ['b · v','Произносятся одинаково: один звук между <span class="ru-sound">б</span> и <span class="ru-sound">в</span>',say02('buen')+' · '+say02('Vega')],
   ['c + a/o/u','<span class="ru-sound">к</span>',say02('casa')],
   ['c + e/i','<span class="ru-sound">с</span>',say02('Cecilia')],
-  ['qu + e/i','<span class="ru-sound">к</span>; <span class="latin-letter">u</span> не читается',say02('Quique')],
+  ['ch','<span class="ru-sound">ч</span>',say02('escuchar')],
   ['g + a/o/u','<span class="ru-sound">г</span>',say02('gato')],
   ['g + e/i','<span class="ru-sound">х</span>',say02('gente')],
   ['gu + a/o/u','<span class="ru-sound">гу</span>; <span class="latin-letter">u</span> читается',say02('guapo')],
@@ -25,13 +25,14 @@ const reading02 = rows02(['Буква или сочетание','Как зву�
   ['h','Не читается',say02('hola')],
   ['j','<span class="ru-sound">х</span>',say02('José')],
   ['ll','<span class="ru-sound">ш</span> или <span class="ru-sound">ж</span>',say02('calle')],
+  ['ñ','<span class="ru-sound">нь</span>',say02('Peña')],
+  ['qu + e/i','<span class="ru-sound">к</span>; <span class="latin-letter">u</span> не читается',say02('Quique')],
+  ['r · rr','Между гласными <span class="latin-letter">r</span> короткая; в начале слова <span class="latin-letter">r</span> и сочетание <span class="latin-letter">rr</span> — раскатистые',say02('pero')+' · '+say02('Rosario')+' · '+say02('perro')],
   ['x между гласными, перед согласной или в конце слова','Обычно <span class="ru-sound">кс</span>',say02('examen')+' · '+say02('excusa')+' · '+say02('relax')],
   ['x в начале слова','Обычно <span class="ru-sound">с</span>',say02('xilófono')],
   ['x в некоторых именах и названиях','<span class="ru-sound">х</span>',say02('Ximena')+' · '+say02('México')],
   ['y + гласная','<span class="ru-sound">ш</span> или <span class="ru-sound">ж</span>',say02('yo')],
   ['y отдельно / в конце','<span class="ru-sound">и</span> / <span class="ru-sound">й</span>',say02('Lola y Leo')+' · '+say02('hoy')],
-  ['ñ','<span class="ru-sound">нь</span>',say02('Peña')],
-  ['r · rr','Между гласными <span class="latin-letter">r</span> короткая; в начале слова <span class="latin-letter">r</span> и сочетание <span class="latin-letter">rr</span> — раскатистые',say02('pero')+' · '+say02('Rosario')+' · '+say02('perro')],
   ['z','<span class="ru-sound">с</span>',say02('zapato')]
 ].map(([letters,sound,example])=>[letters.replace(/[a-züñ]+/gi,letter=>'<span class="latin-letter">'+letter+'</span>'),sound,example]),'a1-02-reading');
 const stress02 = rows02(['Окончание или знак','Куда падает ударение','Примеры'], [
@@ -39,6 +40,13 @@ const stress02 = rows02(['Окончание или знак','Куда пада
   ['Другая согласная','На последний слог',say02('papel')],
   ['Знак ударения á, é, í, ó, ú — tilde','На гласную со знаком',say02('José')+' · '+say02('María')]
 ],'a1-02-stress');
+const keyboard02 = `<table class="reference-table a1-02-keyboard"><thead><tr><th>Символы</th><th>Mac (ABC)</th><th>Windows (US International)</th></tr></thead><tbody>
+<tr><td>á, é, í, ó, ú</td><td>Option + E, затем гласная</td><td><kbd>'</kbd>, затем гласная</td></tr>
+<tr><td>ñ</td><td>Option + N, затем N</td><td><kbd>~</kbd>, затем N</td></tr>
+<tr><td>ü</td><td>Option + U, затем U</td><td><kbd>"</kbd>, затем U</td></tr>
+<tr><td>¿</td><td>Option + Shift + /</td><td>Правый Alt + /</td></tr>
+<tr><td>¡</td><td>Option + 1</td><td>Правый Alt + 1</td></tr>
+</tbody></table><p><strong>Windows:</strong> раскладку US International можно добавить в настройках языка и клавиатуры.</p><p><strong>Телефон и планшет:</strong> нажми и удерживай нужную букву, затем выбери символ с ударением. Для ¿ и ¡ удерживай ? и ! на клавиатуре знаков препинания.</p><p class="usage-note"><a href="https://support.apple.com/en-is/guide/mac-help/mh27474/mac" target="_blank" rel="noopener">Apple</a> · <a href="https://learn.microsoft.com/en-us/globalization/keyboards/kbdusx" target="_blank" rel="noopener">Microsoft</a> · <a href="https://support.google.com/gboard/answer/2842292" target="_blank" rel="noopener">Android</a></p>`;
 const vocab02 = [
   ['буква','letra'],['имя','nombre'],['как пишется?','¿Cómo se escribe?'],
   ['писать','escribir'],['пишется…','Se escribe…'],['слово','palabra'],['слушать','escuchar'],
@@ -61,7 +69,8 @@ window.RIO_LESSONS[2] = {
   sections:[
     {title:'Буквы и названия',html:'<p>В испанском алфавите 27 букв. Нажми на букву или её название, чтобы услышать название.</p><table class="reference-table alphabet-table"><tr><th>Буква</th><th>Название</th></tr>'+alphabet02.map(([letter,name,variants])=>'<tr><td>'+letter02(letter,name)+'</td><td>'+names02(name,variants)+'</td></tr>').join('')+'</table>'},
     {title:'Правила чтения',html:reading02},
-    {title:'Ударение',html:stress02}
+    {title:'Ударение',html:stress02},
+    {title:'Как вводить испанские символы',html:keyboard02}
   ],
   history:{sections:{
     0:{'ñ':'<p>Волнистая черта над буквой <b lang="es-AR">ñ</b> называется '+say02('tilde')+' или '+say02('virgulilla')+'. Можно уточнить: <i lang="es-AR">tilde de la ñ</i>.</p><p><a href="https://www.fundeu.es/consulta/ene-1245/" target="_blank" rel="noopener">FundéuRAE</a></p>'}
