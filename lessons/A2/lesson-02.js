@@ -661,6 +661,7 @@ window.RIO_COURSES.A2.lessons[2] = {
     }
   ],
   "joke": {
+    "image": "assets/jokes/a2-02.svg",
     "lines": [
       [
         "Зачем учителю музыки лестница?",

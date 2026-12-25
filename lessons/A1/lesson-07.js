@@ -486,6 +486,7 @@ window.RIO_LESSONS[7] = {
     ]
   ],
   "joke": {
+    "image": "assets/jokes/a1-07.svg",
     "lines": [
       [
         "Что одна стена говорит другой?",

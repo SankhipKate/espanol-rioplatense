@@ -491,6 +491,7 @@ window.RIO_LESSONS[13] = {
     }
   ],
   "joke": {
+    "image": "assets/jokes/a1-13.svg",
     "lines": [
       [
         "Хочешь организовать турнир по игре в прятки?",

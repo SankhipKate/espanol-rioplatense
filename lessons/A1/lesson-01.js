@@ -49,6 +49,7 @@ window.RIO_LESSONS[1] = {
   practiceVocabulary: [['взаимно','igualmente'],['до завтра','hasta mañana'],['до понедельника','hasta el lunes'],['доброе утро','buen día / buenos días'],['добрый день (после полудня)','buenas tardes'],['добрый вечер / доброй ночи','buenas noches'],['здравствуйте / привет','hola'],['как тебя зовут?','¿Cómo te llamás?'],['меня зовут…','Me llamo…'],['очень приятно / приятно познакомиться','mucho gusto'],['пока','chau'],['прощай / до свидания','adiós']],
   conjugationTitle: 'Формы ser',
   joke: {
+    "image": "assets/jokes/a1-01.svg",
     lines: [
       ['Как тебя зовут?', '¿Cómo te llamás?'],
       ['Лусиана, но говори «Луси». А тебя?', 'Luciana, pero decí Luci. ¿Y vos?'],

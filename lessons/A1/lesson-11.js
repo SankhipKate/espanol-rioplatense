@@ -382,6 +382,7 @@ window.RIO_LESSONS[11] = {
     }
   ],
   "joke": {
+    "image": "assets/jokes/a1-11.svg",
     "lines": [
       [
         "Проспрягай глагол «ходить».",

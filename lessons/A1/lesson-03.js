@@ -67,7 +67,8 @@ window.RIO_LESSONS[3] = {
   practiceVocabulary:vocabulary03,
   practiceHints:[['говоришь','hablás']],
   reference:{title:'Страна, национальность и язык',html:distinction03},
-  joke:{lines:[
+  joke:{
+    "image": "assets/jokes/a1-03.svg",lines:[
     ['Привет, как тебя зовут?','Hola, ¿cómo te llamás?'],
     ['Мария де Лос-Анхелес. А тебя?','María de Los Ángeles. ¿Y vos?'],
     ['Педро. Из Нью-Йорка.','Pedro, de Nueva York.']

@@ -6,7 +6,7 @@ function attachReports(){
  const about=isAbout();
  const prefix=about?'ABOUT':$('level').value+'-L'+String(unit).padStart(2,'0');
  const label=about?lesson.title:unit+'. '+(currentCourse().titles[unit]||[lesson.title,lesson.subtitle].filter(Boolean).join('; '));
- const blocks=[...root.querySelectorAll('article,.drill,#help')];
+ const blocks=[...root.querySelectorAll('article,.drill,#help,.joke-dictionary')];
  let blockIndex=0;
  for(const el of blocks){
   const task=el.classList.contains('drill');

@@ -143,6 +143,7 @@ window.RIO_COURSES.A2.lessons[1] = {
     ]
   ],
   "joke": {
+    "image": "assets/jokes/a2-01.svg",
     "lines": [
       [
         "Что ты сейчас делаешь?",

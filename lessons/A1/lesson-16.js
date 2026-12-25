@@ -46,15 +46,15 @@ window.RIO_LESSONS[16] = {
   "sections": [
     {
       "title": "Как построить вопрос",
-      "html": "<p>Посмотри на утвердительное предложение и сравни его с вопросами.</p><p><strong>Утверждение</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\"><strong>Pablo</strong> trabaja <strong>en el hotel</strong>.</button></p><p class=\"ru\">Пабло работает в отеле.</p><p><strong>Вопрос обо всём предложении</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Pablo trabaja en el hotel?</button></p><p class=\"ru\">Пабло работает в отеле?</p><p><strong>Вопрос к части предложения</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿<strong>Quién</strong> trabaja en el hotel?</button></p><p class=\"ru\">Кто работает в отеле?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿<strong>Qué</strong> hace Pablo en el hotel?</button></p><p class=\"ru\">Что делает Пабло в отеле?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿<strong>Dónde</strong> trabaja Pablo?</button></p><p class=\"ru\">Где работает Пабло?</p><p>В испанском вопрос начинается со знака <strong>¿</strong> и заканчивается знаком <strong>?</strong>.</p>"
+      "html": "<p>Посмотри на утвердительное предложение и сравни его с вопросами.</p><p><strong>Утверждение</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Pablo trabaja en el hotel.</button></p><p class=\"ru\">Пабло работает в отеле.</p><p><strong>Вопрос обо всём предложении</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Pablo trabaja en el hotel?</button></p><p class=\"ru\">Пабло работает в отеле?</p><p><strong>Вопрос к части предложения</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿<strong>Quién</strong> trabaja en el hotel?</button></p><p class=\"ru\">Кто работает в отеле?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿<strong>Qué</strong> hace Pablo en el hotel?</button></p><p class=\"ru\">Что делает Пабло в отеле?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿<strong>Dónde</strong> trabaja Pablo?</button></p><p class=\"ru\">Где работает Пабло?</p><p>В испанском вопрос начинается со знака <strong>¿</strong> и заканчивается знаком <strong>?</strong>.</p>"
     },
     {
       "title": "Вопрос без вопросительного слова",
-      "html": "<h3>Вопрос с ответом «да» или «нет»</h3><p>Чтобы спросить, так ли это, достаточно превратить утверждение в вопрос. Порядок слов можно сохранить или поставить подлежащее после глагола. Если понятно, о ком речь, местоимение можно опустить. Если нужно выделить человека или избежать двусмысленности, местоимение называют.</p><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-01\"><div class=\"study-mark\"><span>A1-16-01</span></div><div data-task-example class=\"study-lead\"><p>Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vos trabajás en el museo.</button></p><p class=\"ru\">Ты работаешь в музее.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Vos trabajás en el museo?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Trabajás vos en el museo?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Trabajás en el museo?</button></p><p class=\"ru\">Ты работаешь в музее?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-02\"><div class=\"study-mark\"><span>A1-16-02</span></div><div data-task-example class=\"study-lead\"><p>С вежливым обращением на Вы:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Usted puede venir al hospital?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Puede usted venir al hospital?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Puede venir al hospital?</button></p><p class=\"ru\">Вы можете прийти в больницу?</p><p>Местоимение <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button> помогает уточнить, что вопрос обращён к собеседнику, если без него это неясно.</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-03\"><div class=\"study-mark\"><span>A1-16-03</span></div><div data-task-example class=\"study-lead\"><p>Если спрашиваем о другом человеке или о предмете, порядок слов тоже может меняться:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">La farmacia vende agua.</button></p><p class=\"ru\">В аптеке продают воду.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿La farmacia vende agua?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Vende agua la farmacia?</button></p><p class=\"ru\">В аптеке продают воду?</p></div></div><h3>Вопрос с выбором</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-04\"><div class=\"study-mark\"><span>A1-16-04</span></div><div data-task-example class=\"study-lead\"><p>Чтобы предложить собеседнику несколько вариантов, соедини их союзом <button type=\"button\" class=\"es\" lang=\"es-AR\">o</button> («или»).</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Preferís el teatro o el cine?</button></p><p class=\"ru\">Ты предпочитаешь театр или кино?</p></div></div>"
+      "html": "<h3>Вопрос с ответом «да» или «нет»</h3><p>Чтобы спросить, так ли это, достаточно превратить утверждение в вопрос. Порядок слов можно сохранить или поставить подлежащее после глагола. Если понятно, о ком речь, местоимение можно опустить. Если нужно выделить человека или избежать двусмысленности, местоимение называют.</p><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-01\"><div class=\"study-mark\"><span>A1-16-01</span></div><div data-task-example class=\"study-lead\"><p>Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vos trabajás en el museo.</button></p><p class=\"ru\">Ты работаешь в музее.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Vos trabajás en el museo?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Trabajás vos en el museo?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Trabajás en el museo?</button></p><p class=\"ru\">Ты работаешь в музее?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-02\"><div class=\"study-mark\"><span>A1-16-02</span></div><div data-task-example class=\"study-lead\"><p>С вежливым обращением на Вы:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Usted quiere un café?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Quiere usted un café?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Quiere un café?</button></p><p class=\"ru\">Вы хотите кофе?</p><p>Местоимение <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button> помогает уточнить, что вопрос обращён к собеседнику, если без него это неясно.</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-03\"><div class=\"study-mark\"><span>A1-16-03</span></div><div data-task-example class=\"study-lead\"><p>Если спрашиваем о другом человеке или о предмете, порядок слов тоже может меняться:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">La farmacia vende agua.</button></p><p class=\"ru\">В аптеке продают воду.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿La farmacia vende agua?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Vende agua la farmacia?</button></p><p class=\"ru\">В аптеке продают воду?</p><p>Оба вопроса означают одно и то же. Если речь уже идёт об аптеке, естественно начать вопрос с неё. Второй порядок слов тоже возможен. Что именно выделяется в вопросе, зависит не только от порядка слов, но и от интонации и ситуации.</p></div></div><h3>Вопрос с выбором</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-04\"><div class=\"study-mark\"><span>A1-16-04</span></div><div data-task-example class=\"study-lead\"><p>Чтобы предложить собеседнику несколько вариантов, соедини их союзом <button type=\"button\" class=\"es\" lang=\"es-AR\">o</button> («или»).</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Preferís el teatro o el cine?</button></p><p class=\"ru\">Ты предпочитаешь театр или кино?</p></div></div>"
     },
     {
       "title": "Вопрос с вопросительным словом",
-      "html": "<p>Чтобы узнать конкретную информацию, поставь соответствующее вопросительное слово в начало предложения.</p><p>Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Bruno vive en el centro.</button></p><p class=\"ru\">Бруно живёт в центре.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vive Bruno?</button></p><p class=\"ru\">Где живёт Бруно?</p><p>После вопросительного слова (самого по себе или вместе с существительным) обычно ставим глагол, а затем подлежащее, если оно названо.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué idioma habla Pablo?</button></p><p class=\"ru\">На каком языке говорит Пабло?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué libro leés?</button></p><p class=\"ru\">Какую книгу ты читаешь?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tenés?</button></p><p class=\"ru\">Сколько тебе лет?</p><p>Если понятно, о ком речь, личное местоимение можно опустить и в вопросе с вопросительным словом. Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vivís vos?</button></p><p class=\"ru\">Где ты живёшь?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vive?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vive usted?</button></p><p class=\"ru\">Где Вы живёте?</p><h3>Вопросительные слова</h3><table class=\"reference-table\"><thead><tr><th>Español</th><th>Русский</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button></td><td>что? какой?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuál / cuáles</button></td><td>какой? который? / какие? которые?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">quién / quiénes</button></td><td>кто?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dónde</button></td><td>где?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">de dónde</button></td><td>откуда?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cómo</button></td><td>как?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuándo</button></td><td>когда?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto / cuánta / cuántos / cuántas</button></td><td>сколько?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">por qué</button></td><td>почему?</td></tr></tbody></table><p>В вопросительных словах всегда ставится знак ударения.</p><h3>Что? Какой? Который?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-05\"><div class=\"study-mark\"><span>A1-16-05</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué</button> — что?</h4><p>Если хочешь узнать, о каком предмете или действии идёт речь.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué venden en la tienda?</button></p><p class=\"ru\">Что продают в магазине?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué hacés en el centro?</button></p><p class=\"ru\">Что ты делаешь в центре?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-06\"><div class=\"study-mark\"><span>A1-16-06</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué</button> + существительное — какой? какая? какие?</h4><p>Если называешь предмет, о котором спрашиваешь, поставь существительное сразу после <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button>. Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button> не меняется в зависимости от рода и числа существительного.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué restaurantes conocés en el centro?</button></p><p class=\"ru\">Какие рестораны ты знаешь в центре?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué películas querés ver?</button></p><p class=\"ru\">Какие фильмы ты хочешь посмотреть?</p><p>В Латинской Америке, в том числе в Аргентине, в таких вопросах употребляется и <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> перед существительным.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué restaurante conocés?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál restaurante conocés?</button></p><p class=\"ru\">Какой ресторан ты знаешь?</p><p class=\"usage-note\"><a href=\"https://www.rae.es/dpd/cu%C3%A1l\" target=\"_blank\" rel=\"noopener\">RAE: cuál</a>.</p></div></div><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué es</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál es</button></h4><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-07\"><div class=\"study-mark\"><span>A1-16-07</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué</button> с глаголом <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button> позволяет узнать, что представляет собой предмет или понятие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué es un código postal?</button></p><p class=\"ru\">Что такое почтовый индекс?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-08\"><div class=\"study-mark\"><span>A1-16-08</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuál</button> с глаголом <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button> позволяет узнать конкретное значение: адрес, номер, имя и т. п.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál es tu código postal?</button></p><p class=\"ru\">Какой у тебя почтовый индекс?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál es el nombre del hotel?</button></p><p class=\"ru\">Как называется отель?</p></div></div><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuál / cuáles</button> — какой из них? какие из них?</h4><p>Если из разговора уже ясно, из каких предметов выбирают, повторять существительное не нужно. Используй <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> для одного предмета, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> — для нескольких.</p><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-09\"><div class=\"study-mark\"><span>A1-16-09</span></div><div data-task-example class=\"study-lead\"><p>Два ресторана:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál conocés?</button></p><p class=\"ru\">Какой из них ты знаешь?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-10\"><div class=\"study-mark\"><span>A1-16-10</span></div><div data-task-example class=\"study-lead\"><p>Несколько журналов:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuáles leés?</button></p><p class=\"ru\">Какие из них ты читаешь?</p></div></div><h3>Кто?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-11\"><div class=\"study-mark\"><span>A1-16-11</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Quién</button></h4><p>Если спрашиваешь об одном человеке или пока не знаешь, сколько их.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Quién trabaja en el banco?</button></p><p class=\"ru\">Кто работает в банке?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-12\"><div class=\"study-mark\"><span>A1-16-12</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiénes</button></h4><p>Если спрашиваешь о нескольких людях.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Quiénes trabajan en el hospital?</button></p><p class=\"ru\">Кто работает в больнице?</p></div></div><h3>Где? Откуда?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-13\"><div class=\"study-mark\"><span>A1-16-13</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Dónde</button></h4><p>Спрашиваем о месте.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde trabaja tu hermana?</button></p><p class=\"ru\">Где работает твоя сестра?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde venden empanadas en la plaza?</button></p><p class=\"ru\">Где на площади продают эмпанады?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-14\"><div class=\"study-mark\"><span>A1-16-14</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">De dónde</button></h4><p>Спрашиваем о происхождении.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿De dónde son los médicos del hospital?</button></p><p class=\"ru\">Откуда родом врачи больницы?</p></div></div><p class=\"usage-note\">Другие вопросы о направлении и вопросительные слова с предлогами подробнее рассмотрим в <a href=\"#a2-02/lesson\">A2-02. Вопросительные слова с предлогами</a>.</p><h3>Как?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-15\"><div class=\"study-mark\"><span>A1-16-15</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cómo</button></h4><p>Спрашиваем, каким образом выполняется действие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cómo preparan las empanadas en el restaurante?</button></p><p class=\"ru\">Как в ресторане готовят эмпанады?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cómo escribís tu apellido?</button></p><p class=\"ru\">Как ты пишешь свою фамилию?</p></div></div><h3>Когда?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-16\"><div class=\"study-mark\"><span>A1-16-16</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuándo</button></h4><p>Спрашиваем, когда происходит действие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuándo abre el museo?</button></p><p class=\"ru\">Когда открывается музей?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuándo cierra la farmacia?</button></p><p class=\"ru\">Когда закрывается аптека?</p></div></div><h3>Сколько?</h3><p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table\"><thead><tr><th></th><th>Единственное число</th><th>Множественное число</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-17\"><div class=\"study-mark\"><span>A1-16-17</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuánto dinero tenés?</button></p><p class=\"ru\">Сколько у тебя денег?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-18\"><div class=\"study-mark\"><span>A1-16-18</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuánta leche tenemos?</button></p><p class=\"ru\">Сколько у нас молока?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-19\"><div class=\"study-mark\"><span>A1-16-19</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos restaurantes tiene el hotel?</button></p><p class=\"ru\">Сколько ресторанов в отеле?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-20\"><div class=\"study-mark\"><span>A1-16-20</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántas habitaciones tiene el hotel?</button></p><p class=\"ru\">Сколько номеров в отеле?</p></div></div><p class=\"usage-note\">Вопросы о цене с <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> без существительного рассмотрим в <a href=\"#a1-26/lesson\">A1-26. Глагол costar</a>, а количественные слова — в <a href=\"#a1-27/lesson\">A1-27</a>.</p><h3>Почему? Потому что</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-21\"><div class=\"study-mark\"><span>A1-16-21</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Por qué</button> — спрашиваем о причине.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Por qué no abre el museo hoy?</button></p><p class=\"ru\">Почему музей сегодня не открывается?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-22\"><div class=\"study-mark\"><span>A1-16-22</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Porque</button> — объясняем причину.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Por qué comés en el restaurante?</button></p><p class=\"ru\">Почему ты ешь в ресторане?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Porque trabajo en el hotel.</button></p><p class=\"ru\">Потому что я работаю в отеле.</p></div></div><p>В вопросе <button type=\"button\" class=\"es\" lang=\"es-AR\">por qué</button> пишется раздельно и со знаком ударения, в ответе <button type=\"button\" class=\"es\" lang=\"es-AR\">porque</button> — слитно и без знака ударения.</p>"
+      "html": "<p>Чтобы узнать конкретную информацию, поставь соответствующее вопросительное слово в начало предложения.</p><p>Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Bruno vive en el centro.</button></p><p class=\"ru\">Бруно живёт в центре.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vive Bruno?</button></p><p class=\"ru\">Где живёт Бруно?</p><p>После вопросительного слова (самого по себе или вместе с существительным) обычно ставим глагол, а затем подлежащее, если оно названо.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué idioma habla Pablo?</button></p><p class=\"ru\">На каком языке говорит Пабло?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué libro leés?</button></p><p class=\"ru\">Какую книгу ты читаешь?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos años tenés?</button></p><p class=\"ru\">Сколько тебе лет?</p><p>Если понятно, о ком речь, личное местоимение можно опустить и в вопросе с вопросительным словом. Сравни:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vivís vos?</button></p><p class=\"ru\">Где ты живёшь?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vive?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vive usted?</button></p><p class=\"ru\">Где Вы живёте?</p><h3>Вопросительные слова</h3><table class=\"reference-table\"><thead><tr><th>Español</th><th>Русский</th></tr></thead><tbody><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button></td><td>что? какой?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuál / cuáles</button></td><td>какой? который? / какие? которые?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">quién / quiénes</button></td><td>кто?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">dónde</button></td><td>где?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">de dónde</button></td><td>откуда?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cómo</button></td><td>как?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuándo</button></td><td>когда?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto / cuánta / cuántos / cuántas</button></td><td>сколько?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">por qué</button></td><td>почему?</td></tr><tr><td><button type=\"button\" class=\"es\" lang=\"es-AR\">para qué</button></td><td>для чего?</td></tr></tbody></table><p>В вопросительных словах всегда ставится знак ударения.</p><h3>Что? Какой? Который?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-05\"><div class=\"study-mark\"><span>A1-16-05</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué</button> — что?</h4><p>Если хочешь узнать, о каком предмете или действии идёт речь.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué venden en la tienda?</button></p><p class=\"ru\">Что продают в магазине?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué hacés en el centro?</button></p><p class=\"ru\">Что ты делаешь в центре?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-06\"><div class=\"study-mark\"><span>A1-16-06</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué</button> + существительное — какой? какая? какие?</h4><p>Если называешь предмет, о котором спрашиваешь, поставь существительное сразу после <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button>. Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button> не меняется в зависимости от рода и числа существительного.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué restaurantes conocés en el centro?</button></p><p class=\"ru\">Какие рестораны ты знаешь в центре?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué película querés ver?</button></p><p class=\"ru\">Какой фильм ты хочешь посмотреть?</p><p>В Латинской Америке, в том числе в Аргентине, в таких вопросах употребляется и <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> перед существительным.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué restaurante conocés?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál restaurante conocés?</button></p><p class=\"ru\">Какой ресторан ты знаешь?</p><p class=\"usage-note\"><a href=\"https://www.rae.es/dpd/cu%C3%A1l\" target=\"_blank\" rel=\"noopener\">RAE: cuál</a>.</p></div></div><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué es</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál es</button></h4><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-07\"><div class=\"study-mark\"><span>A1-16-07</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué</button> с глаголом <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button> позволяет узнать, что представляет собой предмет или понятие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué es un código postal?</button></p><p class=\"ru\">Что такое почтовый индекс?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-08\"><div class=\"study-mark\"><span>A1-16-08</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuál</button> с глаголом <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button> позволяет узнать конкретное значение: адрес, номер, имя и т. п.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál es tu código postal?</button></p><p class=\"ru\">Какой у тебя почтовый индекс?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál es el nombre del hotel?</button></p><p class=\"ru\">Как называется отель?</p></div></div><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuál / cuáles</button> — какой из них? какие из них?</h4><p>Если из разговора уже ясно, из каких предметов выбирают, повторять существительное не нужно. Используй <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> для одного предмета, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> — для нескольких.</p><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-09\"><div class=\"study-mark\"><span>A1-16-09</span></div><div data-task-example class=\"study-lead\"><p>Вот несколько ресторанов поблизости.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál conocés?</button></p><p class=\"ru\">Какой из них ты знаешь?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-10\"><div class=\"study-mark\"><span>A1-16-10</span></div><div data-task-example class=\"study-lead\"><p>Я вижу у тебя в библиотеке интересные книги.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuáles leés?</button></p><p class=\"ru\">Какие из них ты читаешь?</p></div></div><h3>Кто?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-11\"><div class=\"study-mark\"><span>A1-16-11</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Quién</button></h4><p>Если спрашиваешь об одном человеке или пока не знаешь, сколько их.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Quién trabaja en el banco?</button></p><p class=\"ru\">Кто работает в банке?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-12\"><div class=\"study-mark\"><span>A1-16-12</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiénes</button></h4><p>Если спрашиваешь о нескольких людях.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Quiénes trabajan en el hospital?</button></p><p class=\"ru\">Кто работает в больнице?</p></div></div><h3>Где? Откуда?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-13\"><div class=\"study-mark\"><span>A1-16-13</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Dónde</button></h4><p>Спрашиваем о месте.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde trabaja tu hermana?</button></p><p class=\"ru\">Где работает твоя сестра?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde venden las mejores empanadas en Buenos Aires?</button></p><p class=\"ru\">Где в Буэнос-Айресе продают лучшие эмпанады?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-14\"><div class=\"study-mark\"><span>A1-16-14</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">De dónde</button></h4><p>Спрашиваем о происхождении.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿De dónde son los médicos del hospital?</button></p><p class=\"ru\">Откуда родом врачи больницы?</p></div></div><p class=\"usage-note\">Другие вопросы о направлении и вопросительные слова с предлогами подробнее рассмотрим в <a href=\"#a2-02/lesson\">A2-02. Вопросительные слова с предлогами</a>.</p><h3>Как?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-15\"><div class=\"study-mark\"><span>A1-16-15</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cómo</button></h4><p>Спрашиваем, каким образом выполняется действие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cómo preparan las empanadas en el restaurante?</button></p><p class=\"ru\">Как в ресторане готовят эмпанады?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cómo escribís tu apellido?</button></p><p class=\"ru\">Как пишется твоя фамилия?</p></div></div><h3>Когда?</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-16\"><div class=\"study-mark\"><span>A1-16-16</span></div><div data-task-example class=\"study-lead\"><h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuándo</button></h4><p>Спрашиваем, когда происходит действие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuándo abre el museo?</button></p><p class=\"ru\">Когда открывается музей?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuándo cierra la farmacia?</button></p><p class=\"ru\">Когда закрывается аптека?</p></div></div><h3>Сколько?</h3><p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table a116-number-agreement\"><thead><tr><th></th><th>Ед. чис.</th><th>Мн. чис.</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-17\"><div class=\"study-mark\"><span>A1-16-17</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuánto dinero tenés?</button></p><p class=\"ru\">Сколько у тебя денег?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-18\"><div class=\"study-mark\"><span>A1-16-18</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuánta leche tenemos?</button></p><p class=\"ru\">Сколько у нас молока?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-19\"><div class=\"study-mark\"><span>A1-16-19</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos restaurantes tiene el hotel?</button></p><p class=\"ru\">Сколько ресторанов в отеле?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-20\"><div class=\"study-mark\"><span>A1-16-20</span></div><div data-task-example class=\"study-lead\"><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántas habitaciones tiene el hotel?</button></p><p class=\"ru\">Сколько номеров в отеле?</p></div></div><p class=\"usage-note\">Вопросы о цене с <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> без существительного рассмотрим в <a href=\"#a1-26/lesson\">A1-26. Глагол costar</a>, а количественные слова — в <a href=\"#a1-27/lesson\">A1-27</a>.</p><h3>Почему? Потому что. Поэтому</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-21\"><div class=\"study-mark\"><span>A1-16-21</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Por qué</button> — спрашиваем о причине.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Por qué no abre el museo hoy?</button></p><p class=\"ru\">Почему музей сегодня не открывается?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-22\"><div class=\"study-mark\"><span>A1-16-22</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Porque</button> — объясняем причину.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Por qué comés en el restaurante?</button></p><p class=\"ru\">Почему ты ешь в ресторане?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Porque trabajo en el hotel.</button></p><p class=\"ru\">Потому что я работаю в отеле.</p></div></div><p>В вопросе <button type=\"button\" class=\"es\" lang=\"es-AR\">por qué</button> пишется раздельно и со знаком ударения, в ответе <button type=\"button\" class=\"es\" lang=\"es-AR\">porque</button> — слитно и без знака ударения.</p><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-23\"><div class=\"study-mark\"><span>A1-16-23</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Por eso</button> — поэтому. Сначала называем причину, затем её следствие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Hoy no trabajo.</button></p><p class=\"ru\">Сегодня я не работаю.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Por eso puedo ver una película.</button></p><p class=\"ru\">Поэтому я могу посмотреть фильм.</p></div></div><h3>Для чего? Чтобы</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-24\"><div class=\"study-mark\"><span>A1-16-24</span></div><div data-task-example class=\"study-lead\"><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Para qué</button> — спрашиваем о цели, а <button type=\"button\" class=\"es\" lang=\"es-AR\">por qué</button> — о причине.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para qué estudiás español?</button></p><p class=\"ru\">Для чего ты учишь испанский?</p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-16-25\"><div class=\"study-mark\"><span>A1-16-25</span></div><div data-task-example class=\"study-lead\"><p>В ответе называем цель: <button type=\"button\" class=\"es\" lang=\"es-AR\">para</button> + инфинитив (чтобы сделать что-то).</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Para leer textos en español.</button></p><p class=\"ru\">Чтобы читать тексты на испанском.</p></div></div><p class=\"usage-note\">Другие вопросы с предлогами подробнее рассмотрим в <a href=\"#a2-02/lesson\">A2-02. Вопросительные слова с предлогами</a>, а конструкцию <button type=\"button\" class=\"es\" lang=\"es-AR\">para</button> + инфинитив — в <a href=\"#a1-38/lesson\">A1-38. Para + инфинитив</a>.</p>"
     }
   ],
   "vocabulary": [
@@ -75,9 +75,17 @@ window.RIO_LESSONS[16] = {
       "dinero"
     ],
     [
+      "для чего?",
+      "para qué"
+    ],
+    [
       "закрывать, закрываться (о заведении)",
       "cerrar",
       "e → ie"
+    ],
+    [
+      "лучший, лучшая",
+      "mejor"
     ],
     [
       "магазин",
@@ -108,12 +116,20 @@ window.RIO_LESSONS[16] = {
       "porque"
     ],
     [
+      "поэтому",
+      "por eso"
+    ],
+    [
       "ресторан",
       "restaurante"
     ],
     [
       "театр",
       "teatro"
+    ],
+    [
+      "чтобы (+ инфинитив)",
+      "para"
     ]
   ],
   "etymology": {
@@ -310,21 +326,18 @@ window.RIO_LESSONS[16] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Спроси: «Где на площади мы можем поесть?»",
-      "answer": "¿Dónde podemos comer en la plaza?",
+      "instruction": "Спроси: «Где на площади продают лучший хлеб?»",
+      "answer": "¿Dónde venden el mejor pan en la plaza?",
       "accepted": [
-        "¿Dónde podemos comer en la plaza?",
-        "¿Dónde podemos nosotros comer en la plaza?",
-        "¿Dónde podemos comer en la plaza nosotros?",
-        "¿Dónde podemos nosotras comer en la plaza?",
-        "¿Dónde podemos comer en la plaza nosotras?",
-        "¿Dónde en la plaza podemos comer?",
-        "¿Dónde de la plaza podemos comer?",
-        "¿Nosotros, Dónde podemos comer en la plaza?",
-        "¿Nosotros, Dónde podemos nosotras comer en la plaza?",
-        "¿Nosotros, Dónde podemos comer en la plaza nosotras?",
-        "¿Nosotros, Dónde en la plaza podemos comer?",
-        "¿Nosotros, Dónde de la plaza podemos comer?"
+        "¿Dónde venden el mejor pan en la plaza?",
+        "¿Dónde en la plaza venden el mejor pan?",
+        "¿En la plaza dónde venden el mejor pan?",
+        "¿Dónde venden el mejor pan de la plaza?",
+        "¿Dónde de la plaza venden el mejor pan?",
+        "¿Dónde venden ellos el mejor pan en la plaza?",
+        "¿Dónde venden el mejor pan en la plaza ellos?",
+        "¿Dónde venden ellas el mejor pan en la plaza?",
+        "¿Dónde venden el mejor pan en la plaza ellas?"
       ]
     },
     {
@@ -346,17 +359,25 @@ window.RIO_LESSONS[16] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Спроси сотрудника ресторана на Вы: «Как вы готовите суп в вашем ресторане?»",
-      "answer": "¿Cómo prepara la sopa en su restaurante?",
+      "instruction": "Спроси собеседника на Вы: «Как Вы готовите кофе?»",
+      "answer": "¿Cómo prepara el café?",
       "accepted": [
-        "¿Cómo prepara la sopa en su restaurante?",
-        "¿Cómo prepara usted la sopa en su restaurante?",
-        "¿Cómo prepara la sopa en su restaurante usted?",
-        "¿Cómo prepara sopa en su restaurante?",
-        "¿Cómo prepara usted sopa en su restaurante?",
-        "¿Cómo prepara sopa en su restaurante usted?",
-        "¿Usted, Cómo prepara la sopa en su restaurante?",
-        "¿Usted, Cómo prepara sopa en su restaurante?"
+        "¿Cómo prepara el café?",
+        "¿Cómo prepara usted el café?",
+        "¿Cómo prepara el café usted?",
+        "¿Usted, cómo prepara el café?",
+        "¿Cómo prepara café?",
+        "¿Cómo prepara usted café?",
+        "¿Cómo prepara café usted?",
+        "¿Usted, cómo prepara café?",
+        "¿Cómo hace el café?",
+        "¿Cómo hace usted el café?",
+        "¿Cómo hace el café usted?",
+        "¿Usted, cómo hace el café?",
+        "¿Cómo hace café?",
+        "¿Cómo hace usted café?",
+        "¿Cómo hace café usted?",
+        "¿Usted, cómo hace café?"
       ]
     },
     {
@@ -470,6 +491,79 @@ window.RIO_LESSONS[16] = {
           "Почему ты не ешь в центре?"
         ]
       ]
+    },
+    {
+      "rule": "A1-16-23",
+      "title": "",
+      "prompt": "",
+      "promptLang": "ru",
+      "instruction": "Переведи: «Сегодня у меня нет занятий. Поэтому я могу читать книгу».",
+      "answer": "Hoy no tengo clases. Por eso puedo leer un libro.",
+      "accepted": [
+        "Hoy no tengo clases. Por eso puedo leer un libro.",
+        "Hoy no tengo clases. Por eso puedo yo leer un libro.",
+        "Hoy no tengo clases. Por eso yo puedo leer un libro.",
+        "Hoy no tengo clases. Por eso puedo leer un libro yo.",
+        "No tengo clases hoy. Por eso puedo leer un libro.",
+        "No tengo clases hoy. Por eso puedo yo leer un libro.",
+        "No tengo clases hoy. Por eso yo puedo leer un libro.",
+        "No tengo clases hoy. Por eso puedo leer un libro yo.",
+        "Hoy no tengo clase. Por eso puedo leer un libro.",
+        "Hoy no tengo clase. Por eso puedo yo leer un libro.",
+        "Hoy no tengo clase. Por eso yo puedo leer un libro.",
+        "Hoy no tengo clase. Por eso puedo leer un libro yo.",
+        "No tengo clase hoy. Por eso puedo leer un libro.",
+        "No tengo clase hoy. Por eso puedo yo leer un libro.",
+        "No tengo clase hoy. Por eso yo puedo leer un libro.",
+        "No tengo clase hoy. Por eso puedo leer un libro yo.",
+        "Hoy yo no tengo clases. Por eso puedo leer un libro.",
+        "Hoy yo no tengo clases. Por eso puedo yo leer un libro.",
+        "Hoy yo no tengo clases. Por eso yo puedo leer un libro.",
+        "Hoy yo no tengo clases. Por eso puedo leer un libro yo.",
+        "Yo hoy no tengo clases. Por eso puedo leer un libro.",
+        "Yo hoy no tengo clases. Por eso puedo yo leer un libro.",
+        "Yo hoy no tengo clases. Por eso yo puedo leer un libro.",
+        "Yo hoy no tengo clases. Por eso puedo leer un libro yo.",
+        "Yo no tengo clases hoy. Por eso puedo leer un libro.",
+        "Yo no tengo clases hoy. Por eso puedo yo leer un libro.",
+        "Yo no tengo clases hoy. Por eso yo puedo leer un libro.",
+        "Yo no tengo clases hoy. Por eso puedo leer un libro yo."
+      ]
+    },
+    {
+      "rule": "A1-16-24",
+      "title": "",
+      "prompt": "",
+      "promptLang": "ru",
+      "instruction": "Спроси: «Для чего ты хочешь словарь?»",
+      "answer": "¿Para qué querés un diccionario?",
+      "accepted": [
+        "¿Para qué querés el diccionario?",
+        "¿Para qué querés vos el diccionario?",
+        "¿Para qué querés el diccionario vos?",
+        "¿Vos, para qué querés el diccionario?",
+        "¿Para qué querés un diccionario?",
+        "¿Para qué querés vos un diccionario?",
+        "¿Para qué querés un diccionario vos?",
+        "¿Vos, para qué querés un diccionario?"
+      ]
+    },
+    {
+      "rule": "A1-16-25",
+      "title": "",
+      "instruction": "Ответь: «Чтобы переводить статьи».",
+      "answer": "Para traducir artículos.",
+      "accepted": [
+        "Para traducir artículos.",
+        "Para traducir los artículos."
+      ],
+      "dialogue": [
+        [
+          "Собеседник",
+          "¿Para qué querés una revista en inglés?",
+          "Для чего ты хочешь журнал на английском?"
+        ]
+      ]
     }
   ],
   "taskHelp": {
@@ -495,7 +589,7 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-02": {
-      "ruleHtml": "<p>Чтобы спросить, так ли это, достаточно превратить утверждение в вопрос. Порядок слов можно сохранить или поставить подлежащее после глагола. Если понятно, о ком речь, местоимение можно опустить. Если нужно выделить человека или избежать двусмысленности, местоимение называют.</p><p>С вежливым обращением на Вы:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Usted puede venir al hospital?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Puede usted venir al hospital?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Puede venir al hospital?</button></p><p class=\"ru\">Вы можете прийти в больницу?</p><p>Местоимение <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button> помогает уточнить, что вопрос обращён к собеседнику, если без него это неясно.</p>",
+      "ruleHtml": "<p>Чтобы спросить, так ли это, достаточно превратить утверждение в вопрос. Порядок слов можно сохранить или поставить подлежащее после глагола. Если понятно, о ком речь, местоимение можно опустить. Если нужно выделить человека или избежать двусмысленности, местоимение называют.</p><p>С вежливым обращением на Вы:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Usted quiere un café?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Quiere usted un café?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Quiere un café?</button></p><p class=\"ru\">Вы хотите кофе?</p><p>Местоимение <button type=\"button\" class=\"es\" lang=\"es-AR\">usted</button> помогает уточнить, что вопрос обращён к собеседнику, если без него это неясно.</p>",
       "words": [
         [
           "больница",
@@ -512,7 +606,7 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-03": {
-      "ruleHtml": "<p>Чтобы спросить, так ли это, достаточно превратить утверждение в вопрос. Порядок слов можно сохранить или поставить подлежащее после глагола. Если понятно, о ком речь, местоимение можно опустить. Если нужно выделить человека или избежать двусмысленности, местоимение называют.</p><p>Если спрашиваем о другом человеке или о предмете, порядок слов тоже может меняться:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">La farmacia vende agua.</button></p><p class=\"ru\">В аптеке продают воду.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿La farmacia vende agua?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Vende agua la farmacia?</button></p><p class=\"ru\">В аптеке продают воду?</p>",
+      "ruleHtml": "<p>Чтобы спросить, так ли это, достаточно превратить утверждение в вопрос. Порядок слов можно сохранить или поставить подлежащее после глагола. Если понятно, о ком речь, местоимение можно опустить. Если нужно выделить человека или избежать двусмысленности, местоимение называют.</p><p>Если спрашиваем о другом человеке или о предмете, порядок слов тоже может меняться:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">La farmacia vende agua.</button></p><p class=\"ru\">В аптеке продают воду.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿La farmacia vende agua?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Vende agua la farmacia?</button></p><p class=\"ru\">В аптеке продают воду?</p><p>Оба вопроса означают одно и то же. Если речь уже идёт об аптеке, естественно начать вопрос с неё. Второй порядок слов тоже возможен. Что именно выделяется в вопросе, зависит не только от порядка слов, но и от интонации и ситуации.</p>",
       "words": [
         [
           "аптека",
@@ -571,7 +665,7 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-06": {
-      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué</button> + существительное — какой? какая? какие?</h4><p>Если называешь предмет, о котором спрашиваешь, поставь существительное сразу после <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button>. Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button> не меняется в зависимости от рода и числа существительного.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué restaurantes conocés en el centro?</button></p><p class=\"ru\">Какие рестораны ты знаешь в центре?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué películas querés ver?</button></p><p class=\"ru\">Какие фильмы ты хочешь посмотреть?</p><p>В Латинской Америке, в том числе в Аргентине, в таких вопросах употребляется и <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> перед существительным.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué restaurante conocés?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál restaurante conocés?</button></p><p class=\"ru\">Какой ресторан ты знаешь?</p><p class=\"usage-note\"><a href=\"https://www.rae.es/dpd/cu%C3%A1l\" target=\"_blank\" rel=\"noopener\">RAE: cuál</a>.</p>",
+      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Qué</button> + существительное — какой? какая? какие?</h4><p>Если называешь предмет, о котором спрашиваешь, поставь существительное сразу после <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button>. Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button> не меняется в зависимости от рода и числа существительного.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué restaurantes conocés en el centro?</button></p><p class=\"ru\">Какие рестораны ты знаешь в центре?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué película querés ver?</button></p><p class=\"ru\">Какой фильм ты хочешь посмотреть?</p><p>В Латинской Америке, в том числе в Аргентине, в таких вопросах употребляется и <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> перед существительным.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Qué restaurante conocés?</button></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál restaurante conocés?</button></p><p class=\"ru\">Какой ресторан ты знаешь?</p><p class=\"usage-note\"><a href=\"https://www.rae.es/dpd/cu%C3%A1l\" target=\"_blank\" rel=\"noopener\">RAE: cuál</a>.</p>",
       "words": [
         [
           "предпочитать",
@@ -606,7 +700,7 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-09": {
-      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuál / cuáles</button> — какой из них? какие из них?</h4><p>Если из разговора уже ясно, из каких предметов выбирают, повторять существительное не нужно. Используй <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> для одного предмета, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> — для нескольких.</p><p>Два ресторана:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál conocés?</button></p><p class=\"ru\">Какой из них ты знаешь?</p>",
+      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuál / cuáles</button> — какой из них? какие из них?</h4><p>Если из разговора уже ясно, из каких предметов выбирают, повторять существительное не нужно. Используй <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> для одного предмета, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> — для нескольких.</p><p>Вот несколько ресторанов поблизости.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuál conocés?</button></p><p class=\"ru\">Какой из них ты знаешь?</p>",
       "words": [
         [
           "предпочитать",
@@ -615,7 +709,7 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-10": {
-      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuál / cuáles</button> — какой из них? какие из них?</h4><p>Если из разговора уже ясно, из каких предметов выбирают, повторять существительное не нужно. Используй <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> для одного предмета, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> — для нескольких.</p><p>Несколько журналов:</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuáles leés?</button></p><p class=\"ru\">Какие из них ты читаешь?</p>",
+      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cuál / cuáles</button> — какой из них? какие из них?</h4><p>Если из разговора уже ясно, из каких предметов выбирают, повторять существительное не нужно. Используй <button type=\"button\" class=\"es\" lang=\"es-AR\">cuál</button> для одного предмета, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuáles</button> — для нескольких.</p><p>Я вижу у тебя в библиотеке интересные книги.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuáles leés?</button></p><p class=\"ru\">Какие из них ты читаешь?</p>",
       "words": [
         [
           "знать, быть знакомым",
@@ -658,19 +752,23 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-13": {
-      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Dónde</button></h4><p>Спрашиваем о месте.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde trabaja tu hermana?</button></p><p class=\"ru\">Где работает твоя сестра?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde venden empanadas en la plaza?</button></p><p class=\"ru\">Где на площади продают эмпанады?</p>",
+      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Dónde</button></h4><p>Спрашиваем о месте.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde trabaja tu hermana?</button></p><p class=\"ru\">Где работает твоя сестра?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde venden las mejores empanadas en Buenos Aires?</button></p><p class=\"ru\">Где в Буэнос-Айресе продают лучшие эмпанады?</p>",
       "words": [
         [
-          "есть, принимать пищу",
-          "comer"
-        ],
-        [
-          "мочь",
-          "poder"
+          "лучший, лучшая",
+          "mejor"
         ],
         [
           "площадь",
           "plaza"
+        ],
+        [
+          "продавать",
+          "vender"
+        ],
+        [
+          "хлеб",
+          "pan"
         ]
       ]
     },
@@ -688,23 +786,19 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-15": {
-      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cómo</button></h4><p>Спрашиваем, каким образом выполняется действие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cómo preparan las empanadas en el restaurante?</button></p><p class=\"ru\">Как в ресторане готовят эмпанады?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cómo escribís tu apellido?</button></p><p class=\"ru\">Как ты пишешь свою фамилию?</p>",
+      "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">Cómo</button></h4><p>Спрашиваем, каким образом выполняется действие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cómo preparan las empanadas en el restaurante?</button></p><p class=\"ru\">Как в ресторане готовят эмпанады?</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cómo escribís tu apellido?</button></p><p class=\"ru\">Как пишется твоя фамилия?</p>",
       "words": [
-        [
-          "Ваш",
-          "su"
-        ],
         [
           "готовить",
           "preparar"
         ],
         [
-          "ресторан",
-          "restaurante"
+          "делать",
+          "hacer"
         ],
         [
-          "суп",
-          "sopa"
+          "кофе",
+          "café"
         ]
       ]
     },
@@ -722,7 +816,7 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-17": {
-      "ruleHtml": "<p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table\"><thead><tr><th></th><th>Единственное число</th><th>Множественное число</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuánto dinero tenés?</button></p><p class=\"ru\">Сколько у тебя денег?</p>",
+      "ruleHtml": "<p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table a116-number-agreement\"><thead><tr><th></th><th>Ед. чис.</th><th>Мн. чис.</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuánto dinero tenés?</button></p><p class=\"ru\">Сколько у тебя денег?</p>",
       "words": [
         [
           "деньги",
@@ -739,7 +833,7 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-18": {
-      "ruleHtml": "<p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table\"><thead><tr><th></th><th>Единственное число</th><th>Множественное число</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuánta leche tenemos?</button></p><p class=\"ru\">Сколько у нас молока?</p>",
+      "ruleHtml": "<p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table a116-number-agreement\"><thead><tr><th></th><th>Ед. чис.</th><th>Мн. чис.</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuánta leche tenemos?</button></p><p class=\"ru\">Сколько у нас молока?</p>",
       "words": [
         [
           "кофе",
@@ -756,7 +850,7 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-19": {
-      "ruleHtml": "<p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table\"><thead><tr><th></th><th>Единственное число</th><th>Множественное число</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos restaurantes tiene el hotel?</button></p><p class=\"ru\">Сколько ресторанов в отеле?</p>",
+      "ruleHtml": "<p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table a116-number-agreement\"><thead><tr><th></th><th>Ед. чис.</th><th>Мн. чис.</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántos restaurantes tiene el hotel?</button></p><p class=\"ru\">Сколько ресторанов в отеле?</p>",
       "words": [
         [
           "знать, быть знакомым",
@@ -773,7 +867,7 @@ window.RIO_LESSONS[16] = {
       ]
     },
     "A1-16-20": {
-      "ruleHtml": "<p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table\"><thead><tr><th></th><th>Единственное число</th><th>Множественное число</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántas habitaciones tiene el hotel?</button></p><p class=\"ru\">Сколько номеров в отеле?</p>",
+      "ruleHtml": "<p>Форма <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> меняется в зависимости от рода и числа существительного, к которому относится.</p><table class=\"reference-table a116-number-agreement\"><thead><tr><th></th><th>Ед. чис.</th><th>Мн. чис.</th></tr></thead><tbody><tr><td>Мужской род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántos</button></td></tr><tr><td>Женский род</td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuánta</button></td><td><button type=\"button\" class=\"es\" lang=\"es-AR\">cuántas</button></td></tr></tbody></table><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Cuántas habitaciones tiene el hotel?</button></p><p class=\"ru\">Сколько номеров в отеле?</p>",
       "words": [
         [
           "номер (в гостинице), комната",
@@ -814,9 +908,65 @@ window.RIO_LESSONS[16] = {
           "trabajar"
         ]
       ]
+    },
+    "A1-16-23": {
+      "ruleHtml": "<p><button type=\"button\" class=\"es\" lang=\"es-AR\">Por eso</button> — поэтому. Сначала называем причину, затем её следствие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Hoy no trabajo.</button></p><p class=\"ru\">Сегодня я не работаю.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Por eso puedo ver una película.</button></p><p class=\"ru\">Поэтому я могу посмотреть фильм.</p>",
+      "words": [
+        [
+          "занятие, урок",
+          "clase"
+        ],
+        [
+          "иметь",
+          "tener"
+        ],
+        [
+          "книга",
+          "libro"
+        ],
+        [
+          "мочь",
+          "poder"
+        ],
+        [
+          "сегодня",
+          "hoy"
+        ],
+        [
+          "читать",
+          "leer"
+        ]
+      ]
+    },
+    "A1-16-24": {
+      "ruleHtml": "<p><button type=\"button\" class=\"es\" lang=\"es-AR\">Para qué</button> — спрашиваем о цели, а <button type=\"button\" class=\"es\" lang=\"es-AR\">por qué</button> — о причине.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para qué estudiás español?</button></p><p class=\"ru\">Для чего ты учишь испанский?</p>",
+      "words": [
+        [
+          "словарь",
+          "diccionario"
+        ],
+        [
+          "хотеть",
+          "querer"
+        ]
+      ]
+    },
+    "A1-16-25": {
+      "ruleHtml": "<p>В ответе называем цель: <button type=\"button\" class=\"es\" lang=\"es-AR\">para</button> + инфинитив (чтобы сделать что-то).</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Para leer textos en español.</button></p><p class=\"ru\">Чтобы читать тексты на испанском.</p>",
+      "words": [
+        [
+          "переводить",
+          "traducir"
+        ],
+        [
+          "статья",
+          "artículo"
+        ]
+      ]
     }
   },
   "joke": {
+    "image": "assets/jokes/a1-16.svg",
     "lines": [
       [
         "Где акула хранит свои деньги?",
@@ -844,7 +994,37 @@ window.RIO_LESSONS[16] = {
       "banco de peces"
     ]
   ],
-  "vocabularyOrdered": true
+  "vocabularyOrdered": true,
+  "practiceMigration": {
+    "revision": "a116-v135",
+    "from": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      null,
+      13,
+      null,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      null,
+      null,
+      null
+    ]
+  }
 };
 
 // v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
@@ -942,9 +1122,9 @@ window.RIO_LESSONS[16].verbFormContexts = [
   ["Вопрос без вопросительного слова","¿vos trabajás en el museo?",["trabajás"]],
   ["Вопрос без вопросительного слова","¿trabajás vos en el museo?",["trabajás"]],
   ["Вопрос без вопросительного слова","¿trabajás en el museo?",["trabajás"]],
-  ["Вопрос без вопросительного слова","¿usted puede venir al hospital?",["puede"]],
-  ["Вопрос без вопросительного слова","¿puede usted venir al hospital?",["puede"]],
-  ["Вопрос без вопросительного слова","¿puede venir al hospital?",["puede"]],
+  ["Вопрос без вопросительного слова","¿usted quiere un café?",["quiere"]],
+  ["Вопрос без вопросительного слова","¿quiere usted un café?",["quiere"]],
+  ["Вопрос без вопросительного слова","¿quiere un café?",["quiere"]],
   ["Вопрос без вопросительного слова","la farmacia vende agua.",["vende"]],
   ["Вопрос без вопросительного слова","¿la farmacia vende agua?",["vende"]],
   ["Вопрос без вопросительного слова","¿vende agua la farmacia?",["vende"]],
@@ -961,7 +1141,7 @@ window.RIO_LESSONS[16].verbFormContexts = [
   ["Вопрос с вопросительным словом","¿qué venden en la tienda?",["venden"]],
   ["Вопрос с вопросительным словом","¿qué hacés en el centro?",["hacés"]],
   ["Вопрос с вопросительным словом","¿qué restaurantes conocés en el centro?",["conocés"]],
-  ["Вопрос с вопросительным словом","¿qué películas querés ver?",["querés"]],
+  ["Вопрос с вопросительным словом","¿qué película querés ver?",["querés"]],
   ["Вопрос с вопросительным словом","¿qué restaurante conocés?",["conocés"]],
   ["Вопрос с вопросительным словом","¿cuál restaurante conocés?",["conocés"]],
   ["Вопрос с вопросительным словом","qué es",["es"]],
@@ -974,7 +1154,7 @@ window.RIO_LESSONS[16].verbFormContexts = [
   ["Вопрос с вопросительным словом","¿quién trabaja en el banco?",["trabaja"]],
   ["Вопрос с вопросительным словом","¿quiénes trabajan en el hospital?",["trabajan"]],
   ["Вопрос с вопросительным словом","¿dónde trabaja tu hermana?",["trabaja"]],
-  ["Вопрос с вопросительным словом","¿dónde venden empanadas en la plaza?",["venden"]],
+  ["Вопрос с вопросительным словом","¿dónde venden las mejores empanadas en buenos aires?",["venden"]],
   ["Вопрос с вопросительным словом","¿de dónde son los médicos del hospital?",["son"]],
   ["Вопрос с вопросительным словом","¿cómo preparan las empanadas en el restaurante?",["preparan"]],
   ["Вопрос с вопросительным словом","¿cómo escribís tu apellido?",["escribís"]],
@@ -988,3 +1168,7 @@ window.RIO_LESSONS[16].verbFormContexts = [
   ["Вопрос с вопросительным словом","¿por qué comés en el restaurante?",["comés"]],
   ["Вопрос с вопросительным словом","porque trabajo en el hotel.",["trabajo"]]
 ];
+
+// v135: new A1-16 examples and verb-form lookups.
+window.RIO_LESSONS[16].verbForms.push(["estudiar","учиться, изучать",["estudio","estudiás","estudia","estudiamos","estudian"],"estudiando"]);
+window.RIO_LESSONS[16].verbFormContexts.push(["Вопрос с вопросительным словом","hoy no trabajo.",["trabajo"]],["Вопрос с вопросительным словом","por eso puedo ver una película.",["puedo"]],["Вопрос с вопросительным словом","¿para qué estudiás español?",["estudiás"]]);

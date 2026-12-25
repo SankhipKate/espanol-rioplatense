@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 200" role="img" aria-label="Заказ еды">
+    <defs><linearGradient id="bg" x2=".5" y2="1"><stop stop-color="#d9eee5"/><stop offset="1" stop-color="#bbd7c6"/></linearGradient></defs>
+    <rect width="550" height="200" rx="15" fill="url(#bg)"/>
+    <path d="M0 144Q140 130 270 147T550 144V200H0Z" fill="#a8cbbd"/>
+<ellipse cx="278" cy="174" rx="159" ry="12" fill="#769e8d" opacity=".22"/>
+<g transform="translate(115 45)">
+<path d="M31 7H99l13 118H17Z" fill="#bda57b"/>
+<path d="M31 7 24 0h82l-7 7" fill="#d6c49d"/>
+<path d="M31 7H99l4 18H28Z" fill="#d9c19a"/>
+<path d="M43 11 38 115m50-104 7 105" stroke="#a18967" stroke-width="1.6" opacity=".7"/>
+<path d="M51 54q14-6 28 0v25H51Z" fill="#e6dcc0" opacity=".7"/>
+<path d="M54 62h22m-22 7h17" stroke="#a18967" stroke-width="1.7" stroke-linecap="round"/>
+</g>
+<g transform="translate(238 80)">
+<ellipse cx="82" cy="81" rx="95" ry="14" fill="#7aa28e" opacity=".28"/>
+<path d="M2 68h160q-3 19-30 21H32Q5 87 2 68" fill="#cb9f69"/>
+<path d="M0 56Q85 44 164 56v14Q82 78 0 69Z" fill="#735c4d"/>
+<path d="M-3 49q10-10 22 0t24 0 24 0 24 0 24 0 24 0 25 0v11H-3Z" fill="#5f946d"/>
+<path d="M5 45h153l-16 14-35-11-36 11-34-11-21 8Z" fill="#d6b46d"/>
+<path d="M8 40C16 17 43 0 82 0s66 16 76 40l-1 7H8Z" fill="#d5ae77"/>
+<path d="M21 37Q42 9 82 8t65 29" stroke="#e8cb9d" stroke-width="3" fill="none" opacity=".8"/>
+<g stroke="#f7e4bc" stroke-width="3" stroke-linecap="round">
+<path d="m49 20 5-2m20-7 4 3m19 5 5-2m21 10 5 1m-86 2 4-2m65-16 5 2"/></g>
+</g>
+<path d="M432 66q8-8 16 0m-18 9q11-8 21 0" stroke="#7ea694" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+    </svg>

@@ -553,6 +553,7 @@ window.RIO_LESSONS[14] = {
     }
   ],
   "joke": {
+    "image": "assets/jokes/a1-14.svg",
     "intro": "Две рыбки разговаривают.",
     "lines": [
       [

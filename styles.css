@@ -467,3 +467,52 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 .dictionary-term-with-book .es{min-width:0;white-space:normal;overflow-wrap:normal}
 .dictionary-term-with-book .history-book{flex:none;margin-left:2px}
 @media(max-width:560px){.dictionary-term-with-book .history-book{padding:1px}}
+
+/* Illustrated anecdote: the vocabulary is part of the same article, not a nested card. */
+#joke-page .joke-instruction{margin-block:0 1rem}
+#joke-page .joke-layout{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);gap:clamp(18px,2.7vw,32px);align-items:start}
+#joke-page .joke-layout.joke-without-dictionary{grid-template-columns:minmax(0,1fr)}
+#joke-page .joke-content,#joke-page .joke-dictionary{min-width:0}
+#joke-page .joke-illustration{margin:0 0 .85rem;overflow:hidden;border-radius:12px;background:#e5f2eb;aspect-ratio:3.6/1}
+#joke-page .joke-illustration img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+#joke-page .joke-dictionary{border-inline-start:1px solid #dce3de;padding-inline-start:clamp(12px,1.8vw,24px);position:relative}
+#joke-page .joke-dictionary>h2{font-size:24px;margin:0 0 .45rem;padding-inline-end:32px}
+#joke-page .joke-dictionary>.report-trigger{top:0;right:0}
+#joke-page .joke-dictionary-scroll{max-width:100%;overflow-x:auto}
+#content #joke-page .joke-dictionary .reference-table{width:100%;min-width:min-content;max-width:100%;table-layout:auto;overflow-wrap:normal;word-break:normal}
+#content #joke-page .joke-dictionary .reference-table :is(th,td){width:auto;padding:8px 5px;vertical-align:top;overflow-wrap:normal;word-break:normal;white-space:normal}
+#content #joke-page .joke-dictionary .reference-table td:nth-child(2){padding-inline-start:12px}
+#content #joke-page .joke-dictionary .reference-table .es{white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:none}
+#joke-page .joke-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.9rem;margin-block-start:1rem}
+#joke-page .joke-actions .source{margin:0}
+#joke-page .joke-content>.usage-note{margin:.3rem 0 0}
+@media(max-width:760px){
+  #joke-page .joke-layout{grid-template-columns:minmax(0,1fr);gap:1.15rem}
+  #joke-page .joke-illustration{aspect-ratio:2.2/1}
+  #joke-page .joke-dictionary{border-inline-start:0;border-top:1px solid #dce3de;padding:1rem 0 0}
+  #joke-page .joke-dictionary>.report-trigger{top:1rem}
+  #content #joke-page .joke-dictionary .reference-table td:first-child{width:45%}
+}
+/* All contextual hints: natural column sizes and scroll only inside a table if necessary. */
+#task-help-body .hint-table-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+#task-help-body .hint-table-scroll table{width:100%;max-width:none;min-width:min-content;table-layout:auto;overflow-wrap:normal;word-break:normal}
+#task-help-body .hint-table-scroll :is(th,td){width:auto!important;padding:7px 6px;vertical-align:top;overflow-wrap:normal;word-break:normal;white-space:normal;hyphens:none}
+#task-help-body .hint-table-scroll .es{white-space:normal;overflow-wrap:normal;word-break:normal;hyphens:none}
+#task-help-body .a116-number-agreement{table-layout:auto}
+#task-help-body .a116-number-agreement :is(th,td):nth-child(2),
+#task-help-body .a116-number-agreement :is(th,td):nth-child(3){padding-inline:8px}
+
+/* A translation belongs to its example; headings introduce the material below them. */
+#content article .study-example:has(>.ru),#task-help .task-help-rule .study-example:has(>.ru){margin-block:.5rem .85rem}
+#content article .study-example>.ru,#task-help .task-help-rule .study-example>.ru{font-size:.88em;line-height:1.35}
+#content article .study-example:has(+p.ru),#task-help .task-help-rule .study-example:has(+p.ru){margin-block-end:.12rem}
+#content article .study-example+p.ru,#task-help .task-help-rule .study-example+p.ru{font-size:.88em;line-height:1.35;margin-block:.12rem .85rem}
+#content article:not(#joke-page) :is(h3,h4):not(.study-heading):not(.stem-verb){margin-block-start:1.55rem;margin-block-end:.4rem}
+#content article:not(#joke-page) :is(h3,h4):not(.study-heading):not(.stem-verb)+:is(p,.study-point){margin-block-start:.35rem}
+#task-help .task-help-rule :is(h3,h4)+p{margin-block-start:.35rem}
+#content article .reference-table.a116-number-agreement{width:max-content;max-width:100%;table-layout:auto}
+#content article .a116-number-agreement :is(th,td){width:auto;vertical-align:top;white-space:normal;overflow-wrap:normal;word-break:normal;padding-inline:12px}
+@media(min-width:761px){#content article .a116-number-agreement :is(th,td):nth-child(n+2){padding-inline:20px}}
+/* Do not inherit the drawer's emergency long-prose wrapping inside table cells. */
+#task-help #task-help-body .hint-table-scroll :is(th,td,.es){overflow-wrap:normal!important;word-wrap:normal!important;word-break:normal!important;white-space:normal!important}
+#content #joke-page .joke-dictionary .reference-table :is(td,th,.es){overflow-wrap:normal!important;word-wrap:normal!important;word-break:normal!important;white-space:normal!important}

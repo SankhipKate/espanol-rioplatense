@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 200" role="img" aria-label="Ноль и восьмёрка">
+    <defs><linearGradient id="bg" x2=".5" y2="1"><stop stop-color="#d5ede6"/><stop offset="1" stop-color="#b4d4c8"/></linearGradient></defs>
+    <rect width="550" height="200" rx="15" fill="url(#bg)"/>
+    <path d="M0 172Q154 154 304 171T550 164V200H0Z" fill="#a5cbbc"/>
+<ellipse cx="278" cy="175" rx="154" ry="11" fill="#759f91" opacity=".25"/>
+<circle cx="141" cy="42" r="15" fill="#f3f6db" opacity=".9"/>
+<circle cx="434" cy="83" r="10" fill="#eff7e6" opacity=".7"/>
+<!-- each figure is a silhouette drawn as shapes, no typeface or lettering -->
+<path d="M200 43C157 43 146 68 146 105s11 63 54 63 54-26 54-63-11-62-54-62zm0 23c24 0 30 15 30 39s-6 40-30 40-30-16-30-40 6-39 30-39z" fill="#487f78" fill-rule="evenodd"/>
+<path d="M342 42c-35 0-51 16-51 36 0 14 8 25 19 31-17 8-25 20-25 35 0 25 23 39 57 39s57-14 57-39c0-15-8-27-25-35 11-6 19-17 19-31 0-20-16-36-51-36zm0 21c16 0 27 6 27 17s-11 17-27 17-27-6-27-17 11-17 27-17zm0 55c21 0 32 9 32 20 0 14-12 23-32 23s-32-9-32-23c0-11 11-20 32-20z" transform="translate(0 -9)" fill="#79a79a" fill-rule="evenodd"/>
+<g stroke="#eef6e9" stroke-width="2.2" stroke-linecap="round" fill="none" opacity=".8"><path d="M153 79q3-13 12-19"/><path d="M297 67q4-10 13-14"/><path d="M118 103v-10m-5 5h10m305 26v-12m-6 6h12"/></g>
+
+    </svg>

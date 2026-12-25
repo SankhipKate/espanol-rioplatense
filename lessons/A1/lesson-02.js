@@ -110,7 +110,8 @@ window.RIO_LESSONS[2] = {
   practiceVocabulary:vocab02,
   practiceHints:[['сок','jugo'],['а теперь?','¿Y ahora?'],['а потом?','¿Y después?']],
   reference:{title:'Алфавит: названия букв',html:'<table class="reference-table alphabet-table"><tr><th>Буква</th><th>Название</th></tr>'+alphabet02.map(([letter,name,variants])=>'<tr><td>'+letter02(letter,name)+'</td><td>'+names02(name,variants)+'</td></tr>').join('')+'</table>'},
-  joke:{lines:[
+  joke:{
+    "image": "assets/jokes/a1-02.svg",lines:[
     ['Пепе, как пишется «бала» (пуля)?','Pepe, ¿cómo se escribe bala?'],
     ['Так, как звучит, Маноло.','Pues como suena, Manolo.'],
     ['И Маноло пишет: «БУМ!»','Y Manolo escribe: ¡PUM!']

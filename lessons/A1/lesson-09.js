@@ -100,6 +100,7 @@ window.RIO_LESSONS[9] = {
     'teléfono':'<p>tele — далеко + phonē — голос, звук</p>'
   }},
   joke:{
+    "image": "assets/jokes/a1-09.svg",
     lines:[
       ['Что говорит ноль восьмёрке?','¿Qué le dice el 0 al 8?'],
       ['Мне нравится твой ремень.','Me gusta tu cinturón.']

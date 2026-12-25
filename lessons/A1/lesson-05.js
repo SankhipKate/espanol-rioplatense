@@ -400,6 +400,7 @@ window.RIO_LESSONS[5] = {
     "divorciado/a": "divorce — развод"
   },
   "joke": {
+    "image": "assets/jokes/a1-05.svg",
     "lines": [
       [
         "Пап, каково это — иметь такого красивого сына?",
