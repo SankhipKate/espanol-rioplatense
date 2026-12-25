@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 200" role="img" aria-label="Корова на лугу">
+    <defs><linearGradient id="bg" x2=".5" y2="1"><stop stop-color="#deefe0"/><stop offset="1" stop-color="#b8d4be"/></linearGradient></defs>
+    <rect width="550" height="200" rx="15" fill="url(#bg)"/>
+    <circle cx="428" cy="37" r="23" fill="#eff2c9" opacity=".85"/>
+<path d="M0 115Q95 82 234 123T550 109V200H0Z" fill="#b4d3ac"/>
+<path d="M0 156Q110 137 250 157T550 147V200H0Z" fill="#8eb99b"/>
+<ellipse cx="275" cy="174" rx="143" ry="10" fill="#709785" opacity=".35"/>
+<g transform="translate(124 38)">
+<!-- legs and tail -->
+<path d="M76 92h18l-7 48H73Zm42 2h17l2 46h-16Zm91-1h18l-4 47h-15Zm35-7h17l4 54h-16z" fill="#dfe8dd"/>
+<path d="M74 133h14v9H72zm47 0h16l1 9h-17zm86 0h17v9h-17zm41 0h17l1 9h-18z" fill="#537b70"/>
+<path d="M255 38q32 3 27 42" stroke="#739086" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M282 76q9 8 0 13-9-5 0-13" fill="#5c8073"/>
+<!-- body -->
+<path d="M78 29q40-13 99-10t70 21q15 26-1 49-20 27-95 25T74 93Q57 72 64 45Z" fill="#e1e9dd"/>
+<path d="M152 21q4 22 28 26t39-18q-20-11-67-8zm-53 1q-35 13-35 37 27 14 45-3 10-14-10-34zm118 46q-34-7-44 14-6 13 4 29 39-3 53-18 10-17-13-25" fill="#678a80"/>
+<!-- face, ears, horns -->
+<path d="M52 25 36 7q-9 15 0 23zm36 0 14-19q10 14 2 27z" fill="#baa88e"/>
+<ellipse cx="32" cy="42" rx="21" ry="11" transform="rotate(-22 32 42)" fill="#71978a"/>
+<ellipse cx="112" cy="42" rx="21" ry="11" transform="rotate(22 112 42)" fill="#71978a"/>
+<path d="M41 32q28-20 60 0l10 43q-1 35-39 37-39-2-39-37Z" fill="#eef1df"/>
+<path d="M43 45q11-12 23-14-3 21-15 32" fill="#75938a"/>
+<!-- gently closed eyes, an unremarkable smile -->
+<path d="M51 66q7 8 15 0m15 0q8 8 15 0" stroke="#496f66" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+<rect x="48" y="82" width="48" height="23" rx="11.5" fill="#d9b7a7"/>
+<circle cx="60" cy="94" r="2.1" fill="#a08175"/><circle cx="84" cy="94" r="2.1" fill="#a08175"/>
+</g>
+<g stroke="#5d957a" fill="none" stroke-width="2.6" stroke-linecap="round"><path d="M81 178q-6-13-12-19m12 19q3-15 11-17m354 15q-4-17-14-22m14 22q10-18 18-20"/></g>
+
+    </svg>

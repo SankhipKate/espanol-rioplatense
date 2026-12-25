@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 200" role="img" aria-label="Автобус с пассажирами">
+    <defs><linearGradient id="bg" x2=".5" y2="1"><stop stop-color="#dcece5"/><stop offset="1" stop-color="#c7d9c7"/></linearGradient></defs>
+    <rect width="550" height="200" rx="15" fill="url(#bg)"/>
+    <path d="M0 155H550V200H0Z" fill="#b3caba"/>
+<path d="M0 181H550" stroke="#eaf0db" stroke-dasharray="35 24" stroke-width="3"/>
+<path d="M0 142Q72 119 137 144M415 144q67-32 135-2" fill="none" stroke="#99c6ae" stroke-width="20" stroke-linecap="round"/>
+<ellipse cx="276" cy="165" rx="185" ry="12" fill="#648b80" opacity=".25"/>
+<g transform="translate(113 28)">
+<path d="M22 2h248q29 0 40 28l14 55v43H0V28Q0 2 22 2Z" fill="#5a887f"/>
+<path d="M24 9H271q21 1 30 23H10V26Q10 9 24 9Z" fill="#75aa9b"/>
+<path d="M13 40h251v53H13z" fill="#dceee8"/>
+<path d="M275 40h24l16 53h-40z" fill="#e0eee8"/>
+<path d="M77 40v53m67-53v53m65-53v53" stroke="#5a887f" stroke-width="5"/>
+<!-- Adult and child are simply seated behind the windows -->
+<circle cx="111" cy="61" r="10" fill="#d6b39a"/><path d="M101 62q-3-15 7-15 11-1 14 10l-4-3-16 5" fill="#536d67"/>
+<path d="M94 91v-12q17-16 32 0v12" fill="#7aa095"/>
+<circle cx="168" cy="72" r="8" fill="#d9b597"/><path d="M160 71q-2-11 7-12 7 0 10 8" fill="#65746b"/><path d="M157 92v-10q12-10 22 0v10" fill="#a6b77d"/>
+<circle cx="287" cy="66" r="10" fill="#cda98f"/><path d="M278 63q1-10 9-10 9 1 11 10" fill="#4e635f"/><path d="M278 92V81q12-11 24 1v10" fill="#77918e"/>
+<path d="M0 102H324v9H0" fill="#e4e3c3"/>
+<rect x="0" y="118" width="324" height="14" rx="5" fill="#49736d"/>
+<rect x="307" y="111" width="14" height="8" rx="2" fill="#f3e5ba"/><rect x="2" y="111" width="13" height="8" rx="2" fill="#c89187"/>
+<circle cx="61" cy="132" r="20" fill="#3d5d58"/><circle cx="61" cy="132" r="9" fill="#aec5b8"/>
+<circle cx="263" cy="132" r="20" fill="#3d5d58"/><circle cx="263" cy="132" r="9" fill="#aec5b8"/>
+</g>
+    </svg>

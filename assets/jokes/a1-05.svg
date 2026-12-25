@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 200" role="img" aria-label="A father and child talking">
+    <rect width="550" height="200" fill="#d5ece4"/>
+
+<circle cx="275" cy="99" r="106" fill="#ecf6ea"/>
+<path d="M0 157Q70 126 146 156t137 4q73-31 135-4t132 1v43H0Z" fill="#a4cfc0"/>
+<path d="M0 181h550v19H0Z" fill="#87b7a6"/>
+<g fill="#81b0a0"><path d="M90 155q-27 0-25-21 1-20 19-18-2-31 18-46 19 15 13 47 19 5 17 23-1 17-27 17Z"/><path d="M432 157q-23-10-20-27 2-19 20-22-3-25 18-42 21 19 14 45 20 1 19 20-1 26-28 26Z"/></g>
+<g stroke="#548c7d" stroke-width="3" stroke-linecap="round"><path d="M100 116v60m350-61v59"/></g>
+<g transform="translate(172 10)">
+<path d="M3 174v-44q0-31 31-39h39q35 7 39 38v45Z" fill="#557e82"/>
+<path d="M26 56q-1-28 27-32 25-3 32 27l-1 14-13 10H32Z" fill="#4b6269"/>
+<circle cx="56" cy="63" r="29" fill="#e7c29b"/>
+<path d="M29 60q-4-31 21-36 22-5 35 18l-19-8q-13 18-31 18Z" fill="#4b6269"/>
+<path d="M46 90v17q11 13 22 0V88" fill="#e7c29b"/>
+<path d="M67 66l1 8" stroke="#ad806a" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="69" cy="61" r="2.2" fill="#375b67"/><path d="M64 79q7 5 13-1" stroke="#946e5f" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+<path d="M24 122q-7 24 13 35m56-40q24 20 56 31" stroke="#e7c29b" stroke-width="15" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="translate(302 53)">
+  <path d="M5 131v-34q0-22 29-27h19q29 5 30 31v30Z" fill="#d7a48c"/>
+  <circle cx="42" cy="46" r="24" fill="#ecc9a3"/>
+  <path d="M19 42q-4-25 20-29 21-3 30 22L51 26q-13 10-32 16Z" fill="#496267"/>
+  <path d="M35 67v10q8 8 15 0V67" fill="#ecc9a3"/>
+  <circle cx="34" cy="44" r="2" fill="#375b67"/><path d="M30 53q6 4 11 0" stroke="#a77a67" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M17 101q-13 7-26 4m75-6q15 8 15 18" stroke="#ecc9a3" stroke-width="10" stroke-linecap="round" fill="none"/>
+</g>
+
+    </svg>

@@ -447,6 +447,7 @@ window.RIO_COURSES.A2.lessons[3] = {
     }
   ],
   "joke": {
+    "image": "assets/jokes/a2-03.svg",
     "lines": [
       [
         "Торт для меня?",

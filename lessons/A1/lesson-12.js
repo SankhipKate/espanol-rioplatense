@@ -351,6 +351,7 @@ window.RIO_LESSONS[12] = {
     }
   ],
   "joke": {
+    "image": "assets/jokes/a1-12.svg",
     "lines": [
       [
         "Что делает корова с закрытыми глазами?",

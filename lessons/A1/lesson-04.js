@@ -361,6 +361,7 @@ window.RIO_LESSONS[4] = {
     }
   ],
   "joke": {
+    "image": "assets/jokes/a1-04.svg",
     "lines": [
       [
         "Где ты живёшь?",

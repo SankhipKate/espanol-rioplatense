@@ -126,8 +126,15 @@ addEventListener("resize",alignGenderTables);
 function openLessonSection(event,number,id){if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();go(number);if(id)requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}))}
 function joke(){
   const lines=lesson.joke.lines.slice(0,count).map((line,i)=>{const ru=line.length===3?line[1]:line[0],sp=line.length===3?line[2]:line[1];return '<div class="joke-line"><button class="joke-ru" onclick="reveal('+i+')">'+ru+'</button><span class="translation" id="joke-'+i+'" '+(revealed[i]?'':'hidden')+'>'+es(sp)+'</span></div>'}).join('');
-  const dict=dictionary(lesson.jokeDictionary||lesson.dictionary||[],!!lesson.jokeDictionary);
-  const source=lesson.joke.source||'';const sourceLine=/^https?:\/\//.test(source)?'<p class="source"><a target="_blank" rel="noopener" href="'+source+'">Источник</a></p>':source?'<p class="source">'+source+'</p>':'';return card('Анекдот','<div class="joke-layout'+($('level').value==='A1'&&(unit===5||unit===8)?' joke-roomy':'')+'"><div>'+(lesson.joke.intro?'<p class="joke-context">'+lesson.joke.intro+'</p>':'')+'<p>Сначала переведи фразу вслух, затем нажми на неё, чтобы проверить себя.</p><div class="joke-lines">'+lines+'</div>'+(lesson.joke.explanation&&lesson.joke.lines.every((_,i)=>revealed[i])?'<p class="usage-note">'+lesson.joke.explanation+'</p>':'')+(count===lesson.joke.lines.length?'<button class="small-button" onclick="count=1;revealed=[];render()">Сначала</button>':'')+sourceLine+'</div><aside>'+card('Словарь',dict)+'</aside></div>');
+  const words=lesson.jokeDictionary||lesson.dictionary||[];
+  const dict=words.length?'<section class="joke-dictionary" aria-label="Словарь"><h2>Словарь</h2><div class="joke-dictionary-scroll">'+dictionary(words,!!lesson.jokeDictionary)+'</div></section>':'';
+  const illustration=lesson.joke.image?'<figure class="joke-illustration"><img src="'+lesson.joke.image+'" alt="" width="550" height="200"></figure>':'';
+  const source=lesson.joke.source||'';
+  const sourceLine=/^https?:\/\//.test(source)?'<p class="source"><a target="_blank" rel="noopener" href="'+source+'">Источник</a></p>':source?'<p class="source">'+source+'</p>':'';
+  const intro=(lesson.joke.intro?'<p class="joke-context">'+lesson.joke.intro+'</p>':'')+'<p class="joke-instruction">Сначала переведи фразу вслух, затем нажми на неё, чтобы проверить себя.</p>';
+  const explanation=lesson.joke.explanation&&lesson.joke.lines.every((_,i)=>revealed[i])?'<p class="usage-note">'+lesson.joke.explanation+'</p>':'';
+  const reset=count===lesson.joke.lines.length?'<button class="small-button" onclick="count=1;revealed=[];render()">Сначала</button>':'';
+  return card('Анекдот',intro+'<div class="joke-layout'+(words.length?'':' joke-without-dictionary')+'"><div class="joke-content">'+illustration+'<div class="joke-lines">'+lines+'</div>'+explanation+'</div>'+dict+'</div><div class="joke-actions">'+reset+sourceLine+'</div>','joke-page');
 }
 function reveal(i){if(!revealed[i]){revealed[i]=true;count=Math.min(count+1,lesson.joke.lines.length);render()}}
 function toggleHelp(force){const panel=$('help'),open=typeof force==='boolean'?force:panel.hidden;panel.hidden=!open;$('help-toggle').setAttribute('aria-expanded',String(open));}
@@ -386,6 +393,16 @@ function renderTaskHelp(){
     (title?'<h4>'+title.innerHTML+'</h4>':'')+(example?.outerHTML||'')+'</section>':'')
     +(words.length?'<section><h4>Слова</h4>'+dictionary(words)+'</section>':'')
     +'<div class="task-help-answer"><button type="button" id="task-help-answer-toggle" aria-controls="task-help-answer-text" aria-expanded="false" onclick="toggleTaskHelpAnswer()">Показать ответ</button><p id="task-help-answer-text" hidden></p></div>';
+  // Reference tables in hints must not inherit two-column widths. Let the
+  // individual table scroll on very narrow panels without shrinking words.
+  for(const table of body.querySelectorAll('table')){
+    const wrap=document.createElement('div');
+    wrap.className='hint-table-scroll';
+    wrap.setAttribute('tabindex','0');
+    wrap.setAttribute('role','region');
+    wrap.setAttribute('aria-label','Таблица подсказки');
+    table.before(wrap);wrap.append(table);
+  }
   panel.scrollTop=0;
 }
 function toggleTaskHelp(force,returnFocus=false){

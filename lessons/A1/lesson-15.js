@@ -519,6 +519,7 @@ window.RIO_LESSONS[15] = {
     }
   ],
   "joke": {
+    "image": "assets/jokes/a1-15.svg",
     "lines": [
       [
         "Как по-английски «собака»?",

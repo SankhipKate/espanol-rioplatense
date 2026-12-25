@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 200" role="img" aria-label="A notebook and pencil">
+    <rect width="550" height="200" fill="#d5ece4"/>
+
+<path d="M0 150Q95 121 205 145T550 150V200H0Z" fill="#a5d2c4"/>
+<ellipse cx="277" cy="175" rx="140" ry="12" fill="#82b4a7" opacity=".42"/>
+<g transform="translate(135 13) rotate(-6 139 87)">
+  <rect x="17" y="26" width="259" height="150" rx="11" fill="#547e82"/>
+  <path d="M23 21h109q10 0 14 8 5-8 15-8h105q6 0 6 6v129q0 12-10 12H158q-8 0-12 6-3-6-14-6H27q-10 0-10-11V29q0-8 6-8Z" fill="#f7f4e6"/>
+  <path d="M146 30v143" stroke="#b8cdc0" stroke-width="2" fill="none"/>
+  <g stroke="#9fbcb1" stroke-width="1.5" stroke-linecap="round">
+    <path d="M34 45h92m-92 22h92m-92 22h92m-92 22h92m-92 22h92m-92 22h92M164 45h91m-91 22h91m-91 22h91m-91 22h91m-91 22h91m-91 22h91"/>
+  </g>
+  <path d="M46 52q13-5 22 1l14-2m-36 21q12-5 25 2l34-1m-59 22q16 2 35-1" stroke="#668d86" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+</g>
+<g transform="translate(332 29) rotate(36 0 0)">
+<path d="M0 7h13v111H0Z" fill="#d3ac72"/>
+<path d="M0 7h5v111H0Z" fill="#e6c990"/>
+<rect x="0" y="0" width="13" height="16" rx="3" fill="#c99181"/>
+<path d="M0 13h13v8H0Z" fill="#557f80"/>
+<path d="M0 118h13l-6.5 23Z" fill="#e4c8a1"/>
+<path d="M4.5 134h4l-2 7Z" fill="#375b67"/>
+</g>
+<g fill="#edf7ed" opacity=".75"><circle cx="54" cy="45" r="22"/><circle cx="506" cy="42" r="15"/></g>
+
+    </svg>

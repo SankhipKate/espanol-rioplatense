@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 200" role="img" aria-label="Two balloons over a desert">
+    <rect width="550" height="200" fill="#d5ece4"/>
+
+<rect width="550" height="200" fill="#deeddf"/>
+<circle cx="283" cy="49" r="31" fill="#f3e4bb"/>
+<path d="M0 123Q70 72 156 118T290 119T431 121T550 109V200H0Z" fill="#d8c8a6"/>
+<path d="M0 157q96-54 205-7t182-5q86-42 163-6v61H0Z" fill="#bfb59a"/>
+<path d="M0 180q87-34 168-7t182-9q101-32 200 8v28H0Z" fill="#d0bd9b"/>
+<g fill="none" stroke="#e8dbb9" stroke-width="2" opacity=".9"><path d="M30 166q67-26 124-9m261 21q58-15 96-3m-282 16q58 10 113-7"/></g>
+<g transform="translate(212 51) rotate(-12)"><path d="M0 43c12 18-6 36 9 51" stroke="#5e8a89" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M0-33C-33-33-44-8-35 14-29 30-10 43 0 45 10 43 29 30 35 14 44-8 33-33 0-33Z" fill="#55958c"/><path d="M-15-23q-17 9-13 24" stroke="#8dc8b7" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M0 43l-6 7h12Z" fill="#426e70"/></g>
+<g transform="translate(335 61) rotate(13)"><path d="M0 42q-13 21-9 37t-7 24" stroke="#9c796b" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M0-33C-33-33-44-8-35 14-29 30-10 43 0 45 10 43 29 30 35 14 44-8 33-33 0-33Z" fill="#d49684"/><path d="M-15-23q-17 9-13 24" stroke="#ecc1aa" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M0 43l-6 7h12Z" fill="#b57c6f"/></g>
+<g fill="none" stroke="#a2c8b8" stroke-width="2" stroke-linecap="round"><path d="M82 46q12-6 26-1m-9 10q16-6 29-1M438 43q13-6 27-1m-10 10q16-6 30-2"/></g>
+
+    </svg>
