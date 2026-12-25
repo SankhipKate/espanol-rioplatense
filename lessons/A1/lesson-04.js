@@ -9,6 +9,7 @@ window.RIO_LESSONS[4] = {
   "pcicUrl": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm#911",
   "pcicLabel": "Настоящее время глагола vivir — Plan Curricular del Instituto Cervantes, A1",
   "objective": "Спросить, где человек живёт, назвать место жительства и адрес, спрягать vivir в настоящем времени.",
+  "estimatedDuration": "25–35 минут",
   "dialogueTitle": "Где ты живёшь?",
   "dialogue": [
     [
@@ -443,7 +444,7 @@ window.RIO_LESSONS[4] = {
     },
     {
       "title": "Откуда ты и где ты живёшь?",
-      "html": "<p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район. <small class=\"conjugation-mark\" aria-label=\"A1-04-07, A1-04-08, A1-04-09, A1-04-10, A1-04-11, A1-04-14\">07–11, 14</small></p>"
+      "html": "<p>Сравни:</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button><br><span class=\"ru\">вопрос о происхождении.</span></p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button><br><span class=\"ru\">вопрос о месте жительства.</span></p><p>После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район. <small class=\"conjugation-mark\" aria-label=\"A1-04-07, A1-04-08, A1-04-09, A1-04-10, A1-04-11, A1-04-14\">07–11, 14</small></p>"
     },
     {
       "title": "Адрес",
@@ -488,7 +489,7 @@ window.RIO_LESSONS[4] = {
     },
     "examples": [
       [
-        5,
+        7,
         "Артикли",
         [
           "el"
@@ -527,11 +528,11 @@ window.RIO_LESSONS[4] = {
       "words": []
     },
     "A1-04-08": {
-      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p>Сравни:</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button><br><span class=\"ru\">вопрос о происхождении.</span></p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button><br><span class=\"ru\">вопрос о месте жительства.</span></p><p>После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
       "words": []
     },
     "A1-04-09": {
-      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p>Сравни:</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button><br><span class=\"ru\">вопрос о происхождении.</span></p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button><br><span class=\"ru\">вопрос о месте жительства.</span></p><p>После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
       "words": [
         [
           "посёлок",
@@ -540,7 +541,7 @@ window.RIO_LESSONS[4] = {
       ]
     },
     "A1-04-10": {
-      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p>Сравни:</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button><br><span class=\"ru\">вопрос о происхождении.</span></p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button><br><span class=\"ru\">вопрос о месте жительства.</span></p><p>После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
       "words": [
         [
           "за городом, сельская местность",
@@ -549,11 +550,11 @@ window.RIO_LESSONS[4] = {
       ]
     },
     "A1-04-11": {
-      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p>Сравни:</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button><br><span class=\"ru\">вопрос о происхождении.</span></p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button><br><span class=\"ru\">вопрос о месте жительства.</span></p><p>После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
       "words": []
     },
     "A1-04-14": {
-      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — вопрос о происхождении. <button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> — вопрос о месте жительства. После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
+      "ruleHtml": "<h4>Откуда ты и где ты живёшь?</h4><p>Сравни:</p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿De dónde sos?</button><br><span class=\"ru\">вопрос о происхождении.</span></p><p class=\"study-example\"><button class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button><br><span class=\"ru\">вопрос о месте жительства.</span></p><p>После <button class=\"es\" lang=\"es-AR\">vivo en</button> назови страну, город или район.</p><table class=\"reference-table\"><tr><th>Местоимение</th><th>Форма</th></tr><tr><td>yo</td><td><button class=\"es\" lang=\"es-AR\">vivo</button></td></tr><tr><td>vos</td><td><button class=\"es\" lang=\"es-AR\">vivís</button></td></tr><tr><td>él / ella / usted</td><td><button class=\"es\" lang=\"es-AR\">vive</button></td></tr><tr><td>nosotros / nosotras</td><td><button class=\"es\" lang=\"es-AR\">vivimos</button></td></tr><tr><td>ellos / ellas / ustedes</td><td><button class=\"es\" lang=\"es-AR\">viven</button></td></tr></table>",
       "words": [
         [
           "центр",
@@ -626,3 +627,54 @@ window.RIO_LESSONS[4] = {
     }
   }
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[4];
+  const variants={
+  "11": {
+    "add": [
+      "La dirección es calle Florida 240, piso 3, departamento B.",
+      "La dirección es Florida 240, piso 3, depto. B.",
+      "Calle Florida, número 240, tercer piso, departamento B."
+    ],
+    "remove": []
+  },
+  "12": {
+    "add": [
+      "Es 1005.",
+      "Es el 1005.",
+      "Mi código postal es 1005."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[4].verbForms = [
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["vivir","жить",["vivo","vivís","vive","vivimos","viven"]]
+];
+window.RIO_LESSONS[4].verbFormContexts = [
+  ["Где ты живёшь?","¿de dónde sos?",["sos"]],
+  ["Где ты живёшь?","soy de rosario.",["soy"]],
+  ["Где ты живёшь?","¿y dónde vivís?",["vivís"]],
+  ["Где ты живёшь?","vivo en buenos aires.",["vivo"]],
+  ["Откуда ты и где ты живёшь?","¿de dónde sos?",["sos"]],
+  ["Откуда ты и где ты живёшь?","¿dónde vivís?",["vivís"]],
+  ["Откуда ты и где ты живёшь?","vivo en",["vivo"]],
+  ["Примеры","vivo en baguio.",["vivo"]],
+  ["Примеры","¿vivís en palermo?",["vivís"]],
+  ["Примеры","ella vive en rosario.",["vive"]],
+  ["Примеры","vivimos en argentina.",["vivimos"]],
+  ["Примеры","¿ustedes viven en el centro?",["viven"]],
+  ["Когда нужны местоимения","vivo en rosario.",["vivo"]],
+  ["Когда нужны местоимения","yo vivo en rosario, pero vos vivís en córdoba.",["vivo","vivís"]],
+  ["Когда нужны местоимения","ella vive en rosario, pero él vive en córdoba.",["vive"]],
+  ["Когда нужны местоимения","vive",["vive"]],
+  ["Когда нужны местоимения","viven",["viven"]]
+];

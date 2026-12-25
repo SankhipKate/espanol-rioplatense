@@ -23,6 +23,7 @@ window.RIO_LESSONS[3] = {
   pcicUrl:'https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm#3.1.5',
   pcicLabel:'Национальность и место происхождения — Plan Curricular del Instituto Cervantes, A1',
   objective:'Спросить, откуда человек, назвать страну и свою национальность, а также различить название страны, национальности и языка.',
+  estimatedDuration: "20–25 минут",
   dialogueTitle:'Откуда ты?',
   dialogue:[
     ['Лола','Buen día. ¿De dónde sos?','Доброе утро. Ты откуда?'],
@@ -35,7 +36,7 @@ window.RIO_LESSONS[3] = {
   ],
   sections:[
     {title:'Страна, национальность и язык',html:distinction03},
-    {title:'Как сказать, откуда ты',html:'<p>Названия большинства стран в этой модели употребляются без артикля: '+es03('de Rusia')+', '+es03('de Argentina')+'.</p><p>Чтобы спросить о происхождении, скажи '+es03('¿De dónde sos?')+' — «Ты откуда?». Название страны ставится после '+es03('soy de')+': '+es03('Soy de Rusia.')+' — «Я из России».</p><p>Чтобы назвать национальность, используй знакомый глагол '+es03('ser')+' и прилагательное: '+es03('Soy rusa.')+' — «Я русская»; '+es03('Soy argentino.')+' — «Я аргентинец». В вопросе о другом человеке и в ответе о нём используй уже знакомую форму '+es03('es')+': '+es03('¿De dónde es Micaela?')+' — «Откуда Микаэла?»; '+es03('Es de Argentina.')+' — «Она из Аргентины».</p>'}
+    {title:'Как сказать, откуда ты',html:'<p>Названия большинства стран в этой модели употребляются без артикля: '+es03('de Rusia')+', '+es03('de Argentina')+'.</p><!-- country-examples --><p>Чтобы спросить о происхождении, скажи:</p><p class="study-example">'+es03('¿De dónde sos?')+'<br><span class="ru">«Ты откуда?»</span></p><p>Название страны ставится после '+es03('soy de')+':</p><p class="study-example">'+es03('Soy de Rusia.')+'<br><span class="ru">«Я из России».</span></p><!-- nationality-examples --><p>Чтобы назвать национальность, используй знакомый глагол '+es03('ser')+' и прилагательное:</p><p class="study-example">'+es03('Soy rusa.')+'<br><span class="ru">«Я русская»</span></p><p class="study-example">'+es03('Soy argentino.')+'<br><span class="ru">«Я аргентинец».</span></p><p>В вопросе о другом человеке и в ответе о нём используй уже знакомую форму '+es03('es')+':</p><p class="study-example">'+es03('¿De dónde es Micaela?')+'<br><span class="ru">«Откуда Микаэла?»</span></p><p class="study-example">'+es03('Es de Argentina.')+'<br><span class="ru">«Она из Аргентины».</span></p>'}
   ],
   examples:[
     ['¿De dónde es Paula?','Откуда Паула?'],
@@ -92,7 +93,7 @@ l.tasks[9].accepted=[...new Set([...(l.tasks[9].accepted||[]),...["De dónde ust
 l.tasks[10].accepted=[...new Set([...(l.tasks[10].accepted||[]),...["Nosotros somos de Argentina", "Nosotras somos de Argentina"]])];
 }
 
-window.RIO_LESSONS[3].footnotes={"sections":{"0":[[21,"Согласование прилагательных",["argentino / argentina","ruso / rusa","argentino","argentina","ruso","rusa"]]],"1":[[5,"Артикли",["de Rusia","de Argentina"]],[21,"Согласование прилагательных",["rusa","argentino"]]]}};
+window.RIO_LESSONS[3].footnotes={"sections":{"0":[[21,"Согласование прилагательных",["argentino / argentina","ruso / rusa","argentino","argentina","ruso","rusa"]]],"1":[[7,"Артикли",["de Rusia","de Argentina"]],[21,"Согласование прилагательных",["rusa","argentino"]]]}};
 
 
 window.RIO_LESSONS[3].tasks[3].accepted = [...(window.RIO_LESSONS[3].tasks[3].accepted || []), "Paula, ¿de dónde sos vos?"];
@@ -120,7 +121,7 @@ window.RIO_LESSONS[3].tasks[3].accepted = [...(window.RIO_LESSONS[3].tasks[3].ac
   l.taskHelp=hints;
 
   const available=[...l.practiceVocabulary,...l.practiceHints];
-  const paras=l.sections[1].html.match(/<p>[\s\S]*?<\/p>/g);
+  const paras=l.sections[1].html.split(/<!-- (?:country|nationality)-examples -->/);
   const ruleCountry=paras[0]+paras[1],ruleNationality=paras[2];
   const distinction=l.sections[0].html;
   add(1,paras[1]);
@@ -143,6 +144,65 @@ window.RIO_LESSONS[3].tasks[3].accepted = [...(window.RIO_LESSONS[3].tasks[3].ac
     exampleRows:{1:ids(5),2:ids(8),3:ids(9),4:ids(10),5:ids(11)},
     vocabularyRows:{'español':ids(12),'país':ids(13),'nacionalidad':ids(14),'idioma':ids(15)}
   };
-  l.sections[1].html=l.sections[1].html.replace(paras[1],paras[1].replace('</p>',mark(4)+'</p>'));
+  l.sections[1].html=l.sections[1].html.replace(paras[1],paras[1].replace(/<\/p>$/,mark(4)+'</p>'));
 
 }
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[3];
+  const variants={
+  "2": {
+    "add": [
+      "Soy de la Argentina.",
+      "Yo soy de la Argentina."
+    ],
+    "remove": []
+  },
+  "10": {
+    "add": [
+      "Somos de la Argentina.",
+      "Nosotros somos de la Argentina.",
+      "Nosotras somos de la Argentina."
+    ],
+    "remove": []
+  },
+  "14": {
+    "add": [
+      "¿Vos en qué idioma hablás?"
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[3].verbForms = [
+  ["ser","быть, являться",["soy","sos","es","somos","son"]]
+];
+window.RIO_LESSONS[3].verbFormContexts = [
+  ["Откуда ты?","buen día. ¿de dónde sos?",["sos"]],
+  ["Откуда ты?","soy de rusia. ¿y vos?",["soy"]],
+  ["Откуда ты?","soy de argentina.",["soy"]],
+  ["Откуда ты?","¿sos argentina?",["sos"]],
+  ["Откуда ты?","sí, soy argentina.",["soy"]],
+  ["Откуда ты?","es ruso.",["es"]],
+  ["Как сказать, откуда ты","¿de dónde sos?",["sos"]],
+  ["Как сказать, откуда ты","soy de",["soy"]],
+  ["Как сказать, откуда ты","soy de rusia.",["soy"]],
+  ["Как сказать, откуда ты","soy rusa.",["soy"]],
+  ["Как сказать, откуда ты","soy argentino.",["soy"]],
+  ["Как сказать, откуда ты","es",["es"]],
+  ["Как сказать, откуда ты","¿de dónde es micaela?",["es"]],
+  ["Как сказать, откуда ты","es de argentina.",["es"]],
+  ["Примеры","¿de dónde es paula?",["es"]],
+  ["Примеры","es de rusia.",["es"]],
+  ["Примеры","paula es rusa.",["es"]],
+  ["Примеры","tomás es argentino.",["es"]],
+  ["Примеры","¿de dónde son?",["son"]],
+  ["Примеры","somos de argentina.",["somos"]],
+  ["Словарь","¿de dónde sos?",["sos"]]
+];

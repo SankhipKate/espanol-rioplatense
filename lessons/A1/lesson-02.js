@@ -58,6 +58,7 @@ window.RIO_LESSONS[2] = {
   pcicUrl:'https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/04_ortografia_inventario_a1-a2.htm#11',
   pcicLabel:'Алфавит и написание букв — Plan Curricular del Instituto Cervantes, A1',
   objective:'Узнать названия букв, попросить собеседника произнести имя по буквам и назвать по буквам своё имя или фамилию.',
+  estimatedDuration: "25–35 минут",
   dialogueTitle:'Записываем имя',
   dialogue:[
     ['Лола','Buen día. Me llamo Lola.','Доброе утро. Меня зовут Лола.'],
@@ -135,7 +136,7 @@ l.tasks[12].accepted=[...new Set([...(l.tasks[12].accepted||[]),...["Ve"]])];
 l.tasks[20].accepted=[...new Set([...(l.tasks[20].accepted||[]),...["Sí, es una tilde", "Sí, es tilde"]])];
 }
 
-window.RIO_LESSONS[2].footnotes={"dialogue":[[17,"Возвратные глаголы",["Me llamo"]],[9,"Притяжательные слова",["tu"]]],"examples":[[9,"Притяжательные слова",["Mi"]],[10,"Спряжение tener",["tiene"]],[5,"Артикли",["la"]]]};
+window.RIO_LESSONS[2].footnotes={"dialogue":[[17,"Возвратные глаголы",["Me llamo"]],[9,"Притяжательные слова",["tu"]]],"examples":[[9,"Притяжательные слова",["Mi"]],[10,"Спряжение tener",["tiene"]],[7,"Артикли",["la"]]]};
 
 
 window.RIO_LESSONS[2].tasks[9].accepted = [...(window.RIO_LESSONS[2].tasks[9].accepted || []), "Es un nombre."];
@@ -197,3 +198,50 @@ window.RIO_LESSONS[2].tasks[9].accepted = [...(window.RIO_LESSONS[2].tasks[9].ac
   });
 
 }
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[2];
+  const variants={
+  "2": {
+    "add": [
+      "¿Cómo se escribe tu nombre?"
+    ],
+    "remove": []
+  },
+  "9": {
+    "add": [
+      "Hugo es nombre.",
+      "Es nombre."
+    ],
+    "remove": []
+  },
+  "20": {
+    "add": [
+      "Sí, tiene tilde."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[2].verbForms = [
+  ["llamarse","зваться",["me llamo","te llamás","se llama","nos llamamos","se llaman"]],
+  ["escribir","писать",["escribo","escribís","escribe","escribimos","escriben"]],
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["tener","иметь",["tengo","tenés","tiene","tenemos","tienen"]]
+];
+window.RIO_LESSONS[2].verbFormContexts = [
+  ["Записываем имя","buen día. me llamo lola.",["llamo"]],
+  ["Записываем имя","¿cómo se escribe lola?",["escribe"]],
+  ["Примеры","¿cómo se escribe hugo?",["escribe"]],
+  ["Примеры","se escribe con hache.",["escribe"]],
+  ["Примеры","mi apellido es sol.",["es"]],
+  ["Примеры","maría tiene tilde en la i.",["tiene"]],
+  ["Словарь","¿cómo se escribe?",["escribe"]],
+  ["Словарь","se escribe…",["escribe"]]
+];

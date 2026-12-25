@@ -586,3 +586,157 @@ window.RIO_LESSONS[14] = {
     ]
   ]
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[14];
+  const variants={
+  "6": {
+    "add": [
+      "Hago los ejercicios de la página número veinte.",
+      "Yo hago los ejercicios de la página número veinte.",
+      "Hago los ejercicios de la página número 20.",
+      "Yo hago los ejercicios de la página número 20."
+    ],
+    "remove": []
+  },
+  "7": {
+    "add": [
+      "Hacemos la actividad de la tercera lección.",
+      "Hacemos una actividad de la tercera lección.",
+      "Nosotros hacemos la actividad de la tercera lección.",
+      "Nosotras hacemos la actividad de la tercera lección.",
+      "Nosotros hacemos una actividad de la tercera lección.",
+      "Nosotras hacemos una actividad de la tercera lección."
+    ],
+    "remove": []
+  },
+  "9": {
+    "add": [
+      "Mis compañeros ponen en la mesa libros.",
+      "Mis compañeras ponen en la mesa libros.",
+      "Mis compañeras ponen en la mesa los libros.",
+      "Ponen en la mesa los libros mis compañeros.",
+      "Ponen en la mesa los libros mis compañeras.",
+      "Ponen los libros en la mesa mis compañeras."
+    ],
+    "remove": []
+  },
+  "12": {
+    "add": [
+      "Yo traigo a clase lápices.",
+      "Yo traigo a clase los lápices."
+    ],
+    "remove": []
+  },
+  "15": {
+    "add": [
+      "¿Tus compañeros vienen a la clase de español?",
+      "¿Tus compañeras vienen a la clase de español?",
+      "¿Vienen tus compañeros a la clase de español?",
+      "¿Vienen tus compañeras a la clase de español?"
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[14].verbForms = [
+  ["querer","хотеть",["quiero","querés","quiere","queremos","quieren"]],
+  ["pedir","просить, заказывать",["pido","pedís","pide","pedimos","piden"],"pidiendo"],
+  ["poder","мочь",["puedo","podés","puede","podemos","pueden"]],
+  ["jugar","играть",["juego","jugás","juega","jugamos","juegan"]],
+  ["hacer","делать",["hago","hacés","hace","hacemos","hacen"],"haciendo"],
+  ["poner","класть, ставить",["pongo","ponés","pone","ponemos","ponen"]],
+  ["salir","выходить",["salgo","salís","sale","salimos","salen"]],
+  ["traer","приносить",["traigo","traés","trae","traemos","traen"]],
+  ["tener","иметь",["tengo","tenés","tiene","tenemos","tienen"]],
+  ["venir","приходить, приезжать",["vengo","venís","viene","venimos","vienen"]],
+  ["decir","говорить, сказать",["digo","decís","dice","decimos","dicen"]],
+  ["adquirir","приобретать",["adquiero","adquirís","adquiere","adquirimos","adquieren"]],
+  ["oír","слышать",["oigo","oís","oye","oímos","oyen"]],
+  ["conocer","знать, быть знакомым",["conozco","conocés","conoce","conocemos","conocen"]],
+  ["traducir","переводить",["traduzco","traducís","traduce","traducimos","traducen"]],
+  ["construir","строить",["construyo","construís","construye","construimos","construyen"]],
+  ["enviar","отправлять",["envío","enviás","envía","enviamos","envían"]],
+  ["actuar","действовать, выступать",["actúo","actuás","actúa","actuamos","actúan"]],
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["haber","вспомогательный глагол",["he","has","ha","hemos","han"]],
+  ["estar","быть, находиться",["estoy","estás","está","estamos","están"]],
+  ["ver","видеть, смотреть",["veo","ves","ve","vemos","ven"]],
+  ["ir","идти, ехать",["voy","vas","va","vamos","van"]],
+  ["saber","знать, уметь",["sé","sabés","sabe","sabemos","saben"]],
+  ["dar","давать",["doy","das","da","damos","dan"]],
+  ["proteger","защищать",["protejo","protegés","protege","protegemos","protegen"]],
+  ["vencer","побеждать",["venzo","vencés","vence","vencemos","vencen"]],
+  ["distinguir","различать",["distingo","distinguís","distingue","distinguimos","distinguen"]]
+];
+window.RIO_LESSONS[14].verbFormContexts = [
+  ["Диалог. На занятиях испанским","¿hacés la tarea en casa?",["hacés"]],
+  ["Диалог. На занятиях испанским","sí. hoy hago los ejercicios de la lección dos.",["hago"]],
+  ["Диалог. На занятиях испанским","¿traés las fotocopias a clase?",["traés"]],
+  ["Диалог. На занятиях испанским","sí, y también traigo el libro.",["traigo"]],
+  ["Виды неправильного спряжения в настоящем времени","quiero",["quiero"]],
+  ["Виды неправильного спряжения в настоящем времени","pido",["pido"]],
+  ["Виды неправильного спряжения в настоящем времени","puedo",["puedo"]],
+  ["Виды неправильного спряжения в настоящем времени","juego",["juego"]],
+  ["Виды неправильного спряжения в настоящем времени","adquiero",["adquiero"]],
+  ["Виды неправильного спряжения в настоящем времени","hago",["hago"]],
+  ["Виды неправильного спряжения в настоящем времени","pongo",["pongo"]],
+  ["Виды неправильного спряжения в настоящем времени","salgo",["salgo"]],
+  ["Виды неправильного спряжения в настоящем времени","traigo",["traigo"]],
+  ["Виды неправильного спряжения в настоящем времени","tengo",["tengo"]],
+  ["Виды неправильного спряжения в настоящем времени","tiene",["tiene"]],
+  ["Виды неправильного спряжения в настоящем времени","vengo",["vengo"]],
+  ["Виды неправильного спряжения в настоящем времени","viene",["viene"]],
+  ["Виды неправильного спряжения в настоящем времени","digo",["digo"]],
+  ["Виды неправильного спряжения в настоящем времени","dice",["dice"]],
+  ["Виды неправильного спряжения в настоящем времени","oigo",["oigo"]],
+  ["Виды неправильного спряжения в настоящем времени","oye",["oye"]],
+  ["Виды неправильного спряжения в настоящем времени","conozco",["conozco"]],
+  ["Виды неправильного спряжения в настоящем времени","traduzco",["traduzco"]],
+  ["Виды неправильного спряжения в настоящем времени","construyo",["construyo"]],
+  ["Виды неправильного спряжения в настоящем времени","construye",["construye"]],
+  ["Виды неправильного спряжения в настоящем времени","envío",["envío"]],
+  ["Виды неправильного спряжения в настоящем времени","actúo",["actúo"]],
+  ["Виды неправильного спряжения в настоящем времени","soy",["soy"]],
+  ["Виды неправильного спряжения в настоящем времени","sos",["sos"]],
+  ["Виды неправильного спряжения в настоящем времени","es",["es"]],
+  ["Виды неправильного спряжения в настоящем времени","estoy",["estoy"]],
+  ["Виды неправильного спряжения в настоящем времени","estás",["estás"]],
+  ["Виды неправильного спряжения в настоящем времени","está",["está"]],
+  ["Виды неправильного спряжения в настоящем времени","veo",["veo"]],
+  ["Виды неправильного спряжения в настоящем времени","ves",["ves"]],
+  ["Виды неправильного спряжения в настоящем времени","ve",["ve"]],
+  ["Виды неправильного спряжения в настоящем времени","voy",["voy"]],
+  ["Виды неправильного спряжения в настоящем времени","vas",["vas"]],
+  ["Виды неправильного спряжения в настоящем времени","va",["va"]],
+  ["Виды неправильного спряжения в настоящем времени","sé",["sé"]],
+  ["Виды неправильного спряжения в настоящем времени","sabés",["sabés"]],
+  ["Виды неправильного спряжения в настоящем времени","sabe",["sabe"]],
+  ["Виды неправильного спряжения в настоящем времени","doy",["doy"]],
+  ["Виды неправильного спряжения в настоящем времени","das",["das"]],
+  ["Виды неправильного спряжения в настоящем времени","da",["da"]],
+  ["Виды неправильного спряжения в настоящем времени","he",["he"]],
+  ["Виды неправильного спряжения в настоящем времени","has",["has"]],
+  ["Виды неправильного спряжения в настоящем времени","ha",["ha"]],
+  ["Виды неправильного спряжения в настоящем времени","protejo",["protejo"]],
+  ["Виды неправильного спряжения в настоящем времени","venzo",["venzo"]],
+  ["Виды неправильного спряжения в настоящем времени","distingo",["distingo"]],
+  ["Примеры","hago la tarea de español.",["hago"]],
+  ["Примеры","los chicos hacen una actividad en clase.",["hacen"]],
+  ["Примеры","pongo una lapicera en la mesa.",["pongo"]],
+  ["Примеры","ponemos el mapa en el pizarrón.",["ponemos"]],
+  ["Примеры","salgo de casa.",["salgo"]],
+  ["Примеры","mi hermana sale del trabajo.",["sale"]],
+  ["Примеры","traigo una fotocopia de la página veinte.",["traigo"]],
+  ["Примеры","¿traés tu computadora a clase?",["traés"]],
+  ["Примеры","vengo de la oficina.",["vengo"]],
+  ["Примеры","lola viene a clase los lunes.",["viene"]],
+  ["Примеры","digo «hasta mañana».",["digo"]],
+  ["Примеры","la profesora dice «página doce».",["dice"]]
+];

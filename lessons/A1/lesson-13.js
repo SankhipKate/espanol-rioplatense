@@ -542,3 +542,60 @@ window.RIO_LESSONS[13] = {
     ]
   ]
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[13];
+  const variants={
+  "7": {
+    "add": [
+      "Él hoy no puede jugar al fútbol.",
+      "Él hoy no puede jugar fútbol."
+    ],
+    "remove": []
+  },
+  "11": {
+    "add": [
+      "Yo juego en casa con mi hija.",
+      "En casa yo juego con mi hija.",
+      "Yo en casa juego con mi hija."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[13].verbForms = [
+  ["querer","хотеть",["quiero","querés","quiere","queremos","quieren"]],
+  ["pedir","просить, заказывать",["pido","pedís","pide","pedimos","piden"],"pidiendo"],
+  ["poder","мочь",["puedo","podés","puede","podemos","pueden"]],
+  ["jugar","играть",["juego","jugás","juega","jugamos","juegan"]],
+  ["preferir","предпочитать",["prefiero","preferís","prefiere","preferimos","prefieren"]],
+  ["volver","возвращаться",["vuelvo","volvés","vuelve","volvemos","vuelven"]],
+  ["repetir","повторять",["repito","repetís","repite","repetimos","repiten"]]
+];
+window.RIO_LESSONS[13].verbFormContexts = [
+  ["Диалог. После матча","¿querés ver una película en casa?",["querés"]],
+  ["Диалог. После матча","ahora no puedo. juego al fútbol en el parque.",["puedo","juego"]],
+  ["Диалог. После матча","después vuelvo a casa. podemos ver la película.",["vuelvo","podemos"]],
+  ["Когда меняется гласная","quiero ver una película.",["quiero"]],
+  ["Когда меняется гласная","¿querés ver una película?",["querés"]],
+  ["Когда меняется гласная","pidiendo",["pidiendo"]],
+  ["Когда меняется гласная","querer, querés, queremos",["querés","queremos"]],
+  ["Примеры","quiero",["quiero"]],
+  ["Примеры","quiero ver el partido.",["quiero"]],
+  ["Примеры","prefiere",["prefiere"]],
+  ["Примеры","mi hermana prefiere el cine.",["prefiere"]],
+  ["Примеры","mi papá vuelve a casa.",["vuelve"]],
+  ["Примеры","no puedo ir al cine hoy.",["puedo"]],
+  ["Примеры","pido ayuda en clase.",["pido"]],
+  ["Примеры","mi profesora repite la pregunta.",["repite"]],
+  ["Примеры","mi hermana juega al fútbol en la escuela.",["juega"]],
+  ["Примеры","juego en la computadora.",["juego"]],
+  ["Примеры","¿pedís ayuda en clase?",["pedís"]],
+  ["Примеры","podemos ver la película en casa.",["podemos"]]
+];

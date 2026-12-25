@@ -10,6 +10,7 @@ window.RIO_LESSONS[6] = {
   "pcicUrl": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm#1",
   "pcicLabel": "El sustantivo: género y número — Plan Curricular del Instituto Cervantes, A1",
   "objective": "образовывать множественное число существительных и называть группы людей и предметов.",
+  "estimatedDuration": "15–25 минут",
   "dialogueTitle": "Семья Лео",
   "dialogue": [
     [
@@ -454,3 +455,19 @@ window.RIO_LESSONS[6] = {
     }
   }
 };
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[6].verbForms = [
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["vivir","жить",["vivo","vivís","vive","vivimos","viven"]]
+];
+window.RIO_LESSONS[6].verbFormContexts = [
+  ["Семья Лео","¿quién es?",["es"]],
+  ["Семья Лео","es la hermana de marta.",["es"]],
+  ["Семья Лео","son los hermanos de marta: pablo y ana.",["son"]],
+  ["Примеры","son los abuelos de lola.",["son"]],
+  ["Примеры","son las hijas de pablo.",["son"]],
+  ["Примеры","las hermanas de lola viven en rusia.",["viven"]],
+  ["Примеры","los hijos de marta son argentinos.",["son"]],
+  ["Примеры","los padres de pablo viven en el campo.",["viven"]]
+];

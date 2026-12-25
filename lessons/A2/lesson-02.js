@@ -51,7 +51,7 @@ window.RIO_COURSES.A2.lessons[2] = {
   "sections": [
     {
       "title": "Как построить вопрос",
-      "html": "<div id=\"a202-question-intro\"><p>Посмотри, где стоит предлог в утвердительном предложении.</p><p>В вопросе этот же предлог поставь в начало предложения, перед вопросительным словом.</p></div><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\" aria-label=\"Bruno vive en Buenos Aires.\">Bruno vive <strong>en</strong> Buenos Aires.</button><br><span class=\"ru\">Бруно живёт в Буэнос-Айресе.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\" aria-label=\"¿En qué ciudad vive Bruno?\">¿<strong>En qué</strong> ciudad vive Bruno?</button><br><span class=\"ru\">В каком городе живёт Бруно?</span></p><h3>О человеке, предмете или теме</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-01\"><div class=\"study-mark\"><span>A2-02-01</span></div><h4 class=\"study-heading\">С кем</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Con quién vas a estudiar?</button><br><span class=\"ru\">С кем ты собираешься заниматься?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Con mi hermana.</button><br><span class=\"ru\">С моей сестрой.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-02\"><div class=\"study-mark\"><span>A2-02-02</span></div><h4 class=\"study-heading\">Для кого, кому предназначено</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para quién escribís el mensaje?</button><br><span class=\"ru\">Для кого ты пишешь сообщение?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Para mi hermano.</button><br><span class=\"ru\">Для моего брата.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-03\"><div class=\"study-mark\"><span>A2-02-03</span></div><h4 class=\"study-heading\">Чьё</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿De quién es la lapicera?</button><br><span class=\"ru\">Чья это ручка?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">De mi papá.</button><br><span class=\"ru\">Моего папы.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-04\"><div class=\"study-mark\"><span>A2-02-04</span></div><h4 class=\"study-heading\">Кому звонишь</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién vas a llamar?</button><br><span class=\"ru\">Кому ты собираешься звонить?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">A la profesora.</button><br><span class=\"ru\">Преподавательнице.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-05\"><div class=\"study-mark\"><span>A2-02-05</span></div><h4 class=\"study-heading\">О чём</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿De qué habla tu hermano?</button><br><span class=\"ru\">О чём говорит твой брат?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Del viaje.</button><br><span class=\"ru\">О поездке.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-06\"><div class=\"study-mark\"><span>A2-02-06</span></div><h4 class=\"study-heading\">Чем, с помощью чего</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Con qué escribís?</button><br><span class=\"ru\">Чем ты пишешь?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Con una lapicera.</button><br><span class=\"ru\">Ручкой.</span></p><p><strong>Сравни:</strong></p><p><button class=\"es\" lang=\"es-AR\">¿Quién va a llamar?</button> <span class=\"ru\">— Кто собирается звонить?</span></p><p><button class=\"es\" lang=\"es-AR\">¿A quién vas a llamar?</button> <span class=\"ru\">— Кому ты собираешься звонить?</span></p><p>В выражении <button type=\"button\" class=\"es\" lang=\"es-AR\">llamar a alguien</button> перед человеком стоит <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>. В вопросе это <button type=\"button\" class=\"es\" lang=\"es-AR\">a quién</button>. В русском говорим «звонить кому», а в испанском запоминаем целиком: <button type=\"button\" class=\"es\" lang=\"es-AR\">llamar a alguien</button>.</p></div><h3>Где, откуда, куда и через что</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-07\"><div class=\"study-mark\"><span>A2-02-07</span></div><h4 class=\"study-heading\">Где</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿En dónde vivís?</button><br><span class=\"ru\">Где ты живёшь?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">En el centro.</button><br><span class=\"ru\">В центре.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-08\"><div class=\"study-mark\"><span>A2-02-08</span></div><h4 class=\"study-heading\">Откуда</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿De dónde sos?</button><br><span class=\"ru\">Ты откуда?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">De Rosario.</button><br><span class=\"ru\">Из Росарио.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-09\"><div class=\"study-mark\"><span>A2-02-09</span></div><h4 class=\"study-heading\">Куда</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Adónde vas?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿A dónde vas?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vas?</button><br><span class=\"ru\">Куда ты идёшь?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Al centro.</button><br><span class=\"ru\">В центр.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-10\"><div class=\"study-mark\"><span>A2-02-10</span></div><h4 class=\"study-heading\">Через что, каким путём</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Por dónde entramos?</button><br><span class=\"ru\">Как нам зайти?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Por la entrada principal.</button><br><span class=\"ru\">Через главный вход.</span></p><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Adónde</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a dónde</button> означают одно и то же. С глаголом движения <button type=\"button\" class=\"es\" lang=\"es-AR\">dónde</button> тоже может означать «куда». Для места без движения подходят <button type=\"button\" class=\"es\" lang=\"es-AR\">dónde</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">en dónde</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde está el restaurante?</button></p><p class=\"lesson-source-note\"><a href=\"https://www.rae.es/dpd/d%C3%B3nde\" target=\"_blank\" rel=\"noopener\">RAE: dónde</a>, <a href=\"https://www.rae.es/dpd/ad%C3%B3nde\" target=\"_blank\" rel=\"noopener\">adónde</a>.</p><p><button class=\"es\" lang=\"es-AR\">¿En qué piso está el departamento?</button> <span class=\"ru\">— На каком этаже квартира?</span></p></div><h3>Время и количество</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-11\"><div class=\"study-mark\"><span>A2-02-11</span></div><p class=\"study-lead\">Чтобы спросить, в какие часы можно что-то сделать, используй <button type=\"button\" class=\"es\" lang=\"es-AR\">en qué horario</button>.</p><p data-task-example><button class=\"es\" lang=\"es-AR\">¿En qué horario puedo llamar?</button> <span class=\"ru\">— В какие часы можно позвонить?</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-12\"><div class=\"study-mark\"><span>A2-02-12</span></div><h4 class=\"study-heading\">В какой момент</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A qué hora empieza la clase?</button><br><span class=\"ru\">Во сколько начинается занятие?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">A las nueve.</button><br><span class=\"ru\">В девять.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-13\"><div class=\"study-mark\"><span>A2-02-13</span></div><h4 class=\"study-heading\">До какого времени</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Hasta qué hora está abierta la biblioteca?</button><br><span class=\"ru\">До скольких открыта библиотека?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Hasta las seis.</button><br><span class=\"ru\">До шести.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-14\"><div class=\"study-mark\"><span>A2-02-14</span></div><h4 class=\"study-heading\">На сколько человек</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para cuántas personas es la reserva?</button><br><span class=\"ru\">На сколько человек бронь?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Para cuatro.</button><br><span class=\"ru\">На четверых.</span></p><p><strong>Сравни:</strong></p><p><button class=\"es\" lang=\"es-AR\">¿Qué hora es?</button> <span class=\"ru\">— Который час?</span></p><p><button class=\"es\" lang=\"es-AR\">¿A qué hora empieza la clase?</button> <span class=\"ru\">— Во сколько начинается занятие?</span></p></div><h3>Причина или цель</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-15\"><div class=\"study-mark\"><span>A2-02-15</span></div><p class=\"study-lead\" data-task-example><button class=\"es\" lang=\"es-AR\">¿Por qué estudiás español?</button> <span class=\"ru\">— Почему ты изучаешь испанский?</span></p><p><button class=\"es\" lang=\"es-AR\">Porque trabajo con argentinos.</button> <span class=\"ru\">— Потому что я работаю с аргентинцами.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-16\"><div class=\"study-mark\"><span>A2-02-16</span></div><p class=\"study-lead\" data-task-example><button class=\"es\" lang=\"es-AR\">¿Para qué estudiás español?</button> <span class=\"ru\">— Зачем ты изучаешь испанский?</span></p><p><button class=\"es\" lang=\"es-AR\">Para trabajar en Argentina.</button> <span class=\"ru\">— Чтобы работать в Аргентине.</span></p><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Por qué</button> в вопросе пишется раздельно, <button type=\"button\" class=\"es\" lang=\"es-AR\">porque</button> в ответе — слитно. <button type=\"button\" class=\"es\" lang=\"es-AR\">Para qué</button> спрашивает о цели. В ответе на такой вопрос можно назвать действие: <button type=\"button\" class=\"es\" lang=\"es-AR\">para</button> + инфинитив.</p><p class=\"lesson-source-note\"><a href=\"https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm#:~:text=8.9.%20Locuciones%20adverbiales\" target=\"_blank\" rel=\"noopener\">Институт Сервантеса, §8.9</a>, <a href=\"https://www.rae.es/dpd/porque\" target=\"_blank\" rel=\"noopener\">RAE: porque</a>.</p><p>Если уже понятно, о чём речь, можно спросить короче: <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Con quién?</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para quién?</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">¿A qué hora?</button></p><p><strong>На письме:</strong> у вопросительных слов <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">quién</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">dónde</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuándo</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> есть знак ударения. Предлог его не меняет: <button type=\"button\" class=\"es\" lang=\"es-AR\">de qué</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">con quién</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">hasta cuándo</button>.</p></div>"
+      "html": "<div id=\"a202-question-intro\"><p>Посмотри, где стоит предлог в утвердительном предложении.</p><p>В вопросе этот же предлог поставь в начало предложения, перед вопросительным словом.</p></div><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\" aria-label=\"Bruno vive en Buenos Aires.\">Bruno vive <strong>en</strong> Buenos Aires.</button><br><span class=\"ru\">Бруно живёт в Буэнос-Айресе.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\" aria-label=\"¿En qué ciudad vive Bruno?\">¿<strong>En qué</strong> ciudad vive Bruno?</button><br><span class=\"ru\">В каком городе живёт Бруно?</span></p><h3>О человеке, предмете или теме</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-01\"><div class=\"study-mark\"><span>A2-02-01</span></div><h4 class=\"study-heading\">С кем</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Con quién vas a estudiar?</button><br><span class=\"ru\">С кем ты собираешься заниматься?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Con mi hermana.</button><br><span class=\"ru\">С моей сестрой.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-02\"><div class=\"study-mark\"><span>A2-02-02</span></div><h4 class=\"study-heading\">Для кого, кому предназначено</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para quién escribís el mensaje?</button><br><span class=\"ru\">Для кого ты пишешь сообщение?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Para mi hermano.</button><br><span class=\"ru\">Для моего брата.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-03\"><div class=\"study-mark\"><span>A2-02-03</span></div><h4 class=\"study-heading\">Чьё</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿De quién es la lapicera?</button><br><span class=\"ru\">Чья это ручка?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">De mi papá.</button><br><span class=\"ru\">Моего папы.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-04\"><div class=\"study-mark\"><span>A2-02-04</span></div><h4 class=\"study-heading\">Кому звонишь</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A quién vas a llamar?</button><br><span class=\"ru\">Кому ты собираешься звонить?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">A la profesora.</button><br><span class=\"ru\">Преподавательнице.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-05\"><div class=\"study-mark\"><span>A2-02-05</span></div><h4 class=\"study-heading\">О чём</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿De qué habla tu hermano?</button><br><span class=\"ru\">О чём говорит твой брат?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Del viaje.</button><br><span class=\"ru\">О поездке.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-06\"><div class=\"study-mark\"><span>A2-02-06</span></div><h4 class=\"study-heading\">Чем, с помощью чего</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Con qué escribís?</button><br><span class=\"ru\">Чем ты пишешь?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Con una lapicera.</button><br><span class=\"ru\">Ручкой.</span></p><p><strong>Сравни:</strong></p><p><button class=\"es\" lang=\"es-AR\">¿Quién va a llamar?</button><br><span class=\"ru\">Кто собирается звонить?</span></p><p><button class=\"es\" lang=\"es-AR\">¿A quién vas a llamar?</button><br><span class=\"ru\">Кому ты собираешься звонить?</span></p><p>В выражении <button type=\"button\" class=\"es\" lang=\"es-AR\">llamar a alguien</button> перед человеком стоит <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button>. В вопросе это <button type=\"button\" class=\"es\" lang=\"es-AR\">a quién</button>. В русском говорим «звонить кому», а в испанском запоминаем целиком: <button type=\"button\" class=\"es\" lang=\"es-AR\">llamar a alguien</button>.</p></div><h3>Где, откуда, куда и через что</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-07\"><div class=\"study-mark\"><span>A2-02-07</span></div><h4 class=\"study-heading\">Где</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vivís?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿En dónde vivís?</button><br><span class=\"ru\">Где ты живёшь?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">En el centro.</button><br><span class=\"ru\">В центре.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-08\"><div class=\"study-mark\"><span>A2-02-08</span></div><h4 class=\"study-heading\">Откуда</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿De dónde sos?</button><br><span class=\"ru\">Ты откуда?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">De Rosario.</button><br><span class=\"ru\">Из Росарио.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-09\"><div class=\"study-mark\"><span>A2-02-09</span></div><h4 class=\"study-heading\">Куда</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Adónde vas?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿A dónde vas?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde vas?</button><br><span class=\"ru\">Куда ты идёшь?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Al centro.</button><br><span class=\"ru\">В центр.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-10\"><div class=\"study-mark\"><span>A2-02-10</span></div><h4 class=\"study-heading\">Через что, каким путём</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Por dónde entramos?</button><br><span class=\"ru\">Как нам зайти?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Por la entrada principal.</button><br><span class=\"ru\">Через главный вход.</span></p><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Adónde</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">a dónde</button> означают одно и то же. С глаголом движения <button type=\"button\" class=\"es\" lang=\"es-AR\">dónde</button> тоже может означать «куда». Для места без движения подходят <button type=\"button\" class=\"es\" lang=\"es-AR\">dónde</button> или <button type=\"button\" class=\"es\" lang=\"es-AR\">en dónde</button>: <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Dónde está el restaurante?</button></p><p class=\"lesson-source-note\"><a href=\"https://www.rae.es/dpd/d%C3%B3nde\" target=\"_blank\" rel=\"noopener\">RAE: dónde</a>, <a href=\"https://www.rae.es/dpd/ad%C3%B3nde\" target=\"_blank\" rel=\"noopener\">adónde</a>.</p><p><button class=\"es\" lang=\"es-AR\">¿En qué piso está el departamento?</button><br><span class=\"ru\">На каком этаже квартира?</span></p></div><h3>Время и количество</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-11\"><div class=\"study-mark\"><span>A2-02-11</span></div><p class=\"study-lead\">Чтобы спросить, в какие часы можно что-то сделать, используй <button type=\"button\" class=\"es\" lang=\"es-AR\">en qué horario</button>.</p><p data-task-example><button class=\"es\" lang=\"es-AR\">¿En qué horario puedo llamar?</button><br><span class=\"ru\">В какие часы можно позвонить?</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-12\"><div class=\"study-mark\"><span>A2-02-12</span></div><h4 class=\"study-heading\">В какой момент</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿A qué hora empieza la clase?</button><br><span class=\"ru\">Во сколько начинается занятие?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">A las nueve.</button><br><span class=\"ru\">В девять.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-13\"><div class=\"study-mark\"><span>A2-02-13</span></div><h4 class=\"study-heading\">До какого времени</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Hasta qué hora está abierta la biblioteca?</button><br><span class=\"ru\">До скольких открыта библиотека?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Hasta las seis.</button><br><span class=\"ru\">До шести.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-14\"><div class=\"study-mark\"><span>A2-02-14</span></div><h4 class=\"study-heading\">На сколько человек</h4><p class=\"study-example\" data-task-example><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para cuántas personas es la reserva?</button><br><span class=\"ru\">На сколько человек бронь?</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Para cuatro.</button><br><span class=\"ru\">На четверых.</span></p><p><strong>Сравни:</strong></p><p><button class=\"es\" lang=\"es-AR\">¿Qué hora es?</button><br><span class=\"ru\">Который час?</span></p><p><button class=\"es\" lang=\"es-AR\">¿A qué hora empieza la clase?</button><br><span class=\"ru\">Во сколько начинается занятие?</span></p></div><h3>Причина или цель</h3><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-15\"><div class=\"study-mark\"><span>A2-02-15</span></div><p class=\"study-lead\" data-task-example><button class=\"es\" lang=\"es-AR\">¿Por qué estudiás español?</button><br><span class=\"ru\">Почему ты изучаешь испанский?</span></p><p><button class=\"es\" lang=\"es-AR\">Porque trabajo con argentinos.</button><br><span class=\"ru\">Потому что я работаю с аргентинцами.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A2-02-16\"><div class=\"study-mark\"><span>A2-02-16</span></div><p class=\"study-lead\" data-task-example><button class=\"es\" lang=\"es-AR\">¿Para qué estudiás español?</button><br><span class=\"ru\">Зачем ты изучаешь испанский?</span></p><p><button class=\"es\" lang=\"es-AR\">Para trabajar en Argentina.</button><br><span class=\"ru\">Чтобы работать в Аргентине.</span></p><p><button type=\"button\" class=\"es\" lang=\"es-AR\">Por qué</button> в вопросе пишется раздельно, <button type=\"button\" class=\"es\" lang=\"es-AR\">porque</button> в ответе — слитно. <button type=\"button\" class=\"es\" lang=\"es-AR\">Para qué</button> спрашивает о цели. В ответе на такой вопрос можно назвать действие: <button type=\"button\" class=\"es\" lang=\"es-AR\">para</button> + инфинитив.</p><p class=\"lesson-source-note\"><a href=\"https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm#:~:text=8.9.%20Locuciones%20adverbiales\" target=\"_blank\" rel=\"noopener\">Институт Сервантеса, §8.9</a>, <a href=\"https://www.rae.es/dpd/porque\" target=\"_blank\" rel=\"noopener\">RAE: porque</a>.</p><p>Если уже понятно, о чём речь, можно спросить короче: <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Con quién?</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Para quién?</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">¿A qué hora?</button></p><p><strong>На письме:</strong> у вопросительных слов <button type=\"button\" class=\"es\" lang=\"es-AR\">qué</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">quién</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">dónde</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuándo</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">cuánto</button> есть знак ударения. Предлог его не меняет: <button type=\"button\" class=\"es\" lang=\"es-AR\">de qué</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">con quién</button>, <button type=\"button\" class=\"es\" lang=\"es-AR\">hasta cuándo</button>.</p></div>"
     }
   ],
   "examples": [
@@ -718,3 +718,207 @@ window.RIO_COURSES.A2.lessons[2] = {
     "unchangedTasks": true
   }
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A2.lessons[2];
+  const variants={
+  "0": {
+    "add": [
+      "¿Con quién vas vos a cenar?",
+      "¿Con quién pensás cenar vos?",
+      "¿Vos con quién pensás cenar?"
+    ],
+    "remove": []
+  },
+  "2": {
+    "add": [
+      "¿De quién es ese celular?",
+      "¿De quién es ese teléfono?",
+      "¿De quién es el teléfono?",
+      "¿Ese celular de quién es?",
+      "¿Ese teléfono de quién es?"
+    ],
+    "remove": []
+  },
+  "3": {
+    "add": [
+      "¿Vos a quién vas a llamar para pedir un turno?",
+      "¿A quién vas a llamar vos para pedir un turno?",
+      "¿Vos a quién pensás llamar para sacar un turno?",
+      "¿A quién pensás llamar vos para sacar un turno?",
+      "¿Vos a quién pensás llamar para pedir un turno?",
+      "¿A quién pensás llamar vos para pedir un turno?"
+    ],
+    "remove": []
+  },
+  "4": {
+    "add": [
+      "¿Sobre qué están hablando ustedes?",
+      "¿Sobre qué hablan ustedes?",
+      "¿De qué conversan?",
+      "¿De qué conversan ustedes?",
+      "¿De qué están conversando ustedes?",
+      "¿Ustedes de qué están hablando?",
+      "¿Ustedes de qué hablan?",
+      "¿Ustedes sobre qué están hablando?",
+      "¿Ustedes sobre qué hablan?"
+    ],
+    "remove": []
+  },
+  "5": {
+    "add": [
+      "¿Con qué vas a pagar vos, en efectivo o con tarjeta?",
+      "¿Con qué vas vos a pagar, en efectivo o con tarjeta?",
+      "¿Vos cómo vas a pagar, en efectivo o con tarjeta?",
+      "¿Cómo vas a pagar vos, en efectivo o con tarjeta?",
+      "¿Vos con qué pagás, en efectivo o con tarjeta?",
+      "¿Con qué pagás vos, en efectivo o con tarjeta?",
+      "¿Con qué vas a pagar vos, con tarjeta o en efectivo?",
+      "¿Con qué vas vos a pagar, con tarjeta o en efectivo?",
+      "¿Vos cómo vas a pagar, con tarjeta o en efectivo?",
+      "¿Cómo vas a pagar vos, con tarjeta o en efectivo?",
+      "¿Vos con qué pagás, con tarjeta o en efectivo?",
+      "¿Con qué pagás vos, con tarjeta o en efectivo?"
+    ],
+    "remove": []
+  },
+  "7": {
+    "add": [
+      "¿El autobús de dónde sale?",
+      "¿El colectivo desde dónde sale?",
+      "¿El autobús desde dónde sale?"
+    ],
+    "remove": []
+  },
+  "8": {
+    "add": [
+      "¿Adónde vas después de clase vos?",
+      "¿Vos adónde vas después de las clases?",
+      "¿Adónde vas vos después de las clases?",
+      "¿Adónde vas después de las clases vos?",
+      "¿A dónde vas después de clase vos?",
+      "¿Vos a dónde vas después de las clases?",
+      "¿A dónde vas vos después de las clases?",
+      "¿A dónde vas después de las clases vos?",
+      "¿Dónde vas después de clase vos?",
+      "¿Vos dónde vas después de las clases?",
+      "¿Dónde vas vos después de las clases?",
+      "¿Dónde vas después de las clases vos?",
+      "¿Vos para dónde vas después de clase?",
+      "¿Para dónde vas vos después de clase?",
+      "¿Para dónde vas después de clase vos?",
+      "¿Vos para dónde vas después de las clases?",
+      "¿Para dónde vas vos después de las clases?",
+      "¿Para dónde vas después de las clases vos?"
+    ],
+    "remove": []
+  },
+  "9": {
+    "add": [
+      "¿Por qué entrada entramos nosotros desde el estacionamiento?",
+      "¿Desde el estacionamiento por qué entrada entramos nosotros?",
+      "¿Por qué entrada entramos nosotras desde el estacionamiento?",
+      "¿Desde el estacionamiento por qué entrada entramos nosotras?",
+      "¿Por cuál entrada entramos nosotros desde el estacionamiento?",
+      "¿Desde el estacionamiento por cuál entrada entramos nosotros?",
+      "¿Por cuál entrada entramos nosotras desde el estacionamiento?",
+      "¿Desde el estacionamiento por cuál entrada entramos nosotras?",
+      "¿Por dónde entramos nosotros desde el estacionamiento?",
+      "¿Desde el estacionamiento por dónde entramos nosotros?",
+      "¿Por dónde entramos nosotras desde el estacionamiento?",
+      "¿Desde el estacionamiento por dónde entramos nosotras?"
+    ],
+    "remove": []
+  },
+  "11": {
+    "add": [
+      "¿A qué hora vas vos a confirmar la reserva?",
+      "¿A qué hora vas a confirmar la reserva vos?",
+      "¿A qué hora pensás confirmar la reserva vos?",
+      "¿Vos a qué hora pensás confirmar la reserva?",
+      "¿Vos a qué hora confirmás la reserva?",
+      "¿A qué hora confirmás vos la reserva?"
+    ],
+    "remove": []
+  },
+  "14": {
+    "add": [
+      "¿Por qué trabajás el sábado vos?",
+      "¿Por qué trabajás este sábado vos?"
+    ],
+    "remove": []
+  },
+  "15": {
+    "add": [
+      "¿Para qué necesitás mi documento vos?",
+      "¿Para qué querés mi documento vos?"
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_COURSES.A2.lessons[2].verbForms = [
+  ["querer","хотеть",["quiero","querés","quiere","queremos","quieren"]],
+  ["abrir","открывать, открываться",["abro","abrís","abre","abrimos","abren"]],
+  ["vivir","жить",["vivo","vivís","vive","vivimos","viven"]],
+  ["ir","идти, ехать",["voy","vas","va","vamos","van"]],
+  ["escribir","писать",["escribo","escribís","escribe","escribimos","escriben"]],
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["hablar","говорить",["hablo","hablás","habla","hablamos","hablan"]],
+  ["entrar","входить",["entro","entrás","entra","entramos","entran"]],
+  ["estar","быть, находиться",["estoy","estás","está","estamos","están"]],
+  ["poder","мочь",["puedo","podés","puede","podemos","pueden"]],
+  ["empezar","начинать, начинаться",["empiezo","empezás","empieza","empezamos","empiezan"]],
+  ["estudiar","учиться, изучать",["estudio","estudiás","estudia","estudiamos","estudian"]],
+  ["trabajar","работать",["trabajo","trabajás","trabaja","trabajamos","trabajan"],"trabajando"],
+  ["pagar","платить",["pago","pagás","paga","pagamos","pagan"]],
+  ["ver","видеть, смотреть",["veo","ves","ve","vemos","ven"]],
+  ["tener","иметь",["tengo","tenés","tiene","tenemos","tienen"]]
+];
+window.RIO_COURSES.A2.lessons[2].verbFormContexts = [
+  ["Столик на субботу","buenas tardes. quiero hacer una reserva para el sábado.",["quiero"]],
+  ["Столик на субботу","para cuatro. ¿a qué hora abre el restaurante?",["abre"]],
+  ["Как построить вопрос","bruno vive en buenos aires.",["vive"]],
+  ["Как построить вопрос","¿en qué ciudad vive bruno?",["vive"]],
+  ["Как построить вопрос","¿con quién vas a estudiar?",["vas"]],
+  ["Как построить вопрос","¿para quién escribís el mensaje?",["escribís"]],
+  ["Как построить вопрос","¿de quién es la lapicera?",["es"]],
+  ["Как построить вопрос","¿a quién vas a llamar?",["vas"]],
+  ["Как построить вопрос","¿de qué habla tu hermano?",["habla"]],
+  ["Как построить вопрос","¿con qué escribís?",["escribís"]],
+  ["Как построить вопрос","¿quién va a llamar?",["va"]],
+  ["Как построить вопрос","¿dónde vivís?",["vivís"]],
+  ["Как построить вопрос","¿en dónde vivís?",["vivís"]],
+  ["Как построить вопрос","¿de dónde sos?",["sos"]],
+  ["Как построить вопрос","¿adónde vas?",["vas"]],
+  ["Как построить вопрос","¿a dónde vas?",["vas"]],
+  ["Как построить вопрос","¿dónde vas?",["vas"]],
+  ["Как построить вопрос","¿por dónde entramos?",["entramos"]],
+  ["Как построить вопрос","¿dónde está el restaurante?",["está"]],
+  ["Как построить вопрос","¿en qué piso está el departamento?",["está"]],
+  ["Как построить вопрос","¿en qué horario puedo llamar?",["puedo"]],
+  ["Как построить вопрос","¿a qué hora empieza la clase?",["empieza"]],
+  ["Как построить вопрос","¿hasta qué hora está abierta la biblioteca?",["está"]],
+  ["Как построить вопрос","¿para cuántas personas es la reserva?",["es"]],
+  ["Как построить вопрос","¿qué hora es?",["es"]],
+  ["Как построить вопрос","¿por qué estudiás español?",["estudiás"]],
+  ["Как построить вопрос","porque trabajo con argentinos.",["trabajo"]],
+  ["Как построить вопрос","¿para qué estudiás español?",["estudiás"]],
+  ["Примеры","¿de qué es el libro?",["es"]],
+  ["Примеры","¿con qué pagás?",["pagás"]],
+  ["Примеры","¿a qué hora vas a hacer las compras?",["vas"]],
+  ["Примеры","¿por dónde van al parque?",["van"]],
+  ["Примеры","¿desde dónde ves el río?",["ves"]],
+  ["Примеры","¿en qué horario puedo sacar un turno?",["puedo"]],
+  ["Примеры","¿por dónde entro al estacionamiento?",["entro"]],
+  ["Примеры","¿por qué entrada entramos al cine?",["entramos"]],
+  ["Примеры","¿con quién puedo confirmar la reserva?",["puedo"]],
+  ["Примеры","¿por qué vas a cancelar la reserva?",["vas"]],
+  ["Примеры","¿para cuántas personas tienen mesas disponibles?",["tienen"]]
+];

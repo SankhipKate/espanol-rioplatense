@@ -10,6 +10,7 @@ window.RIO_LESSONS[8] = {
   "pcicUrl": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/06_tacticas_pragmaticas_inventario_a1-a2.htm",
   "pcicLabel": "1.7.1. Tipos de negación — Plan Curricular del Instituto Cervantes, A1",
   "objective": "Научиться строить отрицательные предложения, сообщать, что ты чего-то не понимаешь, попросить собеседника повторить сказанное, говорить медленнее или объяснить значение слова.",
+  "estimatedDuration": "30–40 минут",
   "dialogueTitle": "На уроке",
   "dialogue": [
     [
@@ -630,7 +631,7 @@ window.RIO_LESSONS[8] = {
         ]
       ],
       [
-        28,
+        13,
         "Спряжение poder",
         [
           "Podés"
@@ -724,7 +725,7 @@ window.RIO_LESSONS[8] = {
       ],
       "4": [
         [
-          28,
+          13,
           "Спряжение poder",
           [
             "Podés",
@@ -790,7 +791,7 @@ window.RIO_LESSONS[8] = {
         ]
       ],
       [
-        28,
+        13,
         "Спряжение poder",
         [
           "Puede"
@@ -1126,3 +1127,120 @@ window.RIO_LESSONS[8] = {
     "5": "<span class=\"study-mark\"><span>A1-08-09</span><span>A1-08-14</span></span>"
   }
 };
+
+// v134: audited accepted answers. Each alternative preserves this task's grammar and meaning.
+{ const lesson=window.RIO_COURSES.A1.lessons[8];
+  const variants={
+  "6": {
+    "add": [
+      "¿Podés vos repetir?",
+      "¿Podés vos repetirlo?",
+      "¿Vos podés repetirlo?",
+      "¿Me lo podés repetir?",
+      "¿Podés repetírmelo?",
+      "¿Podés repetírmelo, por favor?",
+      "¿Me lo podés repetir vos?",
+      "¿Vos me lo podés repetir?",
+      "¿Por favor, me lo podés repetir?",
+      "¿Podés repetirlo, por favor?",
+      "¿Vos podés repetirlo, por favor?"
+    ],
+    "remove": []
+  },
+  "7": {
+    "add": [
+      "¿Puede usted repetirlo?",
+      "¿Usted puede repetirlo?",
+      "¿Me lo puede repetir?",
+      "¿Me lo puede repetir, por favor?",
+      "¿Puede repetírmelo?",
+      "¿Puede repetírmelo, por favor?",
+      "¿Puede repetirlo, por favor?",
+      "¿Por favor, me lo puede repetir?",
+      "¿Usted me lo puede repetir?",
+      "¿Me lo puede repetir usted?"
+    ],
+    "remove": []
+  },
+  "8": {
+    "add": [
+      "Por favor, hablá más despacio.",
+      "Hablá más despacio, por favor.",
+      "Hablá más lentamente, por favor.",
+      "Por favor, hablá más lentamente."
+    ],
+    "remove": []
+  },
+  "19": {
+    "add": [
+      "¿Ve la palabra usted?"
+    ],
+    "remove": []
+  },
+  "21": {
+    "add": [
+      "Yo tampoco lo entiendo.",
+      "Tampoco lo entiendo."
+    ],
+    "remove": []
+  }
+};
+  for (const [index,variant] of Object.entries(variants)) {
+    const task=lesson.tasks[Number(index)];
+    task.accepted=[...(task.accepted||[]).filter(value=>!variant.remove.includes(value)),...variant.add];
+  }
+}
+
+// Audited indicative forms and explicit theory contexts (v134).
+window.RIO_LESSONS[8].verbForms = [
+  ["entender","понимать",["entiendo","entendés","entiende","entendemos","entienden"]],
+  ["poder","мочь",["puedo","podés","puede","podemos","pueden"]],
+  ["ver","видеть, смотреть",["veo","ves","ve","vemos","ven"]],
+  ["escuchar","слушать",["escucho","escuchás","escucha","escuchamos","escuchan"]],
+  ["ser","быть, являться",["soy","sos","es","somos","son"]],
+  ["vivir","жить",["vivo","vivís","vive","vivimos","viven"]],
+  ["leer","читать",["leo","leés","lee","leemos","leen"],"leyendo"],
+  ["significar","означать",["significo","significás","significa","significamos","significan"]]
+];
+window.RIO_LESSONS[8].verbFormContexts = [
+  ["На уроке","¿entendés?",["entendés"]],
+  ["На уроке","no, no entiendo. ¿podés repetir?",["entiendo","podés"]],
+  ["На уроке","¿ves la pantalla?",["ves"]],
+  ["На уроке","sí, pero no veo la palabra.",["veo"]],
+  ["На уроке","¿me escuchás?",["escuchás"]],
+  ["На уроке","sí, te escucho. más despacio, por favor.",["escucho"]],
+  ["Отрицание","soy argentino.",["soy"]],
+  ["Отрицание","no soy argentino.",["soy"]],
+  ["Отрицание","vivo en el centro.",["vivo"]],
+  ["Отрицание","no vivo en el centro.",["vivo"]],
+  ["Отрицание","leo.",["leo"]],
+  ["Отрицание","no leo.",["leo"]],
+  ["Отрицание","— ¿sos de argentina?",["sos"]],
+  ["Отрицание","— no, no soy de argentina.",["soy"]],
+  ["También и tampoco","— vivo en argentina.",["vivo"]],
+  ["También и tampoco","— no vivo en argentina.",["vivo"]],
+  ["También и tampoco","yo tampoco entiendo.",["entiendo"]],
+  ["También и tampoco","yo no entiendo tampoco.",["entiendo"]],
+  ["Как переспросить собеседника","¿qué significa…?",["significa"]],
+  ["Когда плохо видно или слышно","no veo bien.",["veo"]],
+  ["Когда плохо видно или слышно","veo mal.",["veo"]],
+  ["Когда плохо видно или слышно","no escucho bien.",["escucho"]],
+  ["Когда плохо видно или слышно","escucho mal.",["escucho"]],
+  ["Когда плохо видно или слышно","no te veo.",["veo"]],
+  ["Когда плохо видно или слышно","no te escucho.",["escucho"]],
+  ["Когда плохо видно или слышно","no entiendo bien.",["entiendo"]],
+  ["Вежливое обращение","¿podés repetir?",["podés"]],
+  ["Вежливое обращение","¿puede repetir?",["puede"]],
+  ["Вежливое обращение","¿me escuchás?",["escuchás"]],
+  ["Вежливое обращение","¿me escucha?",["escucha"]],
+  ["Вежливое обращение","¿entendés?",["entendés"]],
+  ["Вежливое обращение","¿entiende?",["entiende"]],
+  ["Вежливое обращение","¿ves la palabra?",["ves"]],
+  ["Вежливое обращение","¿ve la palabra?",["ve"]],
+  ["Примеры","no soy de españa.",["soy"]],
+  ["Примеры","no vivimos en el centro.",["vivimos"]],
+  ["Примеры","pablo no es el hermano de marta.",["es"]],
+  ["Примеры","tampoco soy argentino.",["soy"]],
+  ["Примеры","¿qué significa «apellido»?",["significa"]],
+  ["Примеры","¿puede repetir, por favor?",["puede"]]
+];
