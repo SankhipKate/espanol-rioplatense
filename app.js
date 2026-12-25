@@ -28,7 +28,7 @@ function adjacent(offset){
 }
 function historyBook(note){
   if(!note)return '';
-  return '<button type="button" class="history-book" aria-label="Историческая справка" aria-haspopup="dialog" onclick="showHistory(this)"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 6c-3-3-7-3-10-2v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-3-1-7-1-10 2v15"/></svg></button><template>'+note+'</template>';
+  return '<button type="button" class="history-book" aria-label="Это интересно" title="Это интересно" aria-haspopup="dialog" onclick="showHistory(this)"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 6c-3-3-7-3-10-2v15c4-1 7-1 10 2 3-3 6-3 10-2V4c-3-1-7-1-10 2v15"/></svg></button><template>'+note+'</template>';
 }
 function showHistory(button){const d=$('history-dialog');$('history-body').replaceChildren(button.nextElementSibling.content.cloneNode(true));d.showModal();}
 function addHistory(html,notes={}){const seen=new Set();return html.replace(/<button\b[^>]*class="es"[^>]*>[\s\S]*?<\/button>/g,b=>{const key=b.replace(/<[^>]*>/g,'');if(!notes[key]||seen.has(key))return b;seen.add(key);return b+historyBook(notes[key]);});}
@@ -111,7 +111,7 @@ function theory(){
     }
     if(section.pronouns){body+='<h3>Личные местоимения</h3><table class="reference-table"><tr><th>Местоимение</th><th>Перевод</th></tr>'+section.pronouns.map(([person,translation])=>'<tr><td>'+person+historyBook(lesson.history?.pronouns?.[person])+'</td><td><span class="ru">'+translation+'</span></td></tr>').join('')+'</table>';}
     if(section.conjugation){const hasTranslation=section.conjugation.some(row=>row[2]);const rows=section.conjugation.map(([person,form,translation],i)=>'<tr><td>'+person+'</td>'+(hasTranslation?'<td><span class="ru">'+(translation||'')+'</span></td>':'')+'<td>'+es(form)+hintStudyMark('conjugationRows',i)+'</td></tr>').join('');body+=(section.conjugationTitle?'<h3>'+section.conjugationTitle+'</h3>':'')+(section.conjugationRule?'<div class="study-point" tabindex="-1" id="rule-'+section.conjugationRule+'">':'')+(section.conjugationIntro||'')+'<table class="reference-table"><tr><th>Местоимение</th>'+(hasTranslation?'<th>Перевод</th>':'')+'<th>Форма'+(section.conjugationRule?' <small class=\"conjugation-mark\" aria-label=\"'+section.conjugationRule+'\">'+section.conjugationRule.slice(-2)+'</small>':'')+'</th></tr>'+rows+'</table>'+(section.conjugationRule?'</div>':'')+(section.afterConjugation||'');}
-    return card(section.title,annotate(addHistory(body+(section.remainingStudy||[]).map(studyHtml).join(''),lesson.history?.sections?.[index]),refs.sections?.[index]));
+    return card(section.title,annotate(addHistory(body+(section.remainingStudy||[]).map(studyHtml).join(''),lesson.history?.sections?.[index]),refs.sections?.[index]),section.id||'');
   }).join('');
   const legacyTheory=lesson.sections?'':(lesson.explanation||[]).length?card(lesson.explanationTitle||lesson.theoryTitle||'Грамматика',lesson.explanation.join('')):'';
   const legacyConjugation=!lesson.sections&&(lesson.conjugation||[]).length?card(lesson.conjugationTitle||'Спряжение','<table class="reference-table"><tr><th>Местоимение</th><th>Форма</th></tr>'+lesson.conjugation.map(([person,form],i)=>'<tr><td>'+person+'</td><td>'+es(form)+hintStudyMark('conjugationRows',i)+'</td></tr>').join('')+'</table>'):'';
@@ -224,6 +224,8 @@ window.addEventListener('hashchange',restoreCourseAddress);
 function switchTab(i){savePractice();ruleReturn=null;tab=i;writeCourseAddress();render();scrollTo(0,0)}
 function go(i){savePractice();ruleReturn=null;practiceKey=null;unit=i;tab=0;step=0;count=1;revealed=[];writeCourseAddress();render();scrollTo(0,0)}
 function render(){endSession();
+  const analyticsBadge=$('analytics-status');
+  if(analyticsBadge)analyticsBadge.hidden=!window.RIO_ANALYTICS?.optedOut;
 if(isReviews()){
   lesson=null;updateMenu();$('heading').textContent='Отзывы';$('tabs').replaceChildren();
   $('pcic').hidden=true;$('audioMsg').textContent='';window.RIO_REVIEWS.render($('content'));return;
@@ -243,7 +245,7 @@ if(title){
   }
 }else{
   heading.textContent=ready?lesson.title:'Уровень '+$('level').value;
-}$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке',title?'Этот урок появится здесь отдельным файлом в составе курса.':'Уроки этого уровня ещё не опубликованы.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===0)alignGenderTables();if(ready&&tab===1&&$('field0'))restorePractice();if(ready){attachReports();wireVerbForms();alignReplyTranslations();}setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
+}$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml;const state=$('analytics-browser-state');if(state)state.textContent=window.RIO_ANALYTICS?.optedOut?'Подсчёт в этом браузере отключён.':'Подсчёт в этом браузере включён.'}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке',title?'Этот урок появится здесь отдельным файлом в составе курса.':'Уроки этого уровня ещё не опубликованы.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===0)alignGenderTables();if(ready&&tab===1&&$('field0'))restorePractice();if(ready){attachReports();wireVerbForms();alignReplyTranslations();}setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
 function editedStatic(i){if(staticSolved[i])staticSolved[i]=false;const note=$('static-note'+i);if(note)note.textContent='';if(i===staticActive&&$('static-action'))$('static-action').textContent='Проверить'}
 function verifyStatic(){if(staticSolved[staticActive]){if(staticActive<9){activateStatic(staticActive+1);$('static-field'+staticActive).focus()}else $('static-note9').textContent='Задание завершено.';return}const field=$('static-field'+staticActive),note=$('static-note'+staticActive),ok=norm(field.value)===norm(lesson.staticAnswers[staticActive]);note.textContent=ok?'Верно':'Попробуй ещё раз';if(ok){staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}}
 function exampleStatic(){const field=$('static-field'+staticActive),note=$('static-note'+staticActive);field.value=lesson.staticAnswers[staticActive];note.textContent='Ответ: '+lesson.staticAnswers[staticActive];staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}
@@ -333,13 +335,15 @@ window.addEventListener('pagehide',savePractice);
 function dictionary(words,keepOrder=false,etymology=null,history={},tableClass=''){
   const mainDictionary=etymology!==null;
   const renderTerm=([,sp,note])=>{
-    const button=es(sp)+(mainDictionary?hintStudyMark('vocabularyRows',sp):'');
+    const base=es(sp)+(mainDictionary?hintStudyMark('vocabularyRows',sp):'');
+    const book=historyBook(history[sp]);
+    const button=book?'<span class="dictionary-term-with-book">'+base+book+'</span>':base;
     if(!mainDictionary||!note)return button;
     const plainNote=note.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
     return button+'<span class="dictionary-note">('+plainNote+')</span>';
   };
   const collator=new Intl.Collator('ru',{sensitivity:'base'});
-  return '<table class="reference-table'+(mainDictionary?' dictionary-etymology':'')+(tableClass?' '+tableClass:'')+'">'+(mainDictionary?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Как запомнить</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+historyBook(history[row[1]])+'</td>'+(mainDictionary?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
+  return '<table class="reference-table'+(mainDictionary?' dictionary-etymology':'')+(tableClass?' '+tableClass:'')+'">'+(mainDictionary?'<colgroup><col><col><col></colgroup><thead><tr><th>Русский</th><th>Испанский</th><th>Как запомнить</th></tr></thead>':'')+(keepOrder?[...words]:[...words].sort((a,b)=>collator.compare(a[0],b[0]))).map(row=>'<tr><td>'+row[0]+'</td><td>'+renderTerm(row)+'</td>'+(mainDictionary?'<td class="etymology-note">'+(etymology[row[1]]||'')+'</td>':'')+'</tr>').join('')+'</table>';
 }
 function practice(){
   const pilot=!!lesson.taskHelp;

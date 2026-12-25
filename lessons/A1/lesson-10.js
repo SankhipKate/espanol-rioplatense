@@ -420,6 +420,10 @@ window.RIO_LESSONS[10] = {
           "tener"
         ],
         [
+          "преподавательница",
+          "profesora / maestra"
+        ],
+        [
           "пятьдесят",
           "cincuenta"
         ]
@@ -739,13 +743,13 @@ window.RIO_LESSONS[10] = {
     },
     {
       "rule": "A1-10-17",
-      "title": "Возраст мамы: 52",
+      "title": "Возраст преподавательницы: 52",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Скажи: «Моей маме пятьдесят два года».",
-      "answer": "Mi mamá tiene cincuenta y dos años.",
+      "instruction": "Скажи: «Моей преподавательнице пятьдесят два года».",
+      "answer": "Mi profesora tiene cincuenta y dos años.",
       "accepted": [
-        "Mi madre tiene cincuenta y dos años."
+        "Mi maestra tiene cincuenta y dos años."
       ]
     },
     {

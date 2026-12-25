@@ -15,7 +15,7 @@
   const inFlight = new Set();
   let referrer = '';
   try { const r = new URL(document.referrer); if (r.origin !== location.origin && /^(http|https):$/.test(r.protocol)) referrer = r.origin; } catch {}
-  window.RIO_ANALYTICS = Object.freeze({ view(hash, title) {
+  window.RIO_ANALYTICS = Object.freeze({ optedOut: disabled, view(hash, title) {
     if (!enabled || document.visibilityState === 'prerender' || !/^$|^#(?:reviews|[a-c][12](?:-\d{2,3}\/(?:lesson|practice|joke))?)$/.test(hash) || last === hash) return;
     last = hash;
     const url = new URL('https://'+account+'.goatcounter.com/count');
