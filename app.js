@@ -466,7 +466,7 @@ function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f
 function matchesConjugation(raw,forms){
   const groups=[['yo'],['vos'],['el','ella','usted'],['nosotros','nosotras'],['ellos','ellas','ustedes']];
   const tokens=norm(String(raw).replace(/[,;\n\r]+/g,' ')).split(' ');let k=0;
-  for(let i=0;i<forms.length;i++){if(groups[i].includes(tokens[k]))k++;if(tokens[k++]!==norm(forms[i]))return false;}
+  for(let i=0;i<forms.length;i++){if(groups[i].includes(tokens[k]))k++;const expected=norm(forms[i]).split(' ');for(const word of expected){if(tokens[k++]!==word)return false;}}
   return k===tokens.length;
 }
 function matchesPlace(value,prefixes){
@@ -725,7 +725,11 @@ function wireVerbForms(){
   const contexts=lesson.verbFormContexts?new Map(lesson.verbFormContexts.map(([heading,source,forms])=>[JSON.stringify([heading,normalizeText(source)]),new Set(forms)])):null;
   for(const [lemma,meaning,forms,gerund] of lesson.verbForms){
     // Pronominal paradigms include clitics (me llamo, te llamás, ...).
-    forms.forEach((form,i)=>known.set(normalize(form.split(' ').at(-1)),{lemma,meaning,forms,i,form}));
+    forms.forEach((form,i)=>{
+      const key=normalize(form), bare=normalize(form.split(' ').at(-1)), info={lemma,meaning,forms,i,form};
+      known.set(key,info);
+      if(key!==bare&&!known.has(bare))known.set(bare,info);
+    });
     if(gerund)known.set(normalize(gerund),{lemma,meaning,gerund});
   }
   const words=button=>(button.dataset.say||button.textContent).match(/\p{L}+/gu)||[];
@@ -739,9 +743,11 @@ function wireVerbForms(){
       // A complete source phrase determines whether an ambiguous surface word
       // is a verb. Exclude unaudited homographs, including dictionary nouns.
       const allowed=contexts?.get(JSON.stringify([heading,normalizeText(button.dataset.say||button.textContent)]));
-      for(const word of words(button)){
-        const key=normalize(word), info=known.get(key);
-        if(info&&(!contexts||allowed?.has(key))&&!represented.has(key)&&!present.has(key))
+      const tokens=words(button);
+      for(let j=0;j<tokens.length;j++){
+        const word=tokens[j], bare=normalize(word), pair=j?normalize(tokens[j-1]+' '+word):'';
+        const key=pair&&known.has(pair)?pair:bare, info=known.get(key);
+        if(info&&(!contexts||allowed?.has(key)||allowed?.has(bare))&&!represented.has(bare)&&!present.has(key))
           present.set(key,info.form?.includes(' ')?info.form:word);
       }
     }

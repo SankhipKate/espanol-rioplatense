@@ -516,3 +516,17 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 /* Do not inherit the drawer's emergency long-prose wrapping inside table cells. */
 #task-help #task-help-body .hint-table-scroll :is(th,td,.es){overflow-wrap:normal!important;word-wrap:normal!important;word-break:normal!important;white-space:normal!important}
 #content #joke-page .joke-dictionary .reference-table :is(td,th,.es){overflow-wrap:normal!important;word-wrap:normal!important;word-break:normal!important;white-space:normal!important}
+
+/* A1-17: keep whole verb forms in the three-column and comparison tables. */
+.a117-table-scroll{max-width:100%;overflow-x:auto}
+.reference-table.a117-conjugation{width:100%;min-width:310px;table-layout:auto}
+.reference-table.a117-conjugation.a117-wide{min-width:650px}
+.reference-table.a117-conjugation :is(th,td){width:auto;vertical-align:top;white-space:normal;overflow-wrap:normal;word-break:normal}
+.reference-table.a117-conjugation td .es{white-space:nowrap}
+@media(max-width:620px){#content article .reference-table.a117-conjugation th,#content article .reference-table.a117-conjugation td{padding-inline:5px;width:auto;overflow-wrap:normal;word-break:normal}}
+#rule-A1-17-03>.study-lead{padding-inline-end:0}
+#rule-A1-17-03>.study-lead>h3{padding-inline-end:6.4rem}
+@media(max-width:620px){
+  .reference-table.a117-conjugation:not(.a117-wide){min-width:0;font-size:.88rem}
+  .reference-table.a117-conjugation:not(.a117-wide) td:first-child .es{white-space:normal}
+}
