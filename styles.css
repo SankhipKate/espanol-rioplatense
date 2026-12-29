@@ -530,3 +530,42 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
   .reference-table.a117-conjugation:not(.a117-wide){min-width:0;font-size:.88rem}
   .reference-table.a117-conjugation:not(.a117-wide) td:first-child .es{white-space:normal}
 }
+
+/* A1-01: optional reference only; visually separate from lesson. */
+.pronoun-reference{background:#f0f2f1;border-radius:12px;padding:16px;margin-top:24px;}
+.pronoun-reference h3{margin-top:0}
+#content article .pronoun-reference .pronoun-overview-table{width:100%;max-width:100%;table-layout:fixed;background:transparent;}
+#content article .pronoun-reference .pronoun-overview-table :is(th,td){padding:9px 8px;vertical-align:top;overflow-wrap:break-word;word-break:normal;white-space:normal}
+.pronoun-overview-table :is(th,td):first-child{width:30%}
+.pronoun-overview-table :is(th,td):nth-child(2){width:42%}
+.pronoun-overview-table :is(th,td):nth-child(3){width:28%}
+.pronoun-overview-table button.es{white-space:normal;overflow-wrap:normal}
+.a118-table{width:100%;max-width:100%;table-layout:fixed}
+.a118-table :is(th,td){white-space:normal;overflow-wrap:break-word;vertical-align:top}
+@media(max-width:620px){
+ .pronoun-reference{padding:10px}
+ #content article .pronoun-reference .pronoun-overview-table :is(th,td){font-size:.84rem;padding:6px 3px}
+ #content article .a118-table :is(th,td){font-size:.84rem;padding:6px 3px}
+}
+.pronoun-subtype td:first-child{padding-inline-start:16px!important;border-inline-start:2px solid #9cb2a6}
+@media(max-width:620px){
+  /* Present each reference-table row as a compact unit on phones. */
+  #content article .pronoun-reference .pronoun-overview-table,
+  .pronoun-overview-table tbody{display:block}
+  .pronoun-overview-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  #content article .pronoun-overview-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr);border-bottom:1px solid #d6ded9;padding:8px 0}
+  #content article .pronoun-overview-table tbody td{display:block;width:auto!important;border:0;padding:3px 5px;overflow-wrap:normal;word-break:normal}
+  #content article .pronoun-overview-table tbody td:first-child{font-weight:600}
+  #content article .pronoun-overview-table .pronoun-subtype{padding-inline-start:12px;border-inline-start:2px solid #9cb2a6}
+  #content article .pronoun-overview-table .pronoun-subtype td:first-child{padding-inline-start:5px!important;border:0}
+  #content article .pronoun-overview-table :is(th,td){font-size:.93rem}
+  #task-help #task-help-body .hint-table-scroll .a118-table{min-width:0;width:100%;table-layout:fixed;font-size:.75rem}
+  #task-help #task-help-body .a118-table :is(th,td){padding-inline:3px;}
+  #task-help #task-help-body .a118-table th{font-size:.67rem}
+  #task-help #task-help-body .a118-table.stem-table{font-size:.85rem}
+}
+.a118-short-heading{display:none}
+@media(max-width:620px){
+ .a118-full-heading{display:none}
+ .a118-short-heading{display:inline}
+}
