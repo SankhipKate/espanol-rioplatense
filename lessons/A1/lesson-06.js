@@ -183,7 +183,7 @@ window.RIO_LESSONS[6] = {
   "footnotes": {
     "examples": [
       [
-        21,
+        22,
         "Согласование прилагательных",
         [
           "argentinos"

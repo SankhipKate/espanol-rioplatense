@@ -58,7 +58,7 @@ window.RIO_LESSONS[18] = {
     },
     {
       "title": "Насколько нравится",
-      "html": "<div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-18-12\"><div class=\"study-mark\"><span>A1-18-12</span></div><div data-task-example class=\"study-lead\"><h3>Очень нравится</h3><p>Чтобы усилить <button type=\"button\" class=\"es\" lang=\"es-AR\">gustar</button>, поставь после него <button type=\"button\" class=\"es\" lang=\"es-AR\">mucho</button> — очень, сильно.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Nos gusta <strong>mucho</strong> nadar.</button><br><span class=\"ru\">Нам очень нравится плавать.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-18-13\"><div class=\"study-mark\"><span>A1-18-13</span></div><div data-task-example class=\"study-lead\"><h3>Совсем не нравится</h3><p>Чтобы сказать, что что-то совсем не нравится, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">no</button> перед местоимением и <button type=\"button\" class=\"es\" lang=\"es-AR\">nada</button> после глагола.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No me gusta <strong>nada</strong> esquiar.</button><br><span class=\"ru\">Мне совсем не нравится кататься на лыжах.</span></p></div></div>"
+      "html": "<div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-18-12\"><div class=\"study-mark\"><span>A1-18-12</span></div><div data-task-example class=\"study-lead\"><h3>Очень нравится</h3><p>Чтобы усилить <button type=\"button\" class=\"es\" lang=\"es-AR\">gustar</button>, поставь после него <button type=\"button\" class=\"es\" lang=\"es-AR\">mucho</button> — очень, сильно.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Nos gusta <strong>mucho</strong> nadar.</button><br><span class=\"ru\">Нам очень нравится плавать.</span></p></div></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-18-13\"><div class=\"study-mark\"><span>A1-18-13</span></div><div data-task-example class=\"study-lead\"><h3>Совсем не нравится</h3><p>Чтобы сказать, что что-то совсем не нравится, используем <button type=\"button\" class=\"es\" lang=\"es-AR\">no</button> перед местоимением и <button type=\"button\" class=\"es\" lang=\"es-AR\">nada</button> после глагола.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No me gusta <strong>nada</strong> esquiar.</button><br><span class=\"ru\">Мне совсем не нравится кататься на лыжах.</span></p></div></div><p class=\"usage-note\">Подробнее о положении наречий — в <a href=\"#a1-21/lesson\">A1-21 «Порядок слов в предложении»</a> (в плане).</p>"
     },
     {
       "title": "Как ответить на чужое мнение",
@@ -620,7 +620,7 @@ window.RIO_LESSONS[18] = {
         "Pepito, ¿qué te gusta más de la escuela?"
       ],
       [
-        "Время, когда можно идти домой.",
+        "Время выхода (из школы).",
         "La hora de salida."
       ]
     ],
