@@ -318,17 +318,20 @@ function restorePractice(){
  try{
   data=data||JSON.parse(localStorage.getItem(practiceKey));
   if(!data&&migration){
-   const previous=JSON.parse(localStorage.getItem(legacyKey));
+   const previousVersion=migration.previousRevision?JSON.parse(localStorage.getItem(legacyKey+':'+migration.previousRevision)):null;
+   const fromPreviousVersion=Array.isArray(previousVersion?.tasks);
+   const previous=fromPreviousVersion?previousVersion:JSON.parse(localStorage.getItem(legacyKey));
+   const mapping=fromPreviousVersion?migration.from:(migration.legacyFrom||migration.from);
    if(Array.isArray(previous?.tasks)){
-    const tasks=migration.from.map((old,i)=>{
+    const tasks=mapping.map((old,i)=>{
      const saved=old===null?null:previous.tasks[old],task=lesson.tasks[i];
      if(!saved||typeof saved.value!=='string')return {value:'',solved:false};
-     if(migration.unchangedTasks)return saved;
+     if(fromPreviousVersion||migration.unchangedTasks)return saved;
      const solved=!!saved.solved&&[task.answer,...(task.accepted||[])].some(v=>norm(v)===norm(saved.value));
      return {value:saved.value,solved,note:solved?'Верно':'',colored:solved};
     });
     const first=tasks.findIndex(t=>!t.solved);
-    const savedIndex=migration.from.findIndex(old=>old!==null&&old>=previous.active);
+    const savedIndex=mapping.findIndex(old=>old!==null&&old>=previous.active);
     data={tasks,active:migration.unchangedTasks?(savedIndex<0?tasks.length-1:savedIndex):(first<0?tasks.length-1:first),completed:migration.unchangedTasks?!!previous.completed:first<0};
    }
   }
@@ -339,14 +342,38 @@ function restorePractice(){
 }
 window.addEventListener('pagehide',savePractice);
 
+// Explicitly reviewed nouns whose gender is not predictable from A1-05.
+// These are vocabulary entries, not a suffix-based gender guessing algorithm.
+const dictionaryNounGenders=new Map([
+  ...['álbum de fotos','cactus','café','celular','cine','cinturón','cumpleaños','delivery','deporte','día libre','diente','elefante','español','estante','finde','fútbol','hombre','hospital','hotel','idioma','inglés','lápiz','mapa','mueble','muebles','muebles, mueble','nombre','padre','padres','país','pan','papá','papás','parque','pasaporte','pizarrón','placard / placar','poema','portugués','restaurante','salón','sillón','sofá','té','tenis','tiburón'].map(w=>[w,'м. р.']),
+  ...['agua','aula','calle','carne','clase','flor','foto','frase','leche','madre','mamá / madre','mano','mujer','nariz','pared'].map(w=>[w,'ж. р.']),
+  ['bebé','м. р. / ж. р.'],['joven','м. р. / ж. р.'],['tilde','обычно ж. р.']
+]);
+function dictionaryGender(ru,sp,note=''){
+  // Explicit row notes take priority; keep them separate from the spoken term.
+  if(/\bm\/f\b/i.test(note))return 'м. р. / ж. р.';
+  const marked=note.match(/(?:обычно\s+)?(?:м\.\s*р\.|ж\.\s*р\.)(?:\s*(?:\/|или|и)\s*(?:м\.\s*р\.|ж\.\s*р\.))?/i);
+  if(marked)return marked[0];
+  if(sp==='capital'){
+    if(ru.includes('столица'))return 'ж. р.';
+    if(ru.includes('капитал'))return 'м. р.';
+    return '';
+  }
+  return dictionaryNounGenders.get(sp)||'';
+}
 function dictionary(words,keepOrder=false,etymology=null,history={},tableClass=''){
   const mainDictionary=etymology!==null;
-  const renderTerm=([,sp,note])=>{
+  const renderTerm=([ru,sp,note])=>{
     const base=es(sp)+(mainDictionary?hintStudyMark('vocabularyRows',sp):'');
     const book=historyBook(history[sp]);
     const button=book?'<span class="dictionary-term-with-book">'+base+book+'</span>':base;
-    if(!mainDictionary||!note)return button;
-    const plainNote=note.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    const existing=typeof note==='string'?note:'';
+    const gender=dictionaryGender(ru,sp,existing);
+    const displayed=mainDictionary
+      ? (existing ? (/м\.\s*р\.|ж\.\s*р\.|\bm\/f\b/i.test(existing) ? existing.replace(/\bm\/f\b/i,'м. р. / ж. р.') : [existing,gender].filter(Boolean).join('; ')) : gender)
+      : gender;
+    if(!displayed)return button;
+    const plainNote=displayed.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
     return button+'<span class="dictionary-note">('+plainNote+')</span>';
   };
   const collator=new Intl.Collator('ru',{sensitivity:'base'});
