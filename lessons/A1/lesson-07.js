@@ -134,7 +134,7 @@ window.RIO_LESSONS[7] = {
     },
     {
       "title": "Без артикля",
-      "html": "<!-- study-points:1-5 --><div class=\"future-notes article-determiners-note\"><p><b>Когда артикль не нужен</b></p><p>Указательное слово перед существительным заменяет артикль: <button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button> — «эта фотография». См. <a href=\"#a1-25/lesson\">A1‑25 «Указательные слова»</a>.</p><p>Когда просто называешь количество, артикль не нужен: <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги». См. <a href=\"#a1-10/lesson\">A1‑10 «Глагол tener, числительные»</a>.</p><p><b>Сравни:</b></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button><br><span class=\"ru\">«две книги»</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button><br><span class=\"ru\">«обе книги», о которых уже известно.</span></p></div>",
+      "html": "<!-- study-points:1-4 --><p>Отсутствие предмета с <button type=\"button\" class=\"es\" lang=\"es-AR\">no hay</button> подробно рассмотрим в <a href=\"#a1-19/lesson\">A1-19 «Наличие с hay»</a>.</p><!-- study-points:5-6 --><div class=\"future-notes article-determiners-note\"><p><b>Когда артикль не нужен</b></p><p>Указательное слово перед существительным заменяет артикль: <button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button> — «эта фотография». См. <a href=\"#a1-25/lesson\">A1‑25 «Указательные слова»</a>.</p><p>Когда просто называешь количество, артикль не нужен: <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги». См. <a href=\"#a1-10/lesson\">A1‑10 «Глагол tener, числительные»</a>.</p><p><b>Сравни:</b></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button><br><span class=\"ru\">«две книги»</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button><br><span class=\"ru\">«обе книги», о которых уже известно.</span></p></div>",
       "studyPoints": [
         {
           "id": "A1-07-10",
@@ -165,6 +165,21 @@ window.RIO_LESSONS[7] = {
         },
         {
           "id": "A1-07-13",
+          "title": "Отсутствие предмета",
+          "text": "Если после no tener сообщаешь, что какого-либо предмета нет, в единственном числе возможны оба варианта: с неопределённым артиклем un / una и без артикля. Без артикля такая фраза часто звучит естественнее. Если речь о конкретном предмете, определённый артикль сохраняется.",
+          "examples": [
+            [
+              "No tengo auto. / No tengo un auto.",
+              "У меня нет машины."
+            ],
+            [
+              "No tengo el auto de Pablo.",
+              "У меня нет машины Пабло."
+            ]
+          ]
+        },
+        {
+          "id": "A1-07-14",
           "title": "Название страны",
           "text": "Перед большинством стран артикль не нужен. Так употребляются, например, Argentina и Rusia. У некоторых стран артикль входит в само название: El Salvador.",
           "examples": [
@@ -179,7 +194,7 @@ window.RIO_LESSONS[7] = {
           ]
         },
         {
-          "id": "A1-07-14",
+          "id": "A1-07-15",
           "title": "На каком языке говоришь",
           "text": "После hablar назови язык без артикля, если сообщаешь только, на каком языке человек говорит.",
           "comparison": [
@@ -207,7 +222,7 @@ window.RIO_LESSONS[7] = {
       "html": "",
       "studyPoints": [
         {
-          "id": "A1-07-15",
+          "id": "A1-07-16",
           "title": "Один целый предмет вместо вещества или порции",
           "text": "Без артикля pollo может означать курицу как еду. Un pollo называет одну целую курицу.",
           "comparison": [
@@ -235,7 +250,7 @@ window.RIO_LESSONS[7] = {
       "html": "",
       "studyPoints": [
         {
-          "id": "A1-07-16",
+          "id": "A1-07-17",
           "title": "Предлог de с артиклем el",
           "text": "Если после предлога de стоит артикль el, они сливаются в del.",
           "example": [
@@ -244,7 +259,7 @@ window.RIO_LESSONS[7] = {
           ]
         },
         {
-          "id": "A1-07-17",
+          "id": "A1-07-18",
           "title": "Предлог a с артиклем el",
           "text": "Если после предлога a стоит определённый артикль el, пиши al.",
           "example": [
@@ -259,7 +274,7 @@ window.RIO_LESSONS[7] = {
       "html": "",
       "studyPoints": [
         {
-          "id": "A1-07-18",
+          "id": "A1-07-19",
           "title": "El agua",
           "text": "Agua — женского рода, но перед ударным начальным a в единственном числе ставится el, а не la.",
           "example": [
@@ -404,6 +419,19 @@ window.RIO_LESSONS[7] = {
       "rule": "A1-07-12"
     },
     {
+      "prompt": "Тебе нужно заполнить анкету, но у тебя нет ручки.",
+      "instruction": "Скажи: «У меня нет шариковой ручки».",
+      "answer": "No tengo lapicera.",
+      "rule": "A1-07-13",
+      "accepted": [
+        "Yo no tengo lapicera.",
+        "No tengo una lapicera.",
+        "Yo no tengo una lapicera.",
+        "No tengo ninguna lapicera.",
+        "Yo no tengo ninguna lapicera."
+      ]
+    },
+    {
       "prompt": "Тебя спрашивают: <button type=\"button\" class=\"es\" lang=\"es-AR\">¿De dónde sos?</button> — «Откуда ты?»",
       "instruction": "Ответь: «Я из Аргентины».",
       "answer": "Soy de Argentina.",
@@ -411,13 +439,13 @@ window.RIO_LESSONS[7] = {
         "Soy de la Argentina",
         "Yo soy de Argentina."
       ],
-      "rule": "A1-07-13"
+      "rule": "A1-07-14"
     },
     {
       "prompt": "",
       "instruction": "Спроси собеседника: «Ты говоришь по-русски?»",
       "answer": "¿Hablás ruso?",
-      "rule": "A1-07-14",
+      "rule": "A1-07-15",
       "accepted": [
         "¿Hablás ruso vos?",
         "¿Vos hablás ruso?"
@@ -430,7 +458,7 @@ window.RIO_LESSONS[7] = {
       "accepted": [
         "Quiero un pollo entero para Marta."
       ],
-      "rule": "A1-07-15"
+      "rule": "A1-07-16"
     },
     {
       "prompt": "На фотографии видна семья преподавателя.",
@@ -439,25 +467,47 @@ window.RIO_LESSONS[7] = {
       "accepted": [
         "Es la familia del maestro."
       ],
-      "rule": "A1-07-16"
+      "rule": "A1-07-17"
     },
     {
       "prompt": "Ты отвечаешь на вопрос <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Adónde vas?</button> — «Куда ты идёшь?»",
       "instruction": "Скажи: «Я иду в центр».",
       "answer": "Voy al centro.",
-      "rule": "A1-07-17"
+      "rule": "A1-07-18"
     },
     {
       "prompt": "Речь о воде, которую вы взяли с собой.",
       "instruction": "Скажи: «Вода для Лео».",
       "answer": "El agua es para Leo.",
-      "rule": "A1-07-18"
+      "rule": "A1-07-19"
     }
   ],
-  "practiceRevision": "articles-v99",
+  "practiceRevision": "articles-v140",
   "practiceMigration": {
-    "revision": "a1-07-linked-v1",
+    "revision": "a1-07-linked-v2",
+    "previousRevision": "a1-07-linked-v1",
     "from": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      null,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "legacyFrom": [
       null,
       12,
       3,
@@ -466,6 +516,7 @@ window.RIO_LESSONS[7] = {
       null,
       null,
       13,
+      null,
       null,
       null,
       null,
@@ -643,6 +694,15 @@ window.RIO_LESSONS[7] = {
       ]
     },
     "A1-07-13": {
+      "ruleHtml": "<h4>Отсутствие предмета</h4><p class=\"study-explanation\">Если после <button type=\"button\" class=\"es\" lang=\"es-AR\">no tener</button> сообщаешь, что какого-либо предмета нет, в единственном числе возможны оба варианта: с неопределённым артиклем <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">una</button> и без артикля. Без артикля такая фраза часто звучит естественнее. Если речь о конкретном предмете, определённый артикль сохраняется.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo auto. / No tengo un auto.</button><br><span class=\"ru\">У меня нет машины.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo el auto de Pablo.</button><br><span class=\"ru\">У меня нет машины Пабло.</span></p><p>Отсутствие предмета с <button type=\"button\" class=\"es\" lang=\"es-AR\">no hay</button> подробно рассмотрим в <a href=\"#a1-19/lesson\">A1-19 «Наличие с hay»</a>.</p>",
+      "words": [
+        [
+          "шариковая ручка",
+          "lapicera"
+        ]
+      ]
+    },
+    "A1-07-14": {
       "ruleHtml": "<h4>Название страны</h4><p class=\"study-explanation\">Перед большинством стран артикль не нужен. Так употребляются, например, <button type=\"button\" class=\"es\" lang=\"es-AR\">Argentina</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">Rusia</button>. У некоторых стран артикль входит в само название: <button type=\"button\" class=\"es\" lang=\"es-AR\">El Salvador</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy de Rusia.</button><br><span class=\"ru\">Я из России.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vivo en Rusia.</button><br><span class=\"ru\">Я живу в России.</span></p>",
       "words": [
         [
@@ -651,7 +711,7 @@ window.RIO_LESSONS[7] = {
         ]
       ]
     },
-    "A1-07-14": {
+    "A1-07-15": {
       "ruleHtml": "<h4>На каком языке говоришь</h4><p class=\"study-explanation\">После <button type=\"button\" class=\"es\" lang=\"es-AR\">hablar</button> назови язык без артикля, если сообщаешь только, на каком языке человек говорит.</p><p><strong>Сравни:</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Leo habla español.</button><br><span class=\"ru\">Лео говорит по-испански.</span> <span>Просто называем язык: артикля нет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El español es importante acá.</button><br><span class=\"ru\">Испанский здесь важен.</span> <span>Говорим о самом языке: <button type=\"button\" class=\"es\" lang=\"es-AR\">el español</button> — подлежащее.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Habla un español muy claro.</button><br><span class=\"ru\">Он говорит на очень понятном испанском.</span> <span>Описываем, какая у него речь: ставим <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button>.</span></p>",
       "words": [
         [
@@ -664,7 +724,7 @@ window.RIO_LESSONS[7] = {
         ]
       ]
     },
-    "A1-07-15": {
+    "A1-07-16": {
       "ruleHtml": "<h4>Один целый предмет вместо вещества или порции</h4><p class=\"study-explanation\">Без артикля <button type=\"button\" class=\"es\" lang=\"es-AR\">pollo</button> может означать курицу как еду. <button type=\"button\" class=\"es\" lang=\"es-AR\">Un pollo</button> называет одну целую курицу.</p><p><strong>Сравни:</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiero pollo.</button><br><span class=\"ru\">Я хочу курицу.</span> <span>Речь о курице как о еде, без указания количества.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiero un pollo.</button><br><span class=\"ru\">Я хочу одну целую курицу.</span> <span>Речь об одной штуке.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Quiero el pollo.</button><br><span class=\"ru\">Я хочу ту курицу.</span> <span>Собеседник понимает, о какой именно речь.</span></p>",
       "words": [
         [
@@ -673,7 +733,7 @@ window.RIO_LESSONS[7] = {
         ]
       ]
     },
-    "A1-07-16": {
+    "A1-07-17": {
       "ruleHtml": "<h4>Предлог <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> с артиклем <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button></h4><p class=\"study-explanation\">Если после предлога <button type=\"button\" class=\"es\" lang=\"es-AR\">de</button> стоит артикль <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button>, они сливаются в <button type=\"button\" class=\"es\" lang=\"es-AR\">del</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Es el hijo del profesor.</button><br><span class=\"ru\">Это сын преподавателя.</span></p>",
       "words": [
         [
@@ -686,7 +746,7 @@ window.RIO_LESSONS[7] = {
         ]
       ]
     },
-    "A1-07-17": {
+    "A1-07-18": {
       "ruleHtml": "<h4>Предлог <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button> с артиклем <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button></h4><p class=\"study-explanation\">Если после предлога <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button> стоит определённый артикль <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button>, пиши <button type=\"button\" class=\"es\" lang=\"es-AR\">al</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vamos al centro.</button><br><span class=\"ru\">Мы идём в центр.</span></p>",
       "words": [
         [
@@ -695,7 +755,7 @@ window.RIO_LESSONS[7] = {
         ]
       ]
     },
-    "A1-07-18": {
+    "A1-07-19": {
       "ruleHtml": "<h4><button type=\"button\" class=\"es\" lang=\"es-AR\">El agua</button></h4><p class=\"study-explanation\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Agua</button> — женского рода, но перед ударным начальным <button type=\"button\" class=\"es\" lang=\"es-AR\">a</button> в единственном числе ставится <button type=\"button\" class=\"es\" lang=\"es-AR\">el</button>, а не <button type=\"button\" class=\"es\" lang=\"es-AR\">la</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El agua es para Marta.</button><br><span class=\"ru\">Вода для Марты.</span></p>",
       "words": [
         [
@@ -739,13 +799,13 @@ window.RIO_LESSONS[7] = {
     ],
     "remove": []
   },
-  "12": {
+  "13": {
     "add": [
       "Yo soy de la Argentina."
     ],
     "remove": []
   },
-  "14": {
+  "15": {
     "add": [
       "Yo quiero un pollo para Marta.",
       "Yo quiero un pollo entero para Marta.",
@@ -754,13 +814,13 @@ window.RIO_LESSONS[7] = {
     ],
     "remove": []
   },
-  "16": {
+  "17": {
     "add": [
       "Yo voy al centro."
     ],
     "remove": []
   },
-  "17": {
+  "18": {
     "add": [
       "Para Leo es el agua."
     ],
@@ -799,6 +859,8 @@ window.RIO_LESSONS[7].verbFormContexts = [
   ["Без артикля","soy médico.",["soy"]],
   ["Без артикля","¿querés agua?",["querés"]],
   ["Без артикля","tengo fotos.",["tengo"]],
+  ["Без артикля","no tengo auto. / no tengo un auto.",["tengo"]],
+  ["Без артикля","no tengo el auto de pablo.",["tengo"]],
   ["Без артикля","soy de rusia.",["soy"]],
   ["Без артикля","vivo en rusia.",["vivo"]],
   ["Без артикля","leo habla español.",["habla"]],
