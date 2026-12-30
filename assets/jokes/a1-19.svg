@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 200">
+  <rect width="550" height="200" fill="#e3eee7"/>
+  <rect y="147" width="550" height="53" fill="#bfd9ca"/>
+  <path d="M0 147h550" stroke="#a6c5b5" stroke-width="3"/>
+  <ellipse cx="279" cy="188" rx="231" ry="8" fill="#93b6a4" opacity=".45"/>
+  <!-- Window, curtains and afternoon light -->
+  <rect x="50" y="18" width="125" height="93" rx="5" fill="#f6f3dd" stroke="#a5c5b5" stroke-width="5"/>
+  <path d="M112 20v89M52 64h121" stroke="#a5c5b5" stroke-width="3"/>
+  <circle cx="146" cy="40" r="13" fill="#e4c48a"/>
+  <path d="M49 15h-14v107h35Q63 66 79 18zM176 15h14v107h-35q11-56-9-104z" fill="#85af9b"/>
+  <!-- Bed, with an ordinary mattress and blanket -->
+  <rect x="191" y="87" width="20" height="88" rx="5" fill="#597c70"/>
+  <rect x="197" y="116" width="239" height="47" rx="7" fill="#6c9081"/>
+  <rect x="208" y="111" width="229" height="34" rx="10" fill="#f6f3dd"/>
+  <rect x="216" y="112" width="57" height="23" rx="8" fill="#fbfaf2" stroke="#d1dfd3" stroke-width="2"/>
+  <path d="M274 113h151q12 0 12 13v35H274z" fill="#82b1a1"/>
+  <path d="M288 113v48m49-48v48m49-48v48" stroke="#a5ccbb" stroke-width="2" opacity=".8"/>
+  <path d="M207 162v17M425 162v17" stroke="#476c60" stroke-width="10" stroke-linecap="round"/>
+  <!-- Bedside table and lamp -->
+  <rect x="452" y="125" width="56" height="46" rx="5" fill="#b7a282"/>
+  <rect x="458" y="131" width="44" height="13" rx="2" fill="#dfcaab"/>
+  <circle cx="480" cy="138" r="2" fill="#59766a"/>
+  <path d="M480 125V102" stroke="#59766a" stroke-width="4"/>
+  <path d="M469 85h22l8 20h-38z" fill="#e4c48a"/>
+  <path d="M460 170v11M500 170v11" stroke="#83745f" stroke-width="4" stroke-linecap="round"/>
+  <!-- A person standing beside the bed -->
+  <path d="M109 100q-19 4-25 29l-5 32h66l-5-35q-5-23-23-26z" fill="#4f897a"/>
+  <path d="M97 73q-2-21 19-22 23 0 23 23l-2 12q-5 17-21 17-17 0-19-18z" fill="#cfa17c"/>
+  <path d="M96 73Q88 52 113 46q24-5 29 18l-9-3-8-8q-9 15-29 20z" fill="#405a55"/>
+  <circle cx="133" cy="75" r="2.3" fill="#344b46"/>
+  <path d="M132 87q4 2 8 0" stroke="#8e5d46" fill="none" stroke-width="2" stroke-linecap="round"/>
+  <path d="M138 114q11 10 24 15l14-2" fill="none" stroke="#cfa17c" stroke-width="9" stroke-linecap="round"/>
+  <path d="M98 161v28m30-28v28" stroke="#405a55" stroke-width="12" stroke-linecap="round"/>
+  <path d="M96 189h-11m45 0h12" stroke="#344b46" stroke-width="6" stroke-linecap="round"/>
+</svg>
