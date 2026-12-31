@@ -574,3 +574,7 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 .lesson-exception{margin-block:1rem;padding:.5rem .75rem;border-inline-start:3px solid #a6b6ac;background:#f0f2f1;border-radius:0 8px 8px 0;}
 .lesson-exception>p:first-child{margin-block-start:0;}
 .lesson-exception>p:last-child{margin-block-end:0;}
+
+/* A1-21: keep complete words in all dictionary columns, including on phones. */
+@media(max-width:600px){#content article .reference-table.a121-dictionary{table-layout:auto;font-size:.9em}#content article .reference-table.a121-dictionary :is(th,td,.es,.etymology-note){overflow-wrap:normal!important;word-break:normal!important;hyphens:none;white-space:normal}#content article .reference-table.a121-dictionary :is(th,td){padding-inline:5px}#content article .reference-table.a121-dictionary .etymology-note{font-size:.9em}}
+@media(max-width:360px){#content article .reference-table.a121-dictionary{font-size:.83em}#content article .reference-table.a121-dictionary :is(th,td){padding-inline:3px}}
