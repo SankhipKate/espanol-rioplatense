@@ -124,6 +124,9 @@ function theory(){
 }
 addEventListener("resize",alignGenderTables);
 function openLessonSection(event,number,id){if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();go(number);if(id)requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}))}
+function details(){
+  return '<p class="details-intro">Дополнительный разбор темы. Для прохождения урока и практики запоминать этот материал не нужно.</p>'+(lesson.details||[]).map(section=>card(section.title,'<div class="details-content">'+section.html+'</div>',section.id||'')).join('');
+}
 function joke(){
   const lines=lesson.joke.lines.slice(0,count).map((line,i)=>{const ru=line.length===3?line[1]:line[0],sp=line.length===3?line[2]:line[1];return '<div class="joke-line"><button class="joke-ru" onclick="reveal('+i+')">'+ru+'</button><span class="translation" id="joke-'+i+'" '+(revealed[i]?'':'hidden')+'>'+es(sp)+'</span></div>'}).join('');
   const words=lesson.jokeDictionary||lesson.dictionary||[];
@@ -183,7 +186,7 @@ function returnToRuleExercise(){
     if(start!==null&&end!==null)field.setSelectionRange(start,end);
   }
 }
-const routeTabs=['lesson','practice','joke'];
+const routeTabs=['lesson','practice','joke','details'];
 let courseRoutesReady=false, appliedCourseHash=null;
 function courseHash(){
   const level=$('level').value.toLowerCase();
@@ -205,7 +208,7 @@ function writeCourseAddress(replace=false){
 }
 function readCourseAddress(){
   if(location.hash==='#reviews')return {level:'reviews',id:0,tab:0};
-  const match=/^#([a-c][12])(?:-(\d+)(?:\/(lesson|practice|joke))?)?$/i.exec(location.hash);
+  const match=/^#([a-c][12])(?:-(\d+)(?:\/(lesson|practice|joke|details))?)?$/i.exec(location.hash);
   if(!match)return {level:'about',id:0,tab:0};
   const level=match[1].toUpperCase();
   if(![...$('level').options].some(option=>option.value===level))return {level:'about',id:0,tab:0};
@@ -252,7 +255,7 @@ if(title){
   }
 }else{
   heading.textContent=ready?lesson.title:'Уровень '+$('level').value;
-}$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml;const state=$('analytics-browser-state');if(state)state.textContent=window.RIO_ANALYTICS?.optedOut?'Подсчёт в этом браузере отключён.':'Подсчёт в этом браузере включён.'}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке',title?'Этот урок появится здесь отдельным файлом в составе курса.':'Уроки этого уровня ещё не опубликованы.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===0)alignGenderTables();if(ready&&tab===1&&$('field0'))restorePractice();if(ready){attachReports();wireVerbForms();alignReplyTranslations();}setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
+}$('tabs').innerHTML=ready&&lesson.tabs?lesson.tabs.map((t,i)=>'<button class="'+(tab===i?'active':'')+'" onclick="switchTab('+i+')">'+t+'</button>').join(''):'';if(ready&&lesson.staticHtml){$('content').innerHTML=lesson.staticHtml;const state=$('analytics-browser-state');if(state)state.textContent=window.RIO_ANALYTICS?.optedOut?'Подсчёт в этом браузере отключён.':'Подсчёт в этом браузере включён.'}else if(ready&&lesson.tasks&&lesson.dialogue){$('content').innerHTML=[theory,practice,joke,details][tab]()}else if(currentCourse().errors?.has(unit)){$('content').innerHTML=card('Ошибка загрузки','Обнови страницу, чтобы загрузить урок.')}else{$('content').innerHTML=card('Материал в разработке',title?'Этот урок появится здесь отдельным файлом в составе курса.':'Уроки этого уровня ещё не опубликованы.')} $('pcic').hidden=!(ready&&lesson.pcicUrl&&tab===0);if(lesson?.pcicUrl){const link=$('pcic').querySelector('a');link.href=lesson.pcicUrl;link.textContent=lesson.pcicLabel||'Эта тема в грамматической программе Института Сервантеса';}if(ready&&tab===0)alignGenderTables();if(ready&&tab===1&&$('field0'))restorePractice();if(ready){attachReports();wireVerbForms();alignReplyTranslations();}setupPracticeHeight();if($('answer'))$('answer').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();check()}})}function activateStatic(i){staticActive=i;const current=$('static-current'),action=$('static-action');if(current)current.textContent=(i+1)+' / 10';if(action)action.textContent=staticSolved[i]?(i===9?'Завершить':'Далее'):'Проверить'}
 function editedStatic(i){if(staticSolved[i])staticSolved[i]=false;const note=$('static-note'+i);if(note)note.textContent='';if(i===staticActive&&$('static-action'))$('static-action').textContent='Проверить'}
 function verifyStatic(){if(staticSolved[staticActive]){if(staticActive<9){activateStatic(staticActive+1);$('static-field'+staticActive).focus()}else $('static-note9').textContent='Задание завершено.';return}const field=$('static-field'+staticActive),note=$('static-note'+staticActive),ok=norm(field.value)===norm(lesson.staticAnswers[staticActive]);note.textContent=ok?'Верно':'Попробуй ещё раз';if(ok){staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}}
 function exampleStatic(){const field=$('static-field'+staticActive),note=$('static-note'+staticActive);field.value=lesson.staticAnswers[staticActive];note.textContent='Ответ: '+lesson.staticAnswers[staticActive];staticSolved[staticActive]=true;$('static-action').textContent=staticActive===9?'Завершить':'Далее'}
@@ -744,7 +747,7 @@ function alignReplyTranslations(){
 
 // Use the Spanish forms present in each theory section, excluding its model table.
 function wireVerbForms(){
-  if(tab!==0||!lesson?.verbForms?.length)return;
+  if((tab!==0&&tab!==3)||!lesson?.verbForms?.length)return;
   const root=$('content'), known=new Map(), collator=new Intl.Collator('es-AR');
   const people=['yo','vos','él / ella / usted','nosotros / nosotras','ellos / ellas / ustedes'];
   const normalize=word=>word.normalize('NFC').toLocaleLowerCase('es-AR');
