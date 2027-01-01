@@ -134,7 +134,7 @@ window.RIO_LESSONS[7] = {
     },
     {
       "title": "Без артикля",
-      "html": "<!-- study-points:1-4 --><p>Отсутствие предмета с <button type=\"button\" class=\"es\" lang=\"es-AR\">no hay</button> подробно рассмотрим в <a href=\"#a1-19/lesson\">A1-19 «Наличие с hay»</a>.</p><!-- study-points:5-6 --><div class=\"future-notes article-determiners-note\"><p><b>Когда артикль не нужен</b></p><p>Указательное слово перед существительным заменяет артикль: <button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button> — «эта фотография». См. <a href=\"#a1-25/lesson\">A1‑25 «Указательные слова»</a>.</p><p>Когда просто называешь количество, артикль не нужен: <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги». См. <a href=\"#a1-10/lesson\">A1‑10 «Глагол tener, числительные»</a>.</p><p><b>Сравни:</b></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button><br><span class=\"ru\">«две книги»</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button><br><span class=\"ru\">«обе книги», о которых уже известно.</span></p></div>",
+      "html": "<!-- study-points:1-4 --><p>Отсутствие предмета с <button type=\"button\" class=\"es\" lang=\"es-AR\">no hay</button> подробно рассмотрим в <a href=\"#a1-19/lesson\">A1-19 «Наличие с hay»</a>.</p><!-- study-points:5-6 --><h4>Название учебного предмета</h4><p>После <button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button> название учебного предмета или специальности употребляется без артикля, если просто называем предмет изучения. Вариант с определённым артиклем тоже возможен, когда речь о самом объекте изучения.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Paula estudia historia.</button><br><span class=\"ru\">Паула изучает историю.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Estudio medicina.</button><br><span class=\"ru\">Я изучаю медицину.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Paula estudia la historia de Argentina.</button><br><span class=\"ru\">Паула изучает историю Аргентины.</span></p><p>Фраза <button type=\"button\" class=\"es\" lang=\"es-AR\">Paula estudia la historia</button> тоже грамматически допустима. В практике <a href=\"#a1-21/lesson\">A1-21</a> принимаются оба варианта.</p><h4>Занятия по расписанию</h4><p>В привычных сочетаниях с <button type=\"button\" class=\"es\" lang=\"es-AR\">tener</button> артикль может отсутствовать, если просто сообщаем о занятии или экзамене по расписанию. С неопределённым артиклем тоже правильно: выделяем одно занятие. Определённый артикль указывает на конкретное занятие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Tenés clase ahora? / ¿Tenés una clase ahora?</button><br><span class=\"ru\">У тебя сейчас занятие? Оба варианта правильны.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo la clase de historia a las diez.</button><br><span class=\"ru\">У меня урок истории в десять.</span></p><p>Подробно сочетания с <button type=\"button\" class=\"es\" lang=\"es-AR\">tener</button> в утвердительных фразах рассмотрим в A2-20.</p><div class=\"future-notes article-determiners-note\"><p><b>Когда артикль не нужен</b></p><p>Указательное слово перед существительным заменяет артикль: <button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button> — «эта фотография». См. <a href=\"#a1-25/lesson\">A1‑25 «Указательные слова»</a>.</p><p>Когда просто называешь количество, артикль не нужен: <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги». См. <a href=\"#a1-10/lesson\">A1‑10 «Глагол tener, числительные»</a>.</p><p><b>Сравни:</b></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button><br><span class=\"ru\">«две книги»</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button><br><span class=\"ru\">«обе книги», о которых уже известно.</span></p></div>",
       "studyPoints": [
         {
           "id": "A1-07-10",
@@ -157,10 +157,24 @@ window.RIO_LESSONS[7] = {
         {
           "id": "A1-07-12",
           "title": "Несколько предметов без уточнения",
-          "text": "Можно назвать вид предметов во множественном числе, не уточняя число и не выделяя конкретную группу.",
+          "text": "Можно назвать вид предметов во множественном числе, не уточняя число и не выделяя конкретную группу. После предлога en также можно назвать способ работы, не уточняя, в каких именно группах или парах.",
           "example": [
             "Tengo fotos.",
             "У меня есть фотографии."
+          ],
+          "examples": [
+            [
+              "Trabajamos en grupos.",
+              "Мы работаем в группах."
+            ],
+            [
+              "Trabajamos en parejas.",
+              "Мы работаем в парах."
+            ],
+            [
+              "Trabajamos en los grupos de ayer.",
+              "Мы работаем в группах, в которых работали вчера."
+            ]
           ]
         },
         {
@@ -685,7 +699,7 @@ window.RIO_LESSONS[7] = {
       ]
     },
     "A1-07-12": {
-      "ruleHtml": "<h4>Несколько предметов без уточнения</h4><p class=\"study-explanation\">Можно назвать вид предметов во множественном числе, не уточняя число и не выделяя конкретную группу.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo fotos.</button><br><span class=\"ru\">У меня есть фотографии.</span></p>",
+      "ruleHtml": "<h4>Несколько предметов без уточнения</h4><p class=\"study-explanation\">Можно назвать вид предметов во множественном числе, не уточняя число и не выделяя конкретную группу.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo fotos.</button><br><span class=\"ru\">У меня есть фотографии.</span></p><p>После <button type=\"button\" class=\"es\" lang=\"es-AR\">en</button> также можно назвать способ работы, не уточняя, в каких именно группах или парах.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en grupos.</button><br><span class=\"ru\">Мы работаем в группах.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en parejas.</button><br><span class=\"ru\">Мы работаем в парах.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en los grupos de ayer.</button><br><span class=\"ru\">Мы работаем в группах, в которых работали вчера.</span></p>",
       "words": [
         [
           "фотография",
