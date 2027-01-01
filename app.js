@@ -58,7 +58,7 @@ function hintStudyMark(group,key){
   return valid.length?' <small class="conjugation-mark" aria-label="'+valid.join(', ')+'">'+valid.map(code=>code.slice(-2)).join(' · ')+'</small>':'';
 }
 function theory(){
-  const goal=lesson.objective?card('Цель урока','<p>'+lesson.objective+'</p>'+(lesson.estimatedDuration?'<p class="usage-note">Примерное время: '+lesson.estimatedDuration+'.</p>':'')):'';
+  const duration=lesson.estimatedDuration?'<p class="usage-note">Примерное время: '+lesson.estimatedDuration+'.</p>':'';
   const seenTopics=new Set();
   const annotate=(html,notes=[])=>{
     const entries=[];
@@ -120,7 +120,7 @@ function theory(){
   const vocab=words.length?card('Словарь',annotate(dictionary(words,!!lesson.vocabularyOrdered,lesson.etymology||{},lesson.history?.vocabulary||{},lesson.dictionaryClass)+(lesson.afterVocabulary||''),refs.vocabulary)):'';
   const pronouns=lesson.pronounNote?card('Когда нужны местоимения',lesson.pronounNote,'lesson-4-pronouns'):'';
   const opening=lesson.openingTable;
-  return goal+(opening?card(opening.title,opening.html):'')+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
+  return duration+(opening?card(opening.title,opening.html):'')+dialogue+sections+legacyTheory+legacyConjugation+examples+pronouns+vocab+'<p><button class="primary" onclick="switchTab(1)">К практике</button></p>';
 }
 addEventListener("resize",alignGenderTables);
 function openLessonSection(event,number,id){if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();go(number);if(id)requestAnimationFrame(()=>$(id)?.scrollIntoView({block:'start'}))}
