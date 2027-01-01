@@ -578,3 +578,12 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 /* A1-21: keep complete words in all dictionary columns, including on phones. */
 @media(max-width:600px){#content article .reference-table.a121-dictionary{table-layout:auto;font-size:.9em}#content article .reference-table.a121-dictionary :is(th,td,.es,.etymology-note){overflow-wrap:normal!important;word-break:normal!important;hyphens:none;white-space:normal}#content article .reference-table.a121-dictionary :is(th,td){padding-inline:5px}#content article .reference-table.a121-dictionary .etymology-note{font-size:.9em}}
 @media(max-width:360px){#content article .reference-table.a121-dictionary{font-size:.83em}#content article .reference-table.a121-dictionary :is(th,td){padding-inline:3px}}
+
+/* Optional deeper explanation: constrain tables to their own scrolling area. */
+.details-intro{color:#656b67;margin:0 0 18px}
+.details-content,.details-table-scroll{max-width:100%;min-width:0;overflow-x:auto}
+.details-content table{max-width:100%}
+.details-content .reference-table:not(.pronoun-overview-table){width:100%;table-layout:fixed}
+#content article .details-content :is(th,td,.es){white-space:normal;overflow-wrap:break-word;word-break:normal}
+.details-content .details-table-scroll td{vertical-align:top}
+@media(max-width:620px){main>#tabs{flex-wrap:wrap;gap:5px} main>#tabs button{padding-inline:10px;font-size:.93rem}.details-content :is(td,th){padding-inline:6px}}
