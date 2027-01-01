@@ -587,3 +587,8 @@ html{scroll-padding-block-start:calc(var(--course-header-height,80px) + var(--co
 #content article .details-content :is(th,td,.es){white-space:normal;overflow-wrap:break-word;word-break:normal}
 .details-content .details-table-scroll td{vertical-align:top}
 @media(max-width:620px){main>#tabs{flex-wrap:wrap;gap:5px} main>#tabs button{padding-inline:10px;font-size:.93rem}.details-content :is(td,th){padding-inline:6px}}
+
+/* The standalone gender comparison is not part of the aligned theory table group. */
+#content article .details-content .l5-table{width:100%;max-width:38rem;table-layout:fixed}
+#content article .details-content .l5-table col{width:50%}
+#content article .details-content .l5-table :is(th,td){width:50%;overflow-wrap:normal;word-break:normal}
