@@ -134,102 +134,8 @@ window.RIO_LESSONS[7] = {
     },
     {
       "title": "Без артикля",
-      "html": "<!-- study-points:1-4 --><p>Отсутствие предмета с <button type=\"button\" class=\"es\" lang=\"es-AR\">no hay</button> подробно рассмотрим в <a href=\"#a1-19/lesson\">A1-19 «Наличие с hay»</a>.</p><!-- study-points:5-6 --><h4>Название учебного предмета</h4><p>После <button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button> название учебного предмета или специальности употребляется без артикля, если просто называем предмет изучения. Вариант с определённым артиклем тоже возможен, когда речь о самом объекте изучения.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Paula estudia historia.</button><br><span class=\"ru\">Паула изучает историю.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Estudio medicina.</button><br><span class=\"ru\">Я изучаю медицину.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Paula estudia la historia de Argentina.</button><br><span class=\"ru\">Паула изучает историю Аргентины.</span></p><p>Фраза <button type=\"button\" class=\"es\" lang=\"es-AR\">Paula estudia la historia</button> тоже грамматически допустима. В практике <a href=\"#a1-21/lesson\">A1-21</a> принимаются оба варианта.</p><h4>Занятия по расписанию</h4><p>В привычных сочетаниях с <button type=\"button\" class=\"es\" lang=\"es-AR\">tener</button> артикль может отсутствовать, если просто сообщаем о занятии или экзамене по расписанию. С неопределённым артиклем тоже правильно: выделяем одно занятие. Определённый артикль указывает на конкретное занятие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Tenés clase ahora? / ¿Tenés una clase ahora?</button><br><span class=\"ru\">У тебя сейчас занятие? Оба варианта правильны.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo la clase de historia a las diez.</button><br><span class=\"ru\">У меня урок истории в десять.</span></p><p>Подробно сочетания с <button type=\"button\" class=\"es\" lang=\"es-AR\">tener</button> в утвердительных фразах рассмотрим в A2-20.</p><div class=\"future-notes article-determiners-note\"><p><b>Когда артикль не нужен</b></p><p>Указательное слово перед существительным заменяет артикль: <button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button> — «эта фотография». См. <a href=\"#a1-25/lesson\">A1‑25 «Указательные слова»</a>.</p><p>Когда просто называешь количество, артикль не нужен: <button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button> — «две книги». См. <a href=\"#a1-10/lesson\">A1‑10 «Глагол tener, числительные»</a>.</p><p><b>Сравни:</b></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button><br><span class=\"ru\">«две книги»</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button><br><span class=\"ru\">«обе книги», о которых уже известно.</span></p></div>",
-      "studyPoints": [
-        {
-          "id": "A1-07-10",
-          "title": "Профессия после ser",
-          "text": "Если после ser просто называешь профессию, не ставь артикль.",
-          "example": [
-            "Soy médico.",
-            "Я врач."
-          ]
-        },
-        {
-          "id": "A1-07-11",
-          "title": "Вещество без уточнения",
-          "text": "Если просто называешь вещество, а не его порцию или конкретное количество, употребляй слово без артикля.",
-          "example": [
-            "¿Querés agua?",
-            "Хочешь воды?"
-          ]
-        },
-        {
-          "id": "A1-07-12",
-          "title": "Несколько предметов без уточнения",
-          "text": "Можно назвать вид предметов во множественном числе, не уточняя число и не выделяя конкретную группу. После предлога en также можно назвать способ работы, не уточняя, в каких именно группах или парах.",
-          "example": [
-            "Tengo fotos.",
-            "У меня есть фотографии."
-          ],
-          "examples": [
-            [
-              "Trabajamos en grupos.",
-              "Мы работаем в группах."
-            ],
-            [
-              "Trabajamos en parejas.",
-              "Мы работаем в парах."
-            ],
-            [
-              "Trabajamos en los grupos de ayer.",
-              "Мы работаем в группах, в которых работали вчера."
-            ]
-          ]
-        },
-        {
-          "id": "A1-07-13",
-          "title": "Отсутствие предмета",
-          "text": "Если после no tener сообщаешь, что какого-либо предмета нет, в единственном числе возможны оба варианта: с неопределённым артиклем un / una и без артикля. Без артикля такая фраза часто звучит естественнее. Если речь о конкретном предмете, определённый артикль сохраняется.",
-          "examples": [
-            [
-              "No tengo auto. / No tengo un auto.",
-              "У меня нет машины."
-            ],
-            [
-              "No tengo el auto de Pablo.",
-              "У меня нет машины Пабло."
-            ]
-          ]
-        },
-        {
-          "id": "A1-07-14",
-          "title": "Название страны",
-          "text": "Перед большинством стран артикль не нужен. Так употребляются, например, Argentina и Rusia. У некоторых стран артикль входит в само название: El Salvador.",
-          "examples": [
-            [
-              "Soy de Rusia.",
-              "Я из России."
-            ],
-            [
-              "Vivo en Rusia.",
-              "Я живу в России."
-            ]
-          ]
-        },
-        {
-          "id": "A1-07-15",
-          "title": "На каком языке говоришь",
-          "text": "После hablar назови язык без артикля, если сообщаешь только, на каком языке человек говорит.",
-          "comparison": [
-            [
-              "Leo habla español.",
-              "Лео говорит по-испански.",
-              "Просто называем язык: артикля нет."
-            ],
-            [
-              "El español es importante acá.",
-              "Испанский здесь важен.",
-              "Говорим о самом языке: el español — подлежащее."
-            ],
-            [
-              "Habla un español muy claro.",
-              "Он говорит на очень понятном испанском.",
-              "Описываем, какая у него речь: ставим un."
-            ]
-          ]
-        }
-      ]
+      "html": "<div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-07-10\"><div class=\"study-mark\"><span>A1-07-10</span></div><h4 class=\"study-heading\">Профессия после <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button></h4><p class=\"study-explanation\">Артикля нет, если после <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button> называется только профессия.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy médico.</button><br><span class=\"ru\">Я врач.</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-07-11\"><div class=\"study-mark\"><span>A1-07-11</span></div><h4 class=\"study-heading\">Вещество без уточнения</h4><p class=\"study-explanation\">Артикля нет, если называем вещество без указания конкретной порции или количества.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Querés agua?</button><br><span class=\"ru\">Хочешь воды?</span></p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-07-12\"><div class=\"study-mark\"><span>A1-07-12</span></div><h4 class=\"study-heading\">Несколько предметов без уточнения</h4><p class=\"study-explanation\">Артикля нет, если существительное во множественном числе обозначает предметы без уточнения их количества и без указания на конкретные предметы.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo fotos.</button><br><span class=\"ru\">У меня есть фотографии.</span></p><p>Артикль также может отсутствовать в выражениях, обозначающих способ действия.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en grupos.</button><br><span class=\"ru\">Мы работаем в группах.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en parejas.</button><br><span class=\"ru\">Мы работаем в парах.</span></p><p><strong>Сравни:</strong> определённый артикль нужен, если речь о конкретных группах, в которых работали вчера.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en los grupos de ayer.</button><br><span class=\"ru\">Мы работаем в группах, в которых работали вчера.</span></p><p>Эти выражения используются в <a href=\"#a1-21/lesson\">A1-21 «Порядок слов в предложении»</a>.</p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-07-13\"><div class=\"study-mark\"><span>A1-07-13</span></div><h4 class=\"study-heading\">Отсутствие предмета</h4><p class=\"study-explanation\">Артикль можно опустить, если после <button type=\"button\" class=\"es\" lang=\"es-AR\">no tener</button> сообщаем об отсутствии какого-либо предмета. В единственном числе оба варианта правильны: без артикля и с неопределённым <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">una</button>. Без артикля такая фраза часто звучит естественнее.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo auto.</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo un auto.</button><br><span class=\"ru\">У меня нет машины.</span></p><p>Если речь о конкретном предмете, определённый артикль сохраняется.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo el auto de Pablo.</button><br><span class=\"ru\">У меня нет машины Пабло.</span></p><p>Отсутствие предмета с <button type=\"button\" class=\"es\" lang=\"es-AR\">no hay</button> подробно рассмотрим в <a href=\"#a1-19/lesson\">A1-19 «Наличие с hay»</a>.</p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-07-14\"><div class=\"study-mark\"><span>A1-07-14</span></div><h4 class=\"study-heading\">Название страны</h4><p class=\"study-explanation\">Артикля нет перед большинством названий стран: например, <button type=\"button\" class=\"es\" lang=\"es-AR\">Argentina</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">Rusia</button>. Для <button type=\"button\" class=\"es\" lang=\"es-AR\">Argentina</button> допустим и вариант <button type=\"button\" class=\"es\" lang=\"es-AR\">la Argentina</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy de Rusia.</button><br><span class=\"ru\">Я из России.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vivo en Rusia.</button><br><span class=\"ru\">Я живу в России.</span></p><p>У некоторых стран артикль входит в само название, например <button type=\"button\" class=\"es\" lang=\"es-AR\">El Salvador</button>.</p></div><div class=\"study-point\" tabindex=\"-1\" id=\"rule-A1-07-15\"><div class=\"study-mark\"><span>A1-07-15</span></div><h4 class=\"study-heading\">На каком языке говоришь</h4><p class=\"study-explanation\">Артикль можно опустить, если после <button type=\"button\" class=\"es\" lang=\"es-AR\">hablar</button> просто называем язык, на котором говорит человек. В нейтральной речи естественен вариант без артикля.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Leo habla español.</button><br><span class=\"ru\">Лео говорит по-испански.</span></p><p>Если говорим о языке как о подлежащем, используется определённый артикль.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El español es importante acá.</button><br><span class=\"ru\">Испанский здесь важен.</span></p><p>Если описываем, какая у человека речь, возможен неопределённый артикль.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Habla un español muy claro.</button><br><span class=\"ru\">Он говорит на очень понятном испанском.</span></p></div><h4>Название учебного предмета</h4><p>Артикль можно опустить, если после <button type=\"button\" class=\"es\" lang=\"es-AR\">estudiar</button> называем учебный предмет или специальность. В таких фразах естественен вариант без артикля.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Paula estudia historia.</button><br><span class=\"ru\">Паула изучает историю.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Estudio medicina.</button><br><span class=\"ru\">Я изучаю медицину.</span></p><p>Определённый артикль возможен, если речь об истории как объекте изучения, например об истории определённой страны.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Paula estudia la historia de Argentina.</button><br><span class=\"ru\">Паула изучает историю Аргентины.</span></p><h4>Занятия по расписанию</h4><p>Артикль можно опустить в привычных сочетаниях с <button type=\"button\" class=\"es\" lang=\"es-AR\">tener</button>, когда сообщаем о занятии или экзамене по расписанию. С неопределённым артиклем тоже правильно: выделяем одно занятие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Tenés clase ahora?</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">¿Tenés una clase ahora?</button><br><span class=\"ru\">У тебя сейчас занятие?</span></p><p>Определённый артикль указывает на конкретное занятие.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo la clase de historia a las diez.</button><br><span class=\"ru\">У меня урок истории в десять.</span></p><p>Подробно сочетания с <button type=\"button\" class=\"es\" lang=\"es-AR\">tener</button> в утвердительных фразах рассмотрим в A2-20.</p><h4>Указательные слова</h4><p>Артикля нет, если перед существительным стоит указательное слово.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">esta foto</button><br><span class=\"ru\">эта фотография</span></p><p>Подробнее — <a href=\"#a1-25/lesson\">A1-25 «Указательные слова»</a>.</p><h4>Числительные</h4><p>Артикля нет, если просто называем количество, не выделяя конкретные предметы.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">dos libros</button><br><span class=\"ru\">две книги</span></p><p><strong>Сравни:</strong> определённый артикль нужен, если речь об обоих конкретных предметах, о которых уже известно.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">los dos libros</button><br><span class=\"ru\">обе книги</span></p><p>Подробнее — <a href=\"#a1-10/lesson\">A1-10 «Глагол tener, числительные»</a>.</p>",
+      "studyPoints": []
     },
     {
       "title": "Сравни: одна фраза, три варианта",
@@ -681,7 +587,7 @@ window.RIO_LESSONS[7] = {
       ]
     },
     "A1-07-10": {
-      "ruleHtml": "<h4>Профессия после <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button></h4><p class=\"study-explanation\">Если после <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button> просто называешь профессию, не ставь артикль.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy médico.</button><br><span class=\"ru\">Я врач.</span></p>",
+      "ruleHtml": "<h4>Профессия после <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button></h4><p class=\"study-explanation\">Артикля нет, если после <button type=\"button\" class=\"es\" lang=\"es-AR\">ser</button> называется только профессия.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy médico.</button><br><span class=\"ru\">Я врач.</span></p>",
       "words": [
         [
           "преподаватель / преподавательница",
@@ -690,7 +596,7 @@ window.RIO_LESSONS[7] = {
       ]
     },
     "A1-07-11": {
-      "ruleHtml": "<h4>Вещество без уточнения</h4><p class=\"study-explanation\">Если просто называешь вещество, а не его порцию или конкретное количество, употребляй слово без артикля.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Querés agua?</button><br><span class=\"ru\">Хочешь воды?</span></p>",
+      "ruleHtml": "<h4>Вещество без уточнения</h4><p class=\"study-explanation\">Артикля нет, если называем вещество без указания конкретной порции или количества.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">¿Querés agua?</button><br><span class=\"ru\">Хочешь воды?</span></p>",
       "words": [
         [
           "вода",
@@ -699,7 +605,7 @@ window.RIO_LESSONS[7] = {
       ]
     },
     "A1-07-12": {
-      "ruleHtml": "<h4>Несколько предметов без уточнения</h4><p class=\"study-explanation\">Можно назвать вид предметов во множественном числе, не уточняя число и не выделяя конкретную группу.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo fotos.</button><br><span class=\"ru\">У меня есть фотографии.</span></p><p>После <button type=\"button\" class=\"es\" lang=\"es-AR\">en</button> также можно назвать способ работы, не уточняя, в каких именно группах или парах.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en grupos.</button><br><span class=\"ru\">Мы работаем в группах.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en parejas.</button><br><span class=\"ru\">Мы работаем в парах.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en los grupos de ayer.</button><br><span class=\"ru\">Мы работаем в группах, в которых работали вчера.</span></p>",
+      "ruleHtml": "<h4>Несколько предметов без уточнения</h4><p class=\"study-explanation\">Артикля нет, если существительное во множественном числе обозначает предметы без уточнения их количества и без указания на конкретные предметы.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Tengo fotos.</button><br><span class=\"ru\">У меня есть фотографии.</span></p><p>Артикль также может отсутствовать в выражениях, обозначающих способ действия.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en grupos.</button><br><span class=\"ru\">Мы работаем в группах.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en parejas.</button><br><span class=\"ru\">Мы работаем в парах.</span></p><p><strong>Сравни:</strong> определённый артикль нужен, если речь о конкретных группах, в которых работали вчера.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Trabajamos en los grupos de ayer.</button><br><span class=\"ru\">Мы работаем в группах, в которых работали вчера.</span></p><p>Эти выражения используются в <a href=\"#a1-21/lesson\">A1-21 «Порядок слов в предложении»</a>.</p>",
       "words": [
         [
           "фотография",
@@ -708,7 +614,7 @@ window.RIO_LESSONS[7] = {
       ]
     },
     "A1-07-13": {
-      "ruleHtml": "<h4>Отсутствие предмета</h4><p class=\"study-explanation\">Если после <button type=\"button\" class=\"es\" lang=\"es-AR\">no tener</button> сообщаешь, что какого-либо предмета нет, в единственном числе возможны оба варианта: с неопределённым артиклем <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">una</button> и без артикля. Без артикля такая фраза часто звучит естественнее. Если речь о конкретном предмете, определённый артикль сохраняется.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo auto. / No tengo un auto.</button><br><span class=\"ru\">У меня нет машины.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo el auto de Pablo.</button><br><span class=\"ru\">У меня нет машины Пабло.</span></p><p>Отсутствие предмета с <button type=\"button\" class=\"es\" lang=\"es-AR\">no hay</button> подробно рассмотрим в <a href=\"#a1-19/lesson\">A1-19 «Наличие с hay»</a>.</p>",
+      "ruleHtml": "<h4>Отсутствие предмета</h4><p class=\"study-explanation\">Артикль можно опустить, если после <button type=\"button\" class=\"es\" lang=\"es-AR\">no tener</button> сообщаем об отсутствии какого-либо предмета. В единственном числе оба варианта правильны: без артикля и с неопределённым <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">una</button>. Без артикля такая фраза часто звучит естественнее.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo auto.</button> / <button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo un auto.</button><br><span class=\"ru\">У меня нет машины.</span></p><p>Если речь о конкретном предмете, определённый артикль сохраняется.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">No tengo el auto de Pablo.</button><br><span class=\"ru\">У меня нет машины Пабло.</span></p><p>Отсутствие предмета с <button type=\"button\" class=\"es\" lang=\"es-AR\">no hay</button> подробно рассмотрим в <a href=\"#a1-19/lesson\">A1-19 «Наличие с hay»</a>.</p>",
       "words": [
         [
           "шариковая ручка",
@@ -717,7 +623,7 @@ window.RIO_LESSONS[7] = {
       ]
     },
     "A1-07-14": {
-      "ruleHtml": "<h4>Название страны</h4><p class=\"study-explanation\">Перед большинством стран артикль не нужен. Так употребляются, например, <button type=\"button\" class=\"es\" lang=\"es-AR\">Argentina</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">Rusia</button>. У некоторых стран артикль входит в само название: <button type=\"button\" class=\"es\" lang=\"es-AR\">El Salvador</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy de Rusia.</button><br><span class=\"ru\">Я из России.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vivo en Rusia.</button><br><span class=\"ru\">Я живу в России.</span></p>",
+      "ruleHtml": "<h4>Название страны</h4><p class=\"study-explanation\">Артикля нет перед большинством названий стран: например, <button type=\"button\" class=\"es\" lang=\"es-AR\">Argentina</button> и <button type=\"button\" class=\"es\" lang=\"es-AR\">Rusia</button>. Для <button type=\"button\" class=\"es\" lang=\"es-AR\">Argentina</button> допустим и вариант <button type=\"button\" class=\"es\" lang=\"es-AR\">la Argentina</button>.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Soy de Rusia.</button><br><span class=\"ru\">Я из России.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Vivo en Rusia.</button><br><span class=\"ru\">Я живу в России.</span></p><p>У некоторых стран артикль входит в само название, например <button type=\"button\" class=\"es\" lang=\"es-AR\">El Salvador</button>.</p>",
       "words": [
         [
           "Аргентина",
@@ -726,7 +632,7 @@ window.RIO_LESSONS[7] = {
       ]
     },
     "A1-07-15": {
-      "ruleHtml": "<h4>На каком языке говоришь</h4><p class=\"study-explanation\">После <button type=\"button\" class=\"es\" lang=\"es-AR\">hablar</button> назови язык без артикля, если сообщаешь только, на каком языке человек говорит.</p><p><strong>Сравни:</strong></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Leo habla español.</button><br><span class=\"ru\">Лео говорит по-испански.</span> <span>Просто называем язык: артикля нет.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El español es importante acá.</button><br><span class=\"ru\">Испанский здесь важен.</span> <span>Говорим о самом языке: <button type=\"button\" class=\"es\" lang=\"es-AR\">el español</button> — подлежащее.</span></p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Habla un español muy claro.</button><br><span class=\"ru\">Он говорит на очень понятном испанском.</span> <span>Описываем, какая у него речь: ставим <button type=\"button\" class=\"es\" lang=\"es-AR\">un</button>.</span></p>",
+      "ruleHtml": "<h4>На каком языке говоришь</h4><p class=\"study-explanation\">Артикль можно опустить, если после <button type=\"button\" class=\"es\" lang=\"es-AR\">hablar</button> просто называем язык, на котором говорит человек. В нейтральной речи естественен вариант без артикля.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Leo habla español.</button><br><span class=\"ru\">Лео говорит по-испански.</span></p><p>Если говорим о языке как о подлежащем, используется определённый артикль.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">El español es importante acá.</button><br><span class=\"ru\">Испанский здесь важен.</span></p><p>Если описываем, какая у человека речь, возможен неопределённый артикль.</p><p class=\"study-example\"><button type=\"button\" class=\"es\" lang=\"es-AR\">Habla un español muy claro.</button><br><span class=\"ru\">Он говорит на очень понятном испанском.</span></p>",
       "words": [
         [
           "русский / русская",
