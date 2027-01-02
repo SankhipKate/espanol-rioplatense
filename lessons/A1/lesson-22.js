@@ -663,7 +663,7 @@ window.RIO_LESSONS[22] = {
     "image": "assets/jokes/a1-22.svg",
     "lines": [
       [
-        "Какой у тебя дом?",
+        "Какой он, твой дом?",
         "¿Cómo es tu casa?"
       ],
       [
