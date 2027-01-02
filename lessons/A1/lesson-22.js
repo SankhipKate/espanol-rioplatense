@@ -335,9 +335,14 @@ window.RIO_LESSONS[22] = {
           "grande"
         ],
         [
-          "парковочное место",
-          "cochera / garaje",
-          "cochera — ж. р.; garaje — м. р."
+          "парковочное место (Арг.)",
+          "cochera",
+          "ж. р."
+        ],
+        [
+          "гараж",
+          "garaje",
+          "м. р."
         ]
       ]
     },
