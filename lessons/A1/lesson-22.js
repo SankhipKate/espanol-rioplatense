@@ -610,7 +610,8 @@ window.RIO_LESSONS[22] = {
       "accepted": [
         "Yo tengo una cama muy cómoda.",
         "Tengo una muy cómoda cama.",
-        "Yo tengo una muy cómoda cama."
+        "Yo tengo una muy cómoda cama.",
+        "Mi cama es muy cómoda."
       ],
       "answerLayout": "multiline"
     },
@@ -648,7 +649,7 @@ window.RIO_LESSONS[22] = {
       "title": "",
       "prompt": "",
       "promptLang": "ru",
-      "instruction": "Спроси на «ты»: «Твоя столовая большая и светлая?»",
+      "instruction": "Спроси: «Твоя столовая большая и светлая?»",
       "answer": "¿Tu comedor es grande y luminoso?",
       "accepted": [
         "¿Es grande y luminoso tu comedor?",
