@@ -573,18 +573,10 @@ window.RIO_LESSONS[22] = {
       "instruction": "Скажи: «Мне нравятся центральные районы».",
       "answer": "Me gustan los barrios céntricos.",
       "accepted": [
-        "Me gustan los barrios céntricos de la ciudad.",
         "A mí me gustan los barrios céntricos.",
-        "Me gustan los barrios del centro.",
-        "A mí me gustan los barrios céntricos de la ciudad.",
-        "A mí me gustan los barrios del centro.",
-        "Me gustan los barrios del centro de la ciudad.",
         "Los barrios céntricos me gustan.",
-        "Los barrios del centro me gustan.",
-        "Me gustan los barrios en el centro.",
-        "Me gustan los barrios en el centro de la ciudad.",
-        "A mí me gustan los barrios en el centro.",
-        "A mí me gustan los barrios en el centro de la ciudad."
+        "A mí los barrios céntricos me gustan.",
+        "Los barrios céntricos me gustan a mí."
       ],
       "answerLayout": "multiline"
     },
@@ -603,8 +595,8 @@ window.RIO_LESSONS[22] = {
         "Hay calles tranquilas aquí.",
         "Acá las calles son tranquilas.",
         "Aquí las calles son tranquilas.",
-        "Acá las calles son tranquilas.",
-        "Aquí las calles son tranquilas."
+        "Las calles son tranquilas aquí.",
+        "Las calles son tranquilas acá."
       ],
       "answerLayout": "multiline"
     },
